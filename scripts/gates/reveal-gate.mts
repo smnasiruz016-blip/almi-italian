@@ -32,7 +32,9 @@ const ok = (m: string) => console.log(`  ✓ ${m}`);
 console.log("Reveal gate — no attempt-hidden content on the page during an attempt\n");
 
 /** Fields that reveal what the learner is being asked to perceive or produce. */
-const PROTECTED = ["audioScript", "guidanceNote"] as const;
+// RR-427: `why` (the explanation of a CILS content-v1 key) and `models` (the writing and speaking
+// model answers) are review material too.
+const PROTECTED = ["audioScript", "guidanceNote", "why", "models"] as const;
 /** The single component allowed to render them. */
 const CHOKEPOINT = "src/components/RevealAfterSubmit.tsx";
 

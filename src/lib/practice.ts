@@ -139,16 +139,21 @@ export type Coverage = {
 };
 
 const NO_BANK = "Scoring engine verified; no item bank authored, so the level is not routed and no practice surface claims it.";
+// RR-427: these levels now have the 5 full CILS content-v1 practice tests at /practice/tests/<level>.
+// Those tests are scored as "Punteggio AlmiItalian" (1 point per item) by src/lib/cils-v1, NOT by this
+// engine, so the level stays out of TRACKS and out of the section bank.
+const TESTS_ONLY = (slug: string) =>
+  `No section bank and not routed to the engine. The 5 full CILS content-v1 practice tests are at /practice/tests/${slug}, scored as Punteggio AlmiItalian, not on the engine's scale.`;
 
 export const COVERAGE: Coverage[] = [
   { exam: "CILS_B1C", level: "B1C", cefr: "B1", label: "CILS B1 Cittadinanza", status: "ROUTED", note: "Flagship. 4 sections × 15." },
 
-  { exam: "CILS_STANDARD", level: "A1", cefr: "A1", label: "CILS A1", status: "OUT_OF_SCOPE", note: NO_BANK },
-  { exam: "CILS_STANDARD", level: "A2", cefr: "A2", label: "CILS A2", status: "OUT_OF_SCOPE", note: NO_BANK },
+  { exam: "CILS_STANDARD", level: "A1", cefr: "A1", label: "CILS A1", status: "OUT_OF_SCOPE", note: TESTS_ONLY("a1") },
+  { exam: "CILS_STANDARD", level: "A2", cefr: "A2", label: "CILS A2", status: "OUT_OF_SCOPE", note: TESTS_ONLY("a2") },
   { exam: "CILS_STANDARD", level: "UNO", cefr: "B1", label: "CILS UNO", status: "ROUTED", note: "5 sections × 15." },
   { exam: "CILS_STANDARD", level: "DUE", cefr: "B2", label: "CILS DUE", status: "ROUTED", note: "5 sections × 15." },
-  { exam: "CILS_STANDARD", level: "TRE", cefr: "C1", label: "CILS TRE", status: "OUT_OF_SCOPE", note: NO_BANK },
-  { exam: "CILS_STANDARD", level: "QUATTRO", cefr: "C2", label: "CILS QUATTRO", status: "OUT_OF_SCOPE", note: NO_BANK },
+  { exam: "CILS_STANDARD", level: "TRE", cefr: "C1", label: "CILS TRE", status: "OUT_OF_SCOPE", note: TESTS_ONLY("tre-c1") },
+  { exam: "CILS_STANDARD", level: "QUATTRO", cefr: "C2", label: "CILS QUATTRO", status: "OUT_OF_SCOPE", note: TESTS_ONLY("quattro-c2") },
 
   // CELI level→CEFR follows the CVCL (Perugia) mapping the engine encodes and the scoring
   // selftest asserts: Impatto A1 · CELI 1 A2 · CELI 2 B1 · CELI 3 B2 · CELI 4 C1 · CELI 5 C2.

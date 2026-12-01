@@ -5,6 +5,7 @@ import { getAccessLevel } from "@/lib/access";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { TRACKS, sectionCount } from "@/lib/practice";
 import { canonical } from "@/lib/site";
+import { LEVELS, levelOverview, SCORE_LABEL } from "@/lib/cils-v1/content";
 
 export const metadata: Metadata = {
   title: "Practice — AlmiItalian",
@@ -67,6 +68,26 @@ export default async function Page() {
             </div>
           </div>
         ))}
+      </div>
+
+      {/* RR-427: full CILS practice tests, 5 per level (src/lib/cils-v1). A list of levels and counts only. */}
+      <div className="mt-10">
+        <h2 className="text-xl font-semibold text-almi-ink">CILS full practice tests</h2>
+        <p className="mt-2 text-sm text-almi-text">
+          Five complete, timed practice tests per level, with the sections and parts of the real paper. Scored as {SCORE_LABEL}, never as an official CILS result.
+        </p>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          {LEVELS.map((l) => (
+            <Link
+              key={l.slug}
+              href={`/practice/tests/${l.slug}`}
+              className="rounded-2xl border border-almi-line bg-almi-paper p-4 hover:border-almi-coral"
+            >
+              <span className="font-semibold text-almi-ink">{l.label}</span>
+              <span className="mt-1 block text-sm text-almi-text">5 tests · {levelOverview(l.code)?.total ?? 0} questions</span>
+            </Link>
+          ))}
+        </div>
       </div>
 
       <p className="mt-8 text-sm text-almi-text-muted">

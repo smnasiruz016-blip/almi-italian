@@ -23,6 +23,7 @@
 import { NextResponse } from "next/server";
 import { BANK } from "@/lib/items";
 import { CELI_CONFIG } from "@/lib/scoring";
+import { CONTENT_MD5, LEVELS, levelOverview, AUDIO } from "@/lib/cils-v1/content";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -39,6 +40,20 @@ export async function GET(): Promise<NextResponse> {
   // Which CELI levels have official CVCL numerics locked vs PENDING-FOUNDER-CHECK.
   const celiVerified = Object.entries(CELI_CONFIG).filter(([, c]) => c.verified).map(([k]) => k);
   const celiPending = Object.entries(CELI_CONFIG).filter(([, c]) => !c.verified).map(([k]) => k);
+
+  // RR-427: the CILS content-v1 practice tests, counted from the same bundled pack the test pages
+  // serve and /api/it/cils-v1/submit marks (src/data/cils-v1/content-v1.json, md5 pinned).
+  const cilsV1: Record<string, Record<string, number>> = {};
+  let cilsV1Items = 0;
+  for (const l of LEVELS) {
+    const ov = levelOverview(l.code);
+    if (!ov) continue;
+    const per: Record<string, number> = { tests: ov.tests.length };
+    for (const t of ov.tests) for (const s of t.sections) per[s.slug] = (per[s.slug] ?? 0) + s.items;
+    per.items = ov.total;
+    cilsV1[l.code] = per;
+    cilsV1Items += ov.total;
+  }
 
   // The DB still answers for what the DB actually owns.
   let approvedReviews: number | null = null;
@@ -58,6 +73,7 @@ export async function GET(): Promise<NextResponse> {
       itemsActive,
       items,
       celi: { verified: celiVerified, pending: celiPending }, // numerics locked vs PENDING
+      cilsV1: { contentMd5: CONTENT_MD5, items: cilsV1Items, audioClips: Object.keys(AUDIO).length, levels: cilsV1 },
       approvedReviews,
       dbError,
     },

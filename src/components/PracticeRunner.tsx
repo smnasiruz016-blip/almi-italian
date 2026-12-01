@@ -59,7 +59,7 @@ import {
  *  syllabuses — if either differs, this becomes a per-track value rather than a constant. */
 const LISTENING_PLAYS = 2;
 
-function AudioPlay({ url, title }: { url?: string; title: string }) {
+export function AudioPlay({ url, title }: { url?: string; title: string }) {
   const [played, setPlayed] = useState(0);
   const [playing, setPlaying] = useState(false);
   const ref = useRef<HTMLAudioElement>(null);
@@ -102,7 +102,7 @@ function AudioPlay({ url, title }: { url?: string; title: string }) {
         <button
           type="button"
           disabled={spent || playing}
-          onClick={() => { void ref.current?.play(); setPlaying(true); }}
+          onClick={() => { setPlaying(true); ref.current?.play().catch(() => setPlaying(false)); }}
           className="rounded-full bg-almi-ink px-3 py-1 text-xs font-semibold text-almi-on-dark disabled:opacity-50"
         >
           {playing ? "▶ Playing…" : spent ? "No plays left" : `▶ Play (${left} of ${LISTENING_PLAYS} left)`}

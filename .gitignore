@@ -14,3 +14,6 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# RR-427: scratch folder of scripts/audio/render-cils-v1.mts (deleted at the end of every run)
+scripts/audio/_tmp_cils_v1/

@@ -1,0 +1,4332 @@
+{
+ "A1/t1/p1-x1": {
+  "url": "/audio/cils-v1/A1/t1/p1-x1.mp3",
+  "bytes": 52560,
+  "sec": 9,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "8d789764ae19ce23f1ec71ba63ef370a"
+ },
+ "A1/t1/p1-x2": {
+  "url": "/audio/cils-v1/A1/t1/p1-x2.mp3",
+  "bytes": 59040,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "400a7e67484723f4886b834223670767"
+ },
+ "A1/t1/p1-x3": {
+  "url": "/audio/cils-v1/A1/t1/p1-x3.mp3",
+  "bytes": 60336,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "RAGAZZO",
+   "RAGAZZA"
+  ],
+  "scriptMd5": "92c30b87d76e171edbc842d499d71caa"
+ },
+ "A1/t1/p1-x4": {
+  "url": "/audio/cils-v1/A1/t1/p1-x4.mp3",
+  "bytes": 65664,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "04c7774f59e81d50eed8affd15c8d204"
+ },
+ "A1/t1/p1-x5": {
+  "url": "/audio/cils-v1/A1/t1/p1-x5.mp3",
+  "bytes": 36576,
+  "sec": 6,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "c126a0bfa5a3874536e0ae8e7a699594"
+ },
+ "A1/t1/p1-x6": {
+  "url": "/audio/cils-v1/A1/t1/p1-x6.mp3",
+  "bytes": 53568,
+  "sec": 9,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural",
+   "it-IT-GiuseppeMultilingualNeural"
+  ],
+  "labels": [
+   "CAMERIERE",
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "4f9b516b4b5c40d635d25d84053e5d00"
+ },
+ "A1/t1/p2-x1": {
+  "url": "/audio/cils-v1/A1/t1/p2-x1.mp3",
+  "bytes": 419904,
+  "sec": 70,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SIGNORA BIANCHI",
+   "LUCA"
+  ],
+  "scriptMd5": "bab6a55e7d3c957676f46cdb1df0a43a"
+ },
+ "A1/t2/p1-x1": {
+  "url": "/audio/cils-v1/A1/t2/p1-x1.mp3",
+  "bytes": 46080,
+  "sec": 8,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "e4c475f24565ee0a369c2391f2262d4f"
+ },
+ "A1/t2/p1-x2": {
+  "url": "/audio/cils-v1/A1/t2/p1-x2.mp3",
+  "bytes": 57744,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "COMMESSA"
+  ],
+  "scriptMd5": "1dccfb627414411341ce9f243cc7b42b"
+ },
+ "A1/t2/p1-x3": {
+  "url": "/audio/cils-v1/A1/t2/p1-x3.mp3",
+  "bytes": 37872,
+  "sec": 6,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "labels": [
+   "RAGAZZA",
+   "MADRE"
+  ],
+  "scriptMd5": "9522b73d754eb474d1d966fba5209002"
+ },
+ "A1/t2/p1-x4": {
+  "url": "/audio/cils-v1/A1/t2/p1-x4.mp3",
+  "bytes": 64800,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "SEGRETARIA"
+  ],
+  "scriptMd5": "7533b55afbf7e2f751a9c21f670c7fa4"
+ },
+ "A1/t2/p1-x5": {
+  "url": "/audio/cils-v1/A1/t2/p1-x5.mp3",
+  "bytes": 39744,
+  "sec": 7,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "13854a455f347f7a73e5e85b75788860"
+ },
+ "A1/t2/p1-x6": {
+  "url": "/audio/cils-v1/A1/t2/p1-x6.mp3",
+  "bytes": 36576,
+  "sec": 6,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "6d95f5f5f0d20d3c5176c0bf738b7f59"
+ },
+ "A1/t2/p2-x1": {
+  "url": "/audio/cils-v1/A1/t2/p2-x1.mp3",
+  "bytes": 353376,
+  "sec": 59,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "labels": [
+   "IMPIEGATA",
+   "FATIMA"
+  ],
+  "scriptMd5": "d5a57ce96e384645de2a7ec04b1e03fa"
+ },
+ "A1/t3/p1-x1": {
+  "url": "/audio/cils-v1/A1/t3/p1-x1.mp3",
+  "bytes": 83376,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "d02a0204fd522428d6d3e0383b3d7316"
+ },
+ "A1/t3/p1-x2": {
+  "url": "/audio/cils-v1/A1/t3/p1-x2.mp3",
+  "bytes": 50544,
+  "sec": 8,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "f72e6f6c4bd2606d59ee6d26183873f8"
+ },
+ "A1/t3/p1-x3": {
+  "url": "/audio/cils-v1/A1/t3/p1-x3.mp3",
+  "bytes": 39600,
+  "sec": 7,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "RAGAZZO",
+   "RAGAZZA"
+  ],
+  "scriptMd5": "303a5db74d7c4a81f643523b83813910"
+ },
+ "A1/t3/p1-x4": {
+  "url": "/audio/cils-v1/A1/t3/p1-x4.mp3",
+  "bytes": 54576,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "IMPIEGATO"
+  ],
+  "scriptMd5": "0578b2f1d696e7abbb33be05db86bbc3"
+ },
+ "A1/t3/p1-x5": {
+  "url": "/audio/cils-v1/A1/t3/p1-x5.mp3",
+  "bytes": 36720,
+  "sec": 6,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "f88d03e42d35f6f614f5fdc0250772bd"
+ },
+ "A1/t3/p1-x6": {
+  "url": "/audio/cils-v1/A1/t3/p1-x6.mp3",
+  "bytes": 39744,
+  "sec": 7,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "e9270261f13781796497516298ddf602"
+ },
+ "A1/t3/p2-x1": {
+  "url": "/audio/cils-v1/A1/t3/p2-x1.mp3",
+  "bytes": 372384,
+  "sec": 62,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SANDRO",
+   "CHIARA"
+  ],
+  "scriptMd5": "576765874f99f81e5c62b543dc34a803"
+ },
+ "A1/t4/p1-x1": {
+  "url": "/audio/cils-v1/A1/t4/p1-x1.mp3",
+  "bytes": 36144,
+  "sec": 6,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "f2cdac7258f598645070f58831e329ad"
+ },
+ "A1/t4/p1-x2": {
+  "url": "/audio/cils-v1/A1/t4/p1-x2.mp3",
+  "bytes": 29808,
+  "sec": 5,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "dac22372f2060f7070a0d8e8680e09e0"
+ },
+ "A1/t4/p1-x3": {
+  "url": "/audio/cils-v1/A1/t4/p1-x3.mp3",
+  "bytes": 45216,
+  "sec": 8,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "RAGAZZA",
+   "RAGAZZO"
+  ],
+  "scriptMd5": "8e4f070af7ee4addf806a779d101d957"
+ },
+ "A1/t4/p1-x4": {
+  "url": "/audio/cils-v1/A1/t4/p1-x4.mp3",
+  "bytes": 60768,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "CAMERIERE"
+  ],
+  "scriptMd5": "130011dd36df27271a878a4ccd9f5707"
+ },
+ "A1/t4/p1-x5": {
+  "url": "/audio/cils-v1/A1/t4/p1-x5.mp3",
+  "bytes": 44208,
+  "sec": 7,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "c9d03aebdb76cd13f5070c106ecf9d92"
+ },
+ "A1/t4/p1-x6": {
+  "url": "/audio/cils-v1/A1/t4/p1-x6.mp3",
+  "bytes": 51984,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "MADRE",
+   "FIGLIO"
+  ],
+  "scriptMd5": "0941c67b7a8e237a90bab768e44fadfe"
+ },
+ "A1/t4/p2-x1": {
+  "url": "/audio/cils-v1/A1/t4/p2-x1.mp3",
+  "bytes": 356256,
+  "sec": 59,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-GiuseppeMultilingualNeural"
+  ],
+  "labels": [
+   "MEDICO",
+   "SIGNOR DIALLO"
+  ],
+  "scriptMd5": "1539f7dc40199a9dca2bd028660cfaeb"
+ },
+ "A1/t5/p1-x1": {
+  "url": "/audio/cils-v1/A1/t5/p1-x1.mp3",
+  "bytes": 50544,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "eaf2dfb9522cebdc808113edee991eef"
+ },
+ "A1/t5/p1-x2": {
+  "url": "/audio/cils-v1/A1/t5/p1-x2.mp3",
+  "bytes": 42624,
+  "sec": 7,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "414cf3b63b2e312105fade540daf1e97"
+ },
+ "A1/t5/p1-x3": {
+  "url": "/audio/cils-v1/A1/t5/p1-x3.mp3",
+  "bytes": 48816,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "636a8b9d5f54facc8c99246f0391ad3e"
+ },
+ "A1/t5/p1-x4": {
+  "url": "/audio/cils-v1/A1/t5/p1-x4.mp3",
+  "bytes": 67392,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "COMMESSO"
+  ],
+  "scriptMd5": "4c002b53e835319c50bc0acf82829acc"
+ },
+ "A1/t5/p1-x5": {
+  "url": "/audio/cils-v1/A1/t5/p1-x5.mp3",
+  "bytes": 45072,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "4c9feaf131c0c72d1b13e03865fd17ab"
+ },
+ "A1/t5/p1-x6": {
+  "url": "/audio/cils-v1/A1/t5/p1-x6.mp3",
+  "bytes": 40176,
+  "sec": 7,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "cb914d7201ef16d6fb56777e4c9705f6"
+ },
+ "A1/t5/p2-x1": {
+  "url": "/audio/cils-v1/A1/t5/p2-x1.mp3",
+  "bytes": 381888,
+  "sec": 64,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "IMPIEGATO",
+   "NADIA"
+  ],
+  "scriptMd5": "43a12da9fb3585a56f75ca72b366ef3d"
+ },
+ "A2/t1/p1-x1": {
+  "url": "/audio/cils-v1/A2/t1/p1-x1.mp3",
+  "bytes": 84816,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "b07dc5c9842c568a379dc405e19d0c95"
+ },
+ "A2/t1/p1-x2": {
+  "url": "/audio/cils-v1/A2/t1/p1-x2.mp3",
+  "bytes": 73584,
+  "sec": 12,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "df0619166cf799a5ccfddaeca07914e5"
+ },
+ "A2/t1/p1-x3": {
+  "url": "/audio/cils-v1/A2/t1/p1-x3.mp3",
+  "bytes": 56592,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "8a73c32a00ca975ab0162fd3cfd4b5a6"
+ },
+ "A2/t1/p1-x4": {
+  "url": "/audio/cils-v1/A2/t1/p1-x4.mp3",
+  "bytes": 88416,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "COMMESSA"
+  ],
+  "scriptMd5": "63d929895e1deed4925474e87bccc1c9"
+ },
+ "A2/t1/p1-x5": {
+  "url": "/audio/cils-v1/A2/t1/p1-x5.mp3",
+  "bytes": 65520,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "a52a55dcd995f5db343aab7eda66f9ff"
+ },
+ "A2/t1/p1-x6": {
+  "url": "/audio/cils-v1/A2/t1/p1-x6.mp3",
+  "bytes": 66528,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "634b5ddad8eec3d7d92ab5b09118469e"
+ },
+ "A2/t1/p2-x1": {
+  "url": "/audio/cils-v1/A2/t1/p2-x1.mp3",
+  "bytes": 466704,
+  "sec": 78,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "labels": [
+   "IRINA",
+   "SIGNORA GALLI"
+  ],
+  "scriptMd5": "001b258091bfd2a4a9af9964b1b6435e"
+ },
+ "A2/t2/p1-x1": {
+  "url": "/audio/cils-v1/A2/t2/p1-x1.mp3",
+  "bytes": 58464,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "88c8a56a72f4e16c11c44bcf87d22a86"
+ },
+ "A2/t2/p1-x2": {
+  "url": "/audio/cils-v1/A2/t2/p1-x2.mp3",
+  "bytes": 56736,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "b725323cb54167ab342f6b601a788b97"
+ },
+ "A2/t2/p1-x3": {
+  "url": "/audio/cils-v1/A2/t2/p1-x3.mp3",
+  "bytes": 84816,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "IMPIEGATA"
+  ],
+  "scriptMd5": "921b5722a7bdbb5585abe2a97c3e7ead"
+ },
+ "A2/t2/p1-x4": {
+  "url": "/audio/cils-v1/A2/t2/p1-x4.mp3",
+  "bytes": 56880,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "74a166dab2406053e1d27d4182381c8e"
+ },
+ "A2/t2/p1-x5": {
+  "url": "/audio/cils-v1/A2/t2/p1-x5.mp3",
+  "bytes": 52560,
+  "sec": 9,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "ae30b8a305d36b0adc77311943a4fc7a"
+ },
+ "A2/t2/p1-x6": {
+  "url": "/audio/cils-v1/A2/t2/p1-x6.mp3",
+  "bytes": 63216,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "6cb5df9496599c014993b56060d2a669"
+ },
+ "A2/t2/p2-x1": {
+  "url": "/audio/cils-v1/A2/t2/p2-x1.mp3",
+  "bytes": 480096,
+  "sec": 80,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VALENTINA",
+   "HASSAN"
+  ],
+  "scriptMd5": "a931ae9bf973b181f32dad6f68549572"
+ },
+ "A2/t3/p1-x1": {
+  "url": "/audio/cils-v1/A2/t3/p1-x1.mp3",
+  "bytes": 100800,
+  "sec": 17,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "0821ab6eea032106257173d75714b917"
+ },
+ "A2/t3/p1-x2": {
+  "url": "/audio/cils-v1/A2/t3/p1-x2.mp3",
+  "bytes": 50688,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "9083f3bc04a29ef1ae00d451c118d36e"
+ },
+ "A2/t3/p1-x3": {
+  "url": "/audio/cils-v1/A2/t3/p1-x3.mp3",
+  "bytes": 61920,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "e2a2ede3108d1637b1ea92daf88e9784"
+ },
+ "A2/t3/p1-x4": {
+  "url": "/audio/cils-v1/A2/t3/p1-x4.mp3",
+  "bytes": 44208,
+  "sec": 7,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "a096e243672cd030f368aa2acbae2719"
+ },
+ "A2/t3/p1-x5": {
+  "url": "/audio/cils-v1/A2/t3/p1-x5.mp3",
+  "bytes": 61056,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "b4c3a3e622ffff27dc93f858736ba99b"
+ },
+ "A2/t3/p1-x6": {
+  "url": "/audio/cils-v1/A2/t3/p1-x6.mp3",
+  "bytes": 46656,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "e16e863678289d541c4ec50ef4bab025"
+ },
+ "A2/t3/p2-x1": {
+  "url": "/audio/cils-v1/A2/t3/p2-x1.mp3",
+  "bytes": 428832,
+  "sec": 71,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SILVIA",
+   "BOGDAN"
+  ],
+  "scriptMd5": "d5cf37f60d70504b622abe81f6eb15c9"
+ },
+ "A2/t4/p1-x1": {
+  "url": "/audio/cils-v1/A2/t4/p1-x1.mp3",
+  "bytes": 64080,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "23b8bb763d52ebe11ba54fbc14046d51"
+ },
+ "A2/t4/p1-x2": {
+  "url": "/audio/cils-v1/A2/t4/p1-x2.mp3",
+  "bytes": 48240,
+  "sec": 8,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "080775c5404261a494f590614de50557"
+ },
+ "A2/t4/p1-x3": {
+  "url": "/audio/cils-v1/A2/t4/p1-x3.mp3",
+  "bytes": 56016,
+  "sec": 9,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "7fc4f81549f6a1b5f32ee3e92352eb23"
+ },
+ "A2/t4/p1-x4": {
+  "url": "/audio/cils-v1/A2/t4/p1-x4.mp3",
+  "bytes": 95904,
+  "sec": 16,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "IMPIEGATO"
+  ],
+  "scriptMd5": "19fbad6b552f25b20f7ad14fe4bc5401"
+ },
+ "A2/t4/p1-x5": {
+  "url": "/audio/cils-v1/A2/t4/p1-x5.mp3",
+  "bytes": 52560,
+  "sec": 9,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "bbbee73b80122711911ead99b23b441d"
+ },
+ "A2/t4/p1-x6": {
+  "url": "/audio/cils-v1/A2/t4/p1-x6.mp3",
+  "bytes": 61632,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "fd343cf75e739fa04d5caf5e8c5c3cb3"
+ },
+ "A2/t4/p2-x1": {
+  "url": "/audio/cils-v1/A2/t4/p2-x1.mp3",
+  "bytes": 410256,
+  "sec": 68,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "LUCIA"
+  ],
+  "scriptMd5": "bbef1c0a45cab4071609115db9ea68f4"
+ },
+ "A2/t5/p1-x1": {
+  "url": "/audio/cils-v1/A2/t5/p1-x1.mp3",
+  "bytes": 55296,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "0d8ebe8275bdc88f8eed7e9675938f56"
+ },
+ "A2/t5/p1-x2": {
+  "url": "/audio/cils-v1/A2/t5/p1-x2.mp3",
+  "bytes": 50976,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "6d7cbe334e406d74dd370db90bc449b5"
+ },
+ "A2/t5/p1-x3": {
+  "url": "/audio/cils-v1/A2/t5/p1-x3.mp3",
+  "bytes": 51408,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "d78ecf6e1c72b91c31af2b458c752909"
+ },
+ "A2/t5/p1-x4": {
+  "url": "/audio/cils-v1/A2/t5/p1-x4.mp3",
+  "bytes": 92448,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "90580a8a4babe3eed4db2c450573b09a"
+ },
+ "A2/t5/p1-x5": {
+  "url": "/audio/cils-v1/A2/t5/p1-x5.mp3",
+  "bytes": 54576,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "e598ae77916d55de040f64624670d8b8"
+ },
+ "A2/t5/p1-x6": {
+  "url": "/audio/cils-v1/A2/t5/p1-x6.mp3",
+  "bytes": 45216,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "8f31e9195ae4c93976156313964410b1"
+ },
+ "A2/t5/p2-x1": {
+  "url": "/audio/cils-v1/A2/t5/p2-x1.mp3",
+  "bytes": 443376,
+  "sec": 74,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "labels": [
+   "IMPIEGATA",
+   "PRIYA"
+  ],
+  "scriptMd5": "9183c494027d2eb058e01995700199e9"
+ },
+ "A2I/t1/p1-x1": {
+  "url": "/audio/cils-v1/A2I/t1/p1-x1.mp3",
+  "bytes": 63360,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "IMPIEGATA"
+  ],
+  "scriptMd5": "9313b0090f9ce6b731e0a9f8cb9068dc"
+ },
+ "A2I/t1/p1-x2": {
+  "url": "/audio/cils-v1/A2I/t1/p1-x2.mp3",
+  "bytes": 59328,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "CAPO"
+  ],
+  "scriptMd5": "f4f906dc32619ca2ebf3fb48589f9db7"
+ },
+ "A2I/t1/p1-x3": {
+  "url": "/audio/cils-v1/A2I/t1/p1-x3.mp3",
+  "bytes": 60624,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "b5b16c0e3d5606be7933dc546762f504"
+ },
+ "A2I/t1/p1-x4": {
+  "url": "/audio/cils-v1/A2I/t1/p1-x4.mp3",
+  "bytes": 63504,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "5bbd82f62613ec0425e25655f171a775"
+ },
+ "A2I/t1/p1-x5": {
+  "url": "/audio/cils-v1/A2I/t1/p1-x5.mp3",
+  "bytes": 58320,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "f61d880d3cf104d1b1226d1784747ed7"
+ },
+ "A2I/t1/p1-x6": {
+  "url": "/audio/cils-v1/A2I/t1/p1-x6.mp3",
+  "bytes": 53856,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "3427f80334b98e78ced0089ec4f033de"
+ },
+ "A2I/t1/p2-x1": {
+  "url": "/audio/cils-v1/A2I/t1/p2-x1.mp3",
+  "bytes": 283968,
+  "sec": 47,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "17924bc389ab926a3f94573ab01da706"
+ },
+ "A2I/t2/p1-x1": {
+  "url": "/audio/cils-v1/A2I/t2/p1-x1.mp3",
+  "bytes": 68256,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "IMPIEGATO"
+  ],
+  "scriptMd5": "8f94b4af6a3896ca9114c4dab962f40f"
+ },
+ "A2I/t2/p1-x2": {
+  "url": "/audio/cils-v1/A2I/t2/p1-x2.mp3",
+  "bytes": 67248,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "CAPO"
+  ],
+  "scriptMd5": "536874f2eed67b52f70eb8ff04f67c5f"
+ },
+ "A2I/t2/p1-x3": {
+  "url": "/audio/cils-v1/A2I/t2/p1-x3.mp3",
+  "bytes": 63792,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "INFERMIERE"
+  ],
+  "scriptMd5": "cecbebbb54e534de1a48c98bcb03471e"
+ },
+ "A2I/t2/p1-x4": {
+  "url": "/audio/cils-v1/A2I/t2/p1-x4.mp3",
+  "bytes": 61920,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "IMPIEGATA"
+  ],
+  "scriptMd5": "ff186f9b2547cc551c264c1043161e89"
+ },
+ "A2I/t2/p1-x5": {
+  "url": "/audio/cils-v1/A2I/t2/p1-x5.mp3",
+  "bytes": 52416,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "IMPIEGATO"
+  ],
+  "scriptMd5": "8d04f88b5cc261bf61bb086ea4d8f0a6"
+ },
+ "A2I/t2/p1-x6": {
+  "url": "/audio/cils-v1/A2I/t2/p1-x6.mp3",
+  "bytes": 62064,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "c3a9d0002e7965b6fc1498b5ea072cc6"
+ },
+ "A2I/t2/p2-x1": {
+  "url": "/audio/cils-v1/A2I/t2/p2-x1.mp3",
+  "bytes": 266256,
+  "sec": 44,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "c6d0bc29169b683609f213d2b59e5f0a"
+ },
+ "A2I/t3/p1-x1": {
+  "url": "/audio/cils-v1/A2I/t3/p1-x1.mp3",
+  "bytes": 59328,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "AUTISTA"
+  ],
+  "scriptMd5": "7d8c27e360f7c7fae26b9708cde3f6a6"
+ },
+ "A2I/t3/p1-x2": {
+  "url": "/audio/cils-v1/A2I/t3/p1-x2.mp3",
+  "bytes": 55728,
+  "sec": 9,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "7a91a48d56eeb2d3c410892018ae26b1"
+ },
+ "A2I/t3/p1-x3": {
+  "url": "/audio/cils-v1/A2I/t3/p1-x3.mp3",
+  "bytes": 41328,
+  "sec": 7,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "1fc726a8da8271d1051c75434d272d74"
+ },
+ "A2I/t3/p1-x4": {
+  "url": "/audio/cils-v1/A2I/t3/p1-x4.mp3",
+  "bytes": 75744,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "b09b704b2e107d636d8e7b92e857c4b7"
+ },
+ "A2I/t3/p1-x5": {
+  "url": "/audio/cils-v1/A2I/t3/p1-x5.mp3",
+  "bytes": 65520,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "70127880245bfe052ed7f8d3808803f0"
+ },
+ "A2I/t3/p1-x6": {
+  "url": "/audio/cils-v1/A2I/t3/p1-x6.mp3",
+  "bytes": 60912,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "e74b9a71b2f4624b78f3fed293c253d5"
+ },
+ "A2I/t3/p2-x1": {
+  "url": "/audio/cils-v1/A2I/t3/p2-x1.mp3",
+  "bytes": 247392,
+  "sec": 41,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "MARIAM"
+  ],
+  "scriptMd5": "e8ebb6d07e335bfe8cbd284d6d9f2d88"
+ },
+ "A2I/t4/p1-x1": {
+  "url": "/audio/cils-v1/A2I/t4/p1-x1.mp3",
+  "bytes": 83952,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "f3d7ba9d8bef09fe09e4c7372124e0e3"
+ },
+ "A2I/t4/p1-x2": {
+  "url": "/audio/cils-v1/A2I/t4/p1-x2.mp3",
+  "bytes": 60624,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "01ddc96eca8dec5a158179b9380abea8"
+ },
+ "A2I/t4/p1-x3": {
+  "url": "/audio/cils-v1/A2I/t4/p1-x3.mp3",
+  "bytes": 82800,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "12b193855167b853b75b281802c0ebc9"
+ },
+ "A2I/t4/p1-x4": {
+  "url": "/audio/cils-v1/A2I/t4/p1-x4.mp3",
+  "bytes": 54864,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "5aaff26d4b49b6b707a7ed653905b58d"
+ },
+ "A2I/t4/p1-x5": {
+  "url": "/audio/cils-v1/A2I/t4/p1-x5.mp3",
+  "bytes": 63072,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "3057bf7b0a34f918390348f6973a6f20"
+ },
+ "A2I/t4/p1-x6": {
+  "url": "/audio/cils-v1/A2I/t4/p1-x6.mp3",
+  "bytes": 51984,
+  "sec": 9,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "0b53403fde4af1a7c840dddb1e9d0260"
+ },
+ "A2I/t4/p2-x1": {
+  "url": "/audio/cils-v1/A2I/t4/p2-x1.mp3",
+  "bytes": 248832,
+  "sec": 41,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "aa93468557e17575a04514997506c540"
+ },
+ "A2I/t5/p1-x1": {
+  "url": "/audio/cils-v1/A2I/t5/p1-x1.mp3",
+  "bytes": 63360,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "IMPIEGATO"
+  ],
+  "scriptMd5": "88cd0fd1cbab886359a4f9b3480d2787"
+ },
+ "A2I/t5/p1-x2": {
+  "url": "/audio/cils-v1/A2I/t5/p1-x2.mp3",
+  "bytes": 47952,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "2cf86c25520244a9726ad6628640c60c"
+ },
+ "A2I/t5/p1-x3": {
+  "url": "/audio/cils-v1/A2I/t5/p1-x3.mp3",
+  "bytes": 57168,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "c93ad199bc7265a4effe262204f716b2"
+ },
+ "A2I/t5/p1-x4": {
+  "url": "/audio/cils-v1/A2I/t5/p1-x4.mp3",
+  "bytes": 50400,
+  "sec": 8,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "e498de6a8c9e2765bec3567a9b47ac55"
+ },
+ "A2I/t5/p1-x5": {
+  "url": "/audio/cils-v1/A2I/t5/p1-x5.mp3",
+  "bytes": 62352,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "a4848b9ee75c6bb58aa2f4148c3fff73"
+ },
+ "A2I/t5/p1-x6": {
+  "url": "/audio/cils-v1/A2I/t5/p1-x6.mp3",
+  "bytes": 52704,
+  "sec": 9,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "3b328f7ac6498d83dda156721e4f6622"
+ },
+ "A2I/t5/p2-x1": {
+  "url": "/audio/cils-v1/A2I/t5/p2-x1.mp3",
+  "bytes": 298944,
+  "sec": 50,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "JORGE"
+  ],
+  "scriptMd5": "b77cf3a2a103d514812776c4c8354e3d"
+ },
+ "B1/t1/p1-x1": {
+  "url": "/audio/cils-v1/B1/t1/p1-x1.mp3",
+  "bytes": 102960,
+  "sec": 17,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "25c4ceaccd858084a75a7ec6f629e25e"
+ },
+ "B1/t1/p1-x2": {
+  "url": "/audio/cils-v1/B1/t1/p1-x2.mp3",
+  "bytes": 83664,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "e7920f170031fddb6846a2caacf3975c"
+ },
+ "B1/t1/p1-x3": {
+  "url": "/audio/cils-v1/B1/t1/p1-x3.mp3",
+  "bytes": 82368,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "114d1dcae8b8b1b503c7b66b2c249639"
+ },
+ "B1/t1/p1-x4": {
+  "url": "/audio/cils-v1/B1/t1/p1-x4.mp3",
+  "bytes": 69120,
+  "sec": 12,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "DONNA"
+  ],
+  "scriptMd5": "d5c183a59713a2c569bcd88019d5b352"
+ },
+ "B1/t1/p1-x5": {
+  "url": "/audio/cils-v1/B1/t1/p1-x5.mp3",
+  "bytes": 78480,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "ddfc34223d66f688c1eca8331c560bbd"
+ },
+ "B1/t1/p1-x6": {
+  "url": "/audio/cils-v1/B1/t1/p1-x6.mp3",
+  "bytes": 66960,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "8214ba3338aadc887952882eba27a977"
+ },
+ "B1/t1/p1-x7": {
+  "url": "/audio/cils-v1/B1/t1/p1-x7.mp3",
+  "bytes": 84240,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "b8ccf51decce0325f4f67b4357fb6f2f"
+ },
+ "B1/t1/p2-x1": {
+  "url": "/audio/cils-v1/B1/t1/p2-x1.mp3",
+  "bytes": 536976,
+  "sec": 89,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "LUCIA"
+  ],
+  "scriptMd5": "23cab79c7015a500fc2063095db13f4c"
+ },
+ "B1/t1/p3-x1": {
+  "url": "/audio/cils-v1/B1/t1/p3-x1.mp3",
+  "bytes": 590688,
+  "sec": 98,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "CONDUTTORE",
+   "FEDERICA"
+  ],
+  "scriptMd5": "453b6a0fd8b67b111da621e0a383a39c"
+ },
+ "B1/t2/p1-x1": {
+  "url": "/audio/cils-v1/B1/t2/p1-x1.mp3",
+  "bytes": 75024,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "80148e3abf70affcd22b3020134fc1dc"
+ },
+ "B1/t2/p1-x2": {
+  "url": "/audio/cils-v1/B1/t2/p1-x2.mp3",
+  "bytes": 107568,
+  "sec": 18,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "c43300fafde64025a5077ea4c5b7ed9e"
+ },
+ "B1/t2/p1-x3": {
+  "url": "/audio/cils-v1/B1/t2/p1-x3.mp3",
+  "bytes": 93744,
+  "sec": 16,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "9c6331a7457427d09e6f1da4bbeb7bdf"
+ },
+ "B1/t2/p1-x4": {
+  "url": "/audio/cils-v1/B1/t2/p1-x4.mp3",
+  "bytes": 66960,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "COMMESSA"
+  ],
+  "scriptMd5": "7ca620ae529d0f435b6015ee08875df4"
+ },
+ "B1/t2/p1-x5": {
+  "url": "/audio/cils-v1/B1/t2/p1-x5.mp3",
+  "bytes": 85248,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "15b57d0f7d90ce4ce72386adb1233d05"
+ },
+ "B1/t2/p1-x6": {
+  "url": "/audio/cils-v1/B1/t2/p1-x6.mp3",
+  "bytes": 80208,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "d330635e1b357902f409b706e1733725"
+ },
+ "B1/t2/p1-x7": {
+  "url": "/audio/cils-v1/B1/t2/p1-x7.mp3",
+  "bytes": 78480,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "34b1f541d75de49728d57d931d61c6ee"
+ },
+ "B1/t2/p2-x1": {
+  "url": "/audio/cils-v1/B1/t2/p2-x1.mp3",
+  "bytes": 509616,
+  "sec": 85,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-GiuseppeMultilingualNeural"
+  ],
+  "labels": [
+   "SIGNOR VIOLA",
+   "AMIR"
+  ],
+  "scriptMd5": "772940c643bee0370897ea67cabb2328"
+ },
+ "B1/t2/p3-x1": {
+  "url": "/audio/cils-v1/B1/t2/p3-x1.mp3",
+  "bytes": 488736,
+  "sec": 81,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GUIDA"
+  ],
+  "scriptMd5": "c6ba2e265c189228896c7538b3dbbeb3"
+ },
+ "B1/t3/p1-x1": {
+  "url": "/audio/cils-v1/B1/t3/p1-x1.mp3",
+  "bytes": 87264,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "4d5970ae69e2ccf1a1a268af9ba1430b"
+ },
+ "B1/t3/p1-x2": {
+  "url": "/audio/cils-v1/B1/t3/p1-x2.mp3",
+  "bytes": 81504,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "b91daf655e2459cf484b4ed17013d42d"
+ },
+ "B1/t3/p1-x3": {
+  "url": "/audio/cils-v1/B1/t3/p1-x3.mp3",
+  "bytes": 81648,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "7415419da477ba06e569d1402b76d342"
+ },
+ "B1/t3/p1-x4": {
+  "url": "/audio/cils-v1/B1/t3/p1-x4.mp3",
+  "bytes": 90576,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "3de3cdb29a4e7ef2488edbef8edc7948"
+ },
+ "B1/t3/p1-x5": {
+  "url": "/audio/cils-v1/B1/t3/p1-x5.mp3",
+  "bytes": 82224,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "d133b5c8ddc3f4923376a838367759ea"
+ },
+ "B1/t3/p1-x6": {
+  "url": "/audio/cils-v1/B1/t3/p1-x6.mp3",
+  "bytes": 78192,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "c6a517c05f7fcf58afad3b7529dd3005"
+ },
+ "B1/t3/p1-x7": {
+  "url": "/audio/cils-v1/B1/t3/p1-x7.mp3",
+  "bytes": 76032,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "1e9813dd1c284a0c1e50ea1011bb37bc"
+ },
+ "B1/t3/p2-x1": {
+  "url": "/audio/cils-v1/B1/t3/p2-x1.mp3",
+  "bytes": 545040,
+  "sec": 91,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "DAVIDE"
+  ],
+  "scriptMd5": "af9992bbbeb9e969c7084fddc031af60"
+ },
+ "B1/t3/p3-x1": {
+  "url": "/audio/cils-v1/B1/t3/p3-x1.mp3",
+  "bytes": 464544,
+  "sec": 77,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "DIRETTRICE"
+  ],
+  "scriptMd5": "5fb936cdf4d9790fbf55d8151962ad6c"
+ },
+ "B1/t4/p1-x1": {
+  "url": "/audio/cils-v1/B1/t4/p1-x1.mp3",
+  "bytes": 58176,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "fb2c6080bac5d537bbe0c49624a4d315"
+ },
+ "B1/t4/p1-x2": {
+  "url": "/audio/cils-v1/B1/t4/p1-x2.mp3",
+  "bytes": 76176,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "d8a2d9145e2064507dc2db2d99406463"
+ },
+ "B1/t4/p1-x3": {
+  "url": "/audio/cils-v1/B1/t4/p1-x3.mp3",
+  "bytes": 76464,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "4df5e87663b486c642023ffb2be297c5"
+ },
+ "B1/t4/p1-x4": {
+  "url": "/audio/cils-v1/B1/t4/p1-x4.mp3",
+  "bytes": 71568,
+  "sec": 12,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "86c15aa423330390a90612929810b210"
+ },
+ "B1/t4/p1-x5": {
+  "url": "/audio/cils-v1/B1/t4/p1-x5.mp3",
+  "bytes": 72864,
+  "sec": 12,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "0c5f13baa01517d6819673a7fc99e433"
+ },
+ "B1/t4/p1-x6": {
+  "url": "/audio/cils-v1/B1/t4/p1-x6.mp3",
+  "bytes": 76752,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "bde820fdccadb6c420d5365106fc3e6c"
+ },
+ "B1/t4/p1-x7": {
+  "url": "/audio/cils-v1/B1/t4/p1-x7.mp3",
+  "bytes": 69696,
+  "sec": 12,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "7f5d9b30174119bbc2bc3d4e4340c76d"
+ },
+ "B1/t4/p2-x1": {
+  "url": "/audio/cils-v1/B1/t4/p2-x1.mp3",
+  "bytes": 513072,
+  "sec": 86,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "AGENTE",
+   "CLIENTE"
+  ],
+  "scriptMd5": "191a54b528271c53e339e6b8e2ee4bd5"
+ },
+ "B1/t4/p3-x1": {
+  "url": "/audio/cils-v1/B1/t4/p3-x1.mp3",
+  "bytes": 581760,
+  "sec": 97,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "CONDUTTRICE",
+   "DOTTORE"
+  ],
+  "scriptMd5": "faffa263160abf88049792c9689d220f"
+ },
+ "B1/t5/p1-x1": {
+  "url": "/audio/cils-v1/B1/t5/p1-x1.mp3",
+  "bytes": 85104,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "bcec73b1d2a46fe70f685776848caa81"
+ },
+ "B1/t5/p1-x2": {
+  "url": "/audio/cils-v1/B1/t5/p1-x2.mp3",
+  "bytes": 80784,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "709b0e2031440bc9ba41463e2dc204e1"
+ },
+ "B1/t5/p1-x3": {
+  "url": "/audio/cils-v1/B1/t5/p1-x3.mp3",
+  "bytes": 87840,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "45db4d7ce642029aac20b21a6277f753"
+ },
+ "B1/t5/p1-x4": {
+  "url": "/audio/cils-v1/B1/t5/p1-x4.mp3",
+  "bytes": 68688,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "3323ad7817ac02a07efb4269370ed950"
+ },
+ "B1/t5/p1-x5": {
+  "url": "/audio/cils-v1/B1/t5/p1-x5.mp3",
+  "bytes": 74448,
+  "sec": 12,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "d9f70bab1ace37753a1c8e57fa6b87be"
+ },
+ "B1/t5/p1-x6": {
+  "url": "/audio/cils-v1/B1/t5/p1-x6.mp3",
+  "bytes": 82368,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "52c3fc07a2c10011c42b98a381ecdd2f"
+ },
+ "B1/t5/p1-x7": {
+  "url": "/audio/cils-v1/B1/t5/p1-x7.mp3",
+  "bytes": 94176,
+  "sec": 16,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "88a50302e4cff8fb77aff63fae534d0f"
+ },
+ "B1/t5/p2-x1": {
+  "url": "/audio/cils-v1/B1/t5/p2-x1.mp3",
+  "bytes": 566640,
+  "sec": 94,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "ROBERTO"
+  ],
+  "scriptMd5": "a44009907203e3e8424ae7b70bdf4250"
+ },
+ "B1/t5/p3-x1": {
+  "url": "/audio/cils-v1/B1/t5/p3-x1.mp3",
+  "bytes": 473904,
+  "sec": 79,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "408ed6413629520e9b9a4f7d39330686"
+ },
+ "B1C/t1/p1-x1": {
+  "url": "/audio/cils-v1/B1C/t1/p1-x1.mp3",
+  "bytes": 94608,
+  "sec": 16,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "d891e259042f79aaf619d74ebe1f5938"
+ },
+ "B1C/t1/p1-x2": {
+  "url": "/audio/cils-v1/B1C/t1/p1-x2.mp3",
+  "bytes": 86256,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "5a76418065cde5c4d19382f00e8876c5"
+ },
+ "B1C/t1/p1-x3": {
+  "url": "/audio/cils-v1/B1C/t1/p1-x3.mp3",
+  "bytes": 63648,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "e7912360febe0f208c381b05debb7116"
+ },
+ "B1C/t1/p1-x4": {
+  "url": "/audio/cils-v1/B1C/t1/p1-x4.mp3",
+  "bytes": 90720,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "1d6bb88a82f4ef79697d169bbb4bcac5"
+ },
+ "B1C/t1/p1-x5": {
+  "url": "/audio/cils-v1/B1C/t1/p1-x5.mp3",
+  "bytes": 102240,
+  "sec": 17,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "df07b7953d1cde11155bd9d7f46a3d74"
+ },
+ "B1C/t1/p1-x6": {
+  "url": "/audio/cils-v1/B1C/t1/p1-x6.mp3",
+  "bytes": 72432,
+  "sec": 12,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "073a28a48273eebf80c5aef402606e22"
+ },
+ "B1C/t1/p2-x1": {
+  "url": "/audio/cils-v1/B1C/t1/p2-x1.mp3",
+  "bytes": 628272,
+  "sec": 105,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "NADIA"
+  ],
+  "scriptMd5": "ed5d5c7df6236d6eb3a9b675c3c54299"
+ },
+ "B1C/t2/p1-x1": {
+  "url": "/audio/cils-v1/B1C/t2/p1-x1.mp3",
+  "bytes": 91728,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "IMPIEGATA"
+  ],
+  "scriptMd5": "335cda40a3b9274ea8a44c42e88203fe"
+ },
+ "B1C/t2/p1-x2": {
+  "url": "/audio/cils-v1/B1C/t2/p1-x2.mp3",
+  "bytes": 77616,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "5f057e3385ef02129c8ba3518db12490"
+ },
+ "B1C/t2/p1-x3": {
+  "url": "/audio/cils-v1/B1C/t2/p1-x3.mp3",
+  "bytes": 63792,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "7bc9a9c1853413622bc14e9982099967"
+ },
+ "B1C/t2/p1-x4": {
+  "url": "/audio/cils-v1/B1C/t2/p1-x4.mp3",
+  "bytes": 68688,
+  "sec": 11,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "7c3893e86639f026960cdc0054d02a60"
+ },
+ "B1C/t2/p1-x5": {
+  "url": "/audio/cils-v1/B1C/t2/p1-x5.mp3",
+  "bytes": 90864,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "c1a4497c73d8810b6773bd0ccb79e4c2"
+ },
+ "B1C/t2/p1-x6": {
+  "url": "/audio/cils-v1/B1C/t2/p1-x6.mp3",
+  "bytes": 62640,
+  "sec": 10,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "835e538975c17bcfb44fed2b92b99988"
+ },
+ "B1C/t2/p2-x1": {
+  "url": "/audio/cils-v1/B1C/t2/p2-x1.mp3",
+  "bytes": 553392,
+  "sec": 92,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "CONDUTTORE",
+   "DOTTORESSA"
+  ],
+  "scriptMd5": "4615f734f48f6706470818f8f874f981"
+ },
+ "B1C/t3/p1-x1": {
+  "url": "/audio/cils-v1/B1C/t3/p1-x1.mp3",
+  "bytes": 86544,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "8dffac2e7cd377a3ae0a7e8abc717df0"
+ },
+ "B1C/t3/p1-x2": {
+  "url": "/audio/cils-v1/B1C/t3/p1-x2.mp3",
+  "bytes": 70560,
+  "sec": 12,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "ff73ac5b3d127fcc26ef0cdde6ff982c"
+ },
+ "B1C/t3/p1-x3": {
+  "url": "/audio/cils-v1/B1C/t3/p1-x3.mp3",
+  "bytes": 77184,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "9d9893391e1418e7cf30fdaeb85ea987"
+ },
+ "B1C/t3/p1-x4": {
+  "url": "/audio/cils-v1/B1C/t3/p1-x4.mp3",
+  "bytes": 67824,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "f1ca3f7fcc2b15b168546fbf852be2f4"
+ },
+ "B1C/t3/p1-x5": {
+  "url": "/audio/cils-v1/B1C/t3/p1-x5.mp3",
+  "bytes": 87840,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "86e4ab1950446349be3fb741ba7af7fb"
+ },
+ "B1C/t3/p1-x6": {
+  "url": "/audio/cils-v1/B1C/t3/p1-x6.mp3",
+  "bytes": 85680,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "ce7f1178992746727f396a1a811b5ddb"
+ },
+ "B1C/t3/p2-x1": {
+  "url": "/audio/cils-v1/B1C/t3/p2-x1.mp3",
+  "bytes": 520416,
+  "sec": 87,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "KWAME"
+  ],
+  "scriptMd5": "cf24213568595764021f78dd6698f92b"
+ },
+ "B1C/t4/p1-x1": {
+  "url": "/audio/cils-v1/B1C/t4/p1-x1.mp3",
+  "bytes": 88560,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "f96457afc8135d9f089acdba310d2ca8"
+ },
+ "B1C/t4/p1-x2": {
+  "url": "/audio/cils-v1/B1C/t4/p1-x2.mp3",
+  "bytes": 78912,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "92a9ec3a10a97875247479df276183c2"
+ },
+ "B1C/t4/p1-x3": {
+  "url": "/audio/cils-v1/B1C/t4/p1-x3.mp3",
+  "bytes": 69840,
+  "sec": 12,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "8a723434c6283e139b19f7ca2e375036"
+ },
+ "B1C/t4/p1-x4": {
+  "url": "/audio/cils-v1/B1C/t4/p1-x4.mp3",
+  "bytes": 70272,
+  "sec": 12,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "694317dfa157619c33f23794028bc13a"
+ },
+ "B1C/t4/p1-x5": {
+  "url": "/audio/cils-v1/B1C/t4/p1-x5.mp3",
+  "bytes": 59040,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "e6e491c3df696fdaaa673b51434be437"
+ },
+ "B1C/t4/p1-x6": {
+  "url": "/audio/cils-v1/B1C/t4/p1-x6.mp3",
+  "bytes": 73872,
+  "sec": 12,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "418330ace62ff50e0787a2a35d99e219"
+ },
+ "B1C/t4/p2-x1": {
+  "url": "/audio/cils-v1/B1C/t4/p2-x1.mp3",
+  "bytes": 547920,
+  "sec": 91,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural",
+   "it-IT-GiuseppeMultilingualNeural"
+  ],
+  "labels": [
+   "AMMINISTRATORE",
+   "SIGNORA RUSSO",
+   "SIGNOR ALI"
+  ],
+  "scriptMd5": "e4715d1ba0731b9aee8a71ed44fe7988"
+ },
+ "B1C/t5/p1-x1": {
+  "url": "/audio/cils-v1/B1C/t5/p1-x1.mp3",
+  "bytes": 49968,
+  "sec": 8,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "5d6417befa4fc05dc97cf6c6051ecfae"
+ },
+ "B1C/t5/p1-x2": {
+  "url": "/audio/cils-v1/B1C/t5/p1-x2.mp3",
+  "bytes": 80064,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "aeb6c35779a32bfeeec35b710caf169f"
+ },
+ "B1C/t5/p1-x3": {
+  "url": "/audio/cils-v1/B1C/t5/p1-x3.mp3",
+  "bytes": 68256,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "5d136591d02de148e409a332bb2c14c7"
+ },
+ "B1C/t5/p1-x4": {
+  "url": "/audio/cils-v1/B1C/t5/p1-x4.mp3",
+  "bytes": 73440,
+  "sec": 12,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "ef3a829c9cb4b618af0b06dde0b1739d"
+ },
+ "B1C/t5/p1-x5": {
+  "url": "/audio/cils-v1/B1C/t5/p1-x5.mp3",
+  "bytes": 53856,
+  "sec": 9,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "00392edd998eb669a8f8cd3e75ec2ba3"
+ },
+ "B1C/t5/p1-x6": {
+  "url": "/audio/cils-v1/B1C/t5/p1-x6.mp3",
+  "bytes": 57744,
+  "sec": 10,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "ca0946668b263e3aa90aaea9dea5a4f7"
+ },
+ "B1C/t5/p2-x1": {
+  "url": "/audio/cils-v1/B1C/t5/p2-x1.mp3",
+  "bytes": 542016,
+  "sec": 90,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "CONDUTTRICE",
+   "FABBRI"
+  ],
+  "scriptMd5": "5077ac0680ec5143900e4c88811108e5"
+ },
+ "B2/t1/p1-x1": {
+  "url": "/audio/cils-v1/B2/t1/p1-x1.mp3",
+  "bytes": 97776,
+  "sec": 16,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "d9ee74e7036646c8b1af1c3d904a973d"
+ },
+ "B2/t1/p1-x2": {
+  "url": "/audio/cils-v1/B2/t1/p1-x2.mp3",
+  "bytes": 90720,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "fe7beb2e88c028e08f8ce992f4b0165d"
+ },
+ "B2/t1/p1-x3": {
+  "url": "/audio/cils-v1/B2/t1/p1-x3.mp3",
+  "bytes": 93456,
+  "sec": 16,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "7584efac38dbe8153dc652a60dae96a9"
+ },
+ "B2/t1/p1-x4": {
+  "url": "/audio/cils-v1/B2/t1/p1-x4.mp3",
+  "bytes": 113904,
+  "sec": 19,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "8fe9789c126a8a7f0b529f046953a25e"
+ },
+ "B2/t1/p1-x5": {
+  "url": "/audio/cils-v1/B2/t1/p1-x5.mp3",
+  "bytes": 99792,
+  "sec": 17,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "2018bc47adbbafe5eae96a9cce4501e2"
+ },
+ "B2/t1/p1-x6": {
+  "url": "/audio/cils-v1/B2/t1/p1-x6.mp3",
+  "bytes": 121680,
+  "sec": 20,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "149cd3b29b588d962d5bc25acd6d5bc0"
+ },
+ "B2/t1/p1-x7": {
+  "url": "/audio/cils-v1/B2/t1/p1-x7.mp3",
+  "bytes": 102240,
+  "sec": 17,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "85b839ce264cef2342453133345dccf6"
+ },
+ "B2/t1/p2-x1": {
+  "url": "/audio/cils-v1/B2/t1/p2-x1.mp3",
+  "bytes": 570096,
+  "sec": 95,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "VALENTINA"
+  ],
+  "scriptMd5": "5b42a69cbf0c6e89566078a47ce58ab5"
+ },
+ "B2/t1/p3-x1": {
+  "url": "/audio/cils-v1/B2/t1/p3-x1.mp3",
+  "bytes": 650880,
+  "sec": 108,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "CONDUTTORE",
+   "GIORGIA"
+  ],
+  "scriptMd5": "62b8cdb73be4c66fd1db0910a8b70452"
+ },
+ "B2/t2/p1-x1": {
+  "url": "/audio/cils-v1/B2/t2/p1-x1.mp3",
+  "bytes": 82656,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "a7c68e2b79dda53d66a979146a4e3883"
+ },
+ "B2/t2/p1-x2": {
+  "url": "/audio/cils-v1/B2/t2/p1-x2.mp3",
+  "bytes": 89280,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "67906d6bdd7239d424baf87fc292751e"
+ },
+ "B2/t2/p1-x3": {
+  "url": "/audio/cils-v1/B2/t2/p1-x3.mp3",
+  "bytes": 121392,
+  "sec": 20,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "f83d0b353a83c075a5291ffdbd12eca6"
+ },
+ "B2/t2/p1-x4": {
+  "url": "/audio/cils-v1/B2/t2/p1-x4.mp3",
+  "bytes": 83520,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "e26bd0b2a6e431ea67d6719937e4517d"
+ },
+ "B2/t2/p1-x5": {
+  "url": "/audio/cils-v1/B2/t2/p1-x5.mp3",
+  "bytes": 64368,
+  "sec": 11,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "512404aa2c93a9b6c68656df1e2fdbfd"
+ },
+ "B2/t2/p1-x6": {
+  "url": "/audio/cils-v1/B2/t2/p1-x6.mp3",
+  "bytes": 88416,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "6319a7968e8c513bf64f3a146e6d802e"
+ },
+ "B2/t2/p1-x7": {
+  "url": "/audio/cils-v1/B2/t2/p1-x7.mp3",
+  "bytes": 82800,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "7cc1586d14916a20e2d42b919092d37a"
+ },
+ "B2/t2/p2-x1": {
+  "url": "/audio/cils-v1/B2/t2/p2-x1.mp3",
+  "bytes": 612144,
+  "sec": 102,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "STEFANO"
+  ],
+  "scriptMd5": "e5dbadd34884d03fe730cfbedbb785ae"
+ },
+ "B2/t2/p3-x1": {
+  "url": "/audio/cils-v1/B2/t2/p3-x1.mp3",
+  "bytes": 685584,
+  "sec": 114,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "RELATRICE"
+  ],
+  "scriptMd5": "de70fbc97b6962fd7dd38f0d1a19b486"
+ },
+ "B2/t3/p1-x1": {
+  "url": "/audio/cils-v1/B2/t3/p1-x1.mp3",
+  "bytes": 103536,
+  "sec": 17,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "4fe23c7bada38e345ea13e3c29faf059"
+ },
+ "B2/t3/p1-x2": {
+  "url": "/audio/cils-v1/B2/t3/p1-x2.mp3",
+  "bytes": 86112,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "47df31f2520e82d2d86f7c5f93b3e5ca"
+ },
+ "B2/t3/p1-x3": {
+  "url": "/audio/cils-v1/B2/t3/p1-x3.mp3",
+  "bytes": 95616,
+  "sec": 16,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "9d436f21f9e7de9d9ab4634dc65a98fe"
+ },
+ "B2/t3/p1-x4": {
+  "url": "/audio/cils-v1/B2/t3/p1-x4.mp3",
+  "bytes": 106848,
+  "sec": 18,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "2eece9b8956ed4fddc931858daeb21aa"
+ },
+ "B2/t3/p1-x5": {
+  "url": "/audio/cils-v1/B2/t3/p1-x5.mp3",
+  "bytes": 89280,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "40ea6fdce265bf8400a2c68d077a80f6"
+ },
+ "B2/t3/p1-x6": {
+  "url": "/audio/cils-v1/B2/t3/p1-x6.mp3",
+  "bytes": 108576,
+  "sec": 18,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "f001160be994cdf3c8e30f48eb8a7051"
+ },
+ "B2/t3/p1-x7": {
+  "url": "/audio/cils-v1/B2/t3/p1-x7.mp3",
+  "bytes": 90144,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "d3bd6e4edf0ff40a83d44938705ca8c4"
+ },
+ "B2/t3/p2-x1": {
+  "url": "/audio/cils-v1/B2/t3/p2-x1.mp3",
+  "bytes": 638352,
+  "sec": 106,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "FRANCESCA"
+  ],
+  "scriptMd5": "9d449f0a17cb9169f9209f9dfcd8d3cc"
+ },
+ "B2/t3/p3-x1": {
+  "url": "/audio/cils-v1/B2/t3/p3-x1.mp3",
+  "bytes": 642240,
+  "sec": 107,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "CONDUTTRICE",
+   "ASSESSORE"
+  ],
+  "scriptMd5": "183ce5acd8d5ca825b48dbac8cccae63"
+ },
+ "B2/t4/p1-x1": {
+  "url": "/audio/cils-v1/B2/t4/p1-x1.mp3",
+  "bytes": 82656,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "0dd638677aa232b9f5673df507c75ce3"
+ },
+ "B2/t4/p1-x2": {
+  "url": "/audio/cils-v1/B2/t4/p1-x2.mp3",
+  "bytes": 88416,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "8a3645de7ac830dfead8056bd653dc10"
+ },
+ "B2/t4/p1-x3": {
+  "url": "/audio/cils-v1/B2/t4/p1-x3.mp3",
+  "bytes": 99936,
+  "sec": 17,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "6ea453819522636ba89eed8ca073e8af"
+ },
+ "B2/t4/p1-x4": {
+  "url": "/audio/cils-v1/B2/t4/p1-x4.mp3",
+  "bytes": 85824,
+  "sec": 14,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "a9a222eec7a597bc8acd35b561a66462"
+ },
+ "B2/t4/p1-x5": {
+  "url": "/audio/cils-v1/B2/t4/p1-x5.mp3",
+  "bytes": 85968,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "b3682903d7e6141ae1b1616ad8d12d6c"
+ },
+ "B2/t4/p1-x6": {
+  "url": "/audio/cils-v1/B2/t4/p1-x6.mp3",
+  "bytes": 88992,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "bfb06c085bac36ddc25db03ac06c0953"
+ },
+ "B2/t4/p1-x7": {
+  "url": "/audio/cils-v1/B2/t4/p1-x7.mp3",
+  "bytes": 78912,
+  "sec": 13,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "0ff2d64f11be08d0939ad3a3c0a1eba3"
+ },
+ "B2/t4/p2-x1": {
+  "url": "/audio/cils-v1/B2/t4/p2-x1.mp3",
+  "bytes": 633600,
+  "sec": 106,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "KARIM"
+  ],
+  "scriptMd5": "caa04c615ef4f03baedf21ab99629b48"
+ },
+ "B2/t4/p3-x1": {
+  "url": "/audio/cils-v1/B2/t4/p3-x1.mp3",
+  "bytes": 722016,
+  "sec": 120,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "08f579d26fea82b11a8a43a737693910"
+ },
+ "B2/t5/p1-x1": {
+  "url": "/audio/cils-v1/B2/t5/p1-x1.mp3",
+  "bytes": 114048,
+  "sec": 19,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "8e1daabbf24402ac1aeb3685cc46c59f"
+ },
+ "B2/t5/p1-x2": {
+  "url": "/audio/cils-v1/B2/t5/p1-x2.mp3",
+  "bytes": 90720,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "0370e7c31db1fca102b5e6f688a8ea2a"
+ },
+ "B2/t5/p1-x3": {
+  "url": "/audio/cils-v1/B2/t5/p1-x3.mp3",
+  "bytes": 97632,
+  "sec": 16,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "b3b8542664df85fb3fab64b10d18c231"
+ },
+ "B2/t5/p1-x4": {
+  "url": "/audio/cils-v1/B2/t5/p1-x4.mp3",
+  "bytes": 98640,
+  "sec": 16,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "04a77458be1661e8ce10d0e4b4da196c"
+ },
+ "B2/t5/p1-x5": {
+  "url": "/audio/cils-v1/B2/t5/p1-x5.mp3",
+  "bytes": 87840,
+  "sec": 15,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "08dddf1c4c792f5e6d8b053f8b4211ae"
+ },
+ "B2/t5/p1-x6": {
+  "url": "/audio/cils-v1/B2/t5/p1-x6.mp3",
+  "bytes": 94608,
+  "sec": 16,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "4497d4127d0bac5c6102efa48b8a2b0a"
+ },
+ "B2/t5/p1-x7": {
+  "url": "/audio/cils-v1/B2/t5/p1-x7.mp3",
+  "bytes": 87408,
+  "sec": 15,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "92434d14834db6fade242c7241b37368"
+ },
+ "B2/t5/p2-x1": {
+  "url": "/audio/cils-v1/B2/t5/p2-x1.mp3",
+  "bytes": 633456,
+  "sec": 106,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "LUCIA"
+  ],
+  "scriptMd5": "7d28646e017aa25697e28d5f9d2beb07"
+ },
+ "B2/t5/p3-x1": {
+  "url": "/audio/cils-v1/B2/t5/p3-x1.mp3",
+  "bytes": 600768,
+  "sec": 100,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "RELATRICE"
+  ],
+  "scriptMd5": "e3de19fe09b740d0062c5ce95b1a94ba"
+ },
+ "C1/t1/p1-x1": {
+  "url": "/audio/cils-v1/C1/t1/p1-x1.mp3",
+  "bytes": 182448,
+  "sec": 30,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "2d5209d89ed055a35f51816b5b182a83"
+ },
+ "C1/t1/p1-x2": {
+  "url": "/audio/cils-v1/C1/t1/p1-x2.mp3",
+  "bytes": 214848,
+  "sec": 36,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "10ebb842d5aa878c631cedf6265e303d"
+ },
+ "C1/t1/p1-x3": {
+  "url": "/audio/cils-v1/C1/t1/p1-x3.mp3",
+  "bytes": 187632,
+  "sec": 31,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "48d208d43f28bd2f0a13fd196adca59c"
+ },
+ "C1/t1/p1-x4": {
+  "url": "/audio/cils-v1/C1/t1/p1-x4.mp3",
+  "bytes": 186912,
+  "sec": 31,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "0d864e10a43b3a7963d75c2a0e0a7751"
+ },
+ "C1/t1/p1-x5": {
+  "url": "/audio/cils-v1/C1/t1/p1-x5.mp3",
+  "bytes": 209664,
+  "sec": 35,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "0085eedbc3fed0dc9a9f61011601cd53"
+ },
+ "C1/t1/p1-x6": {
+  "url": "/audio/cils-v1/C1/t1/p1-x6.mp3",
+  "bytes": 206640,
+  "sec": 34,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "18c26896413a274eb32e118ee1d97603"
+ },
+ "C1/t1/p1-x7": {
+  "url": "/audio/cils-v1/C1/t1/p1-x7.mp3",
+  "bytes": 199728,
+  "sec": 33,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "b09f7f4c9d2fbf5fff882aa5f76cf562"
+ },
+ "C1/t1/p2-x1": {
+  "url": "/audio/cils-v1/C1/t1/p2-x1.mp3",
+  "bytes": 1235520,
+  "sec": 206,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "CHIARA"
+  ],
+  "scriptMd5": "38315cbf2d03a6aaec8260a7212d607f"
+ },
+ "C1/t1/p3-x1": {
+  "url": "/audio/cils-v1/C1/t1/p3-x1.mp3",
+  "bytes": 1131552,
+  "sec": 189,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "PROFESSORE"
+  ],
+  "scriptMd5": "51d3b16df259254c1e2289ad5087af2a"
+ },
+ "C1/t2/p1-x1": {
+  "url": "/audio/cils-v1/C1/t2/p1-x1.mp3",
+  "bytes": 227520,
+  "sec": 38,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "363df5a5dbabcfead0dab780db18ae01"
+ },
+ "C1/t2/p1-x2": {
+  "url": "/audio/cils-v1/C1/t2/p1-x2.mp3",
+  "bytes": 199728,
+  "sec": 33,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "b8a5dae319c8f158e0a99fdd131b9fd1"
+ },
+ "C1/t2/p1-x3": {
+  "url": "/audio/cils-v1/C1/t2/p1-x3.mp3",
+  "bytes": 190080,
+  "sec": 32,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "fc76d075836b57831ec7da86aabeb4ab"
+ },
+ "C1/t2/p1-x4": {
+  "url": "/audio/cils-v1/C1/t2/p1-x4.mp3",
+  "bytes": 147312,
+  "sec": 25,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "4376bcff53712650e2028f2ce9772302"
+ },
+ "C1/t2/p1-x5": {
+  "url": "/audio/cils-v1/C1/t2/p1-x5.mp3",
+  "bytes": 190944,
+  "sec": 32,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "a8361bab24f66272ec8b6665d529a74d"
+ },
+ "C1/t2/p1-x6": {
+  "url": "/audio/cils-v1/C1/t2/p1-x6.mp3",
+  "bytes": 172224,
+  "sec": 29,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "fe26a7b56c4a20ecd6321162130e6bc5"
+ },
+ "C1/t2/p1-x7": {
+  "url": "/audio/cils-v1/C1/t2/p1-x7.mp3",
+  "bytes": 186192,
+  "sec": 31,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "66cab0865a9dfb5e8c4675e38dfbda74"
+ },
+ "C1/t2/p2-x1": {
+  "url": "/audio/cils-v1/C1/t2/p2-x1.mp3",
+  "bytes": 1101312,
+  "sec": 184,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "ELENA"
+  ],
+  "scriptMd5": "a144285c5cb08cd020641a48d7e8a869"
+ },
+ "C1/t2/p3-x1": {
+  "url": "/audio/cils-v1/C1/t2/p3-x1.mp3",
+  "bytes": 1138176,
+  "sec": 190,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "CONDUTTORE",
+   "SOCIOLOGA"
+  ],
+  "scriptMd5": "30e9da049bbb472b3feef5b51c5c3267"
+ },
+ "C1/t3/p1-x1": {
+  "url": "/audio/cils-v1/C1/t3/p1-x1.mp3",
+  "bytes": 275184,
+  "sec": 46,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "679b3e953b4437f421d8dfc7da5742e7"
+ },
+ "C1/t3/p1-x2": {
+  "url": "/audio/cils-v1/C1/t3/p1-x2.mp3",
+  "bytes": 245376,
+  "sec": 41,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "75b805262c2073b80a89d046f7420ef4"
+ },
+ "C1/t3/p1-x3": {
+  "url": "/audio/cils-v1/C1/t3/p1-x3.mp3",
+  "bytes": 211104,
+  "sec": 35,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "8ba3e1356cd3ed9b9867d18c79e9bfcb"
+ },
+ "C1/t3/p1-x4": {
+  "url": "/audio/cils-v1/C1/t3/p1-x4.mp3",
+  "bytes": 186336,
+  "sec": 31,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "4c57b5a3edde7ae5acbcb554241a244d"
+ },
+ "C1/t3/p1-x5": {
+  "url": "/audio/cils-v1/C1/t3/p1-x5.mp3",
+  "bytes": 150048,
+  "sec": 25,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "4ee8f4eb4dd7f047631804a5618eeea4"
+ },
+ "C1/t3/p1-x6": {
+  "url": "/audio/cils-v1/C1/t3/p1-x6.mp3",
+  "bytes": 150192,
+  "sec": 25,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "8266ad512f0d1b5bf8e44c9b5c48e350"
+ },
+ "C1/t3/p1-x7": {
+  "url": "/audio/cils-v1/C1/t3/p1-x7.mp3",
+  "bytes": 197424,
+  "sec": 33,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "20d945adec6de0632aa10cc77bf55f20"
+ },
+ "C1/t3/p2-x1": {
+  "url": "/audio/cils-v1/C1/t3/p2-x1.mp3",
+  "bytes": 1277424,
+  "sec": 213,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "ANDREA"
+  ],
+  "scriptMd5": "85257fdc5d9d71a3008e84e1fed5d942"
+ },
+ "C1/t3/p3-x1": {
+  "url": "/audio/cils-v1/C1/t3/p3-x1.mp3",
+  "bytes": 1125216,
+  "sec": 188,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "RELATORE"
+  ],
+  "scriptMd5": "6492d0efab91dae2da8fbcd9ae41b509"
+ },
+ "C1/t4/p1-x1": {
+  "url": "/audio/cils-v1/C1/t4/p1-x1.mp3",
+  "bytes": 285120,
+  "sec": 48,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "87e1294da8e50df5f0698ef526b38971"
+ },
+ "C1/t4/p1-x2": {
+  "url": "/audio/cils-v1/C1/t4/p1-x2.mp3",
+  "bytes": 238464,
+  "sec": 40,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "39c532509504423c350d8d6f883236d1"
+ },
+ "C1/t4/p1-x3": {
+  "url": "/audio/cils-v1/C1/t4/p1-x3.mp3",
+  "bytes": 213408,
+  "sec": 36,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "b58e85f97e604b43895ff3e0a04bf8d0"
+ },
+ "C1/t4/p1-x4": {
+  "url": "/audio/cils-v1/C1/t4/p1-x4.mp3",
+  "bytes": 196416,
+  "sec": 33,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "ec757480507045e635152106e9e770ca"
+ },
+ "C1/t4/p1-x5": {
+  "url": "/audio/cils-v1/C1/t4/p1-x5.mp3",
+  "bytes": 222912,
+  "sec": 37,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "ac476e85467ed70f393c112fa9c5c236"
+ },
+ "C1/t4/p1-x6": {
+  "url": "/audio/cils-v1/C1/t4/p1-x6.mp3",
+  "bytes": 198432,
+  "sec": 33,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "f823565b18a4265a1616a69e610f8ac5"
+ },
+ "C1/t4/p1-x7": {
+  "url": "/audio/cils-v1/C1/t4/p1-x7.mp3",
+  "bytes": 196560,
+  "sec": 33,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "186e4b31b078d840fb6957369518258d"
+ },
+ "C1/t4/p2-x1": {
+  "url": "/audio/cils-v1/C1/t4/p2-x1.mp3",
+  "bytes": 1080432,
+  "sec": 180,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "MARTINA"
+  ],
+  "scriptMd5": "2795a7789bf7b8a5b305aed188aab879"
+ },
+ "C1/t4/p3-x1": {
+  "url": "/audio/cils-v1/C1/t4/p3-x1.mp3",
+  "bytes": 892368,
+  "sec": 149,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GUIDA"
+  ],
+  "scriptMd5": "9c4d13231191d8a83ede873cdcb9f05e"
+ },
+ "C1/t5/p1-x1": {
+  "url": "/audio/cils-v1/C1/t5/p1-x1.mp3",
+  "bytes": 332352,
+  "sec": 55,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "2bec2fee8e86e198da63a42ca1d30b17"
+ },
+ "C1/t5/p1-x2": {
+  "url": "/audio/cils-v1/C1/t5/p1-x2.mp3",
+  "bytes": 238752,
+  "sec": 40,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "0b3d51047dbee541e5c48d16536ac074"
+ },
+ "C1/t5/p1-x3": {
+  "url": "/audio/cils-v1/C1/t5/p1-x3.mp3",
+  "bytes": 232848,
+  "sec": 39,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "1d33159e01c98e89ff9df1535aeda4a1"
+ },
+ "C1/t5/p1-x4": {
+  "url": "/audio/cils-v1/C1/t5/p1-x4.mp3",
+  "bytes": 182160,
+  "sec": 30,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "63cbf510da779188b28791b8bd7dc3e8"
+ },
+ "C1/t5/p1-x5": {
+  "url": "/audio/cils-v1/C1/t5/p1-x5.mp3",
+  "bytes": 190944,
+  "sec": 32,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "f4f7f60cafb70740875229f839935ba6"
+ },
+ "C1/t5/p1-x6": {
+  "url": "/audio/cils-v1/C1/t5/p1-x6.mp3",
+  "bytes": 204912,
+  "sec": 34,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "c0dd98eb8f75dc45b18c31ee318df6d6"
+ },
+ "C1/t5/p1-x7": {
+  "url": "/audio/cils-v1/C1/t5/p1-x7.mp3",
+  "bytes": 217872,
+  "sec": 36,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "db5de51a87d5820fc0bc9522d2ce4d10"
+ },
+ "C1/t5/p2-x1": {
+  "url": "/audio/cils-v1/C1/t5/p2-x1.mp3",
+  "bytes": 1117728,
+  "sec": 186,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "STEFANO"
+  ],
+  "scriptMd5": "b1615e5a67be27ada4d82986a8c6ed33"
+ },
+ "C1/t5/p3-x1": {
+  "url": "/audio/cils-v1/C1/t5/p3-x1.mp3",
+  "bytes": 957600,
+  "sec": 160,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "PROFESSORESSA"
+  ],
+  "scriptMd5": "7e550addbc73d0017dce26a48ac5e216"
+ },
+ "C2/t1/p1-x1": {
+  "url": "/audio/cils-v1/C2/t1/p1-x1.mp3",
+  "bytes": 355968,
+  "sec": 59,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "37e845ba6c5c18ab6f6932a24fc8cd1a"
+ },
+ "C2/t1/p1-x2": {
+  "url": "/audio/cils-v1/C2/t1/p1-x2.mp3",
+  "bytes": 268992,
+  "sec": 45,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "3f39269b298b2ff83cfea31f945b6a04"
+ },
+ "C2/t1/p1-x3": {
+  "url": "/audio/cils-v1/C2/t1/p1-x3.mp3",
+  "bytes": 282672,
+  "sec": 47,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "0d0ec551122b4e5efea5fa7ef54f7b9a"
+ },
+ "C2/t1/p1-x4": {
+  "url": "/audio/cils-v1/C2/t1/p1-x4.mp3",
+  "bytes": 226512,
+  "sec": 38,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "009361216b343441cc241417fb5414a0"
+ },
+ "C2/t1/p1-x5": {
+  "url": "/audio/cils-v1/C2/t1/p1-x5.mp3",
+  "bytes": 294768,
+  "sec": 49,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "95807d1097b9728caed187f6bbdc4a4b"
+ },
+ "C2/t1/p1-x6": {
+  "url": "/audio/cils-v1/C2/t1/p1-x6.mp3",
+  "bytes": 244944,
+  "sec": 41,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "7a9b9f5af6e183fffba42c256e253191"
+ },
+ "C2/t1/p1-x7": {
+  "url": "/audio/cils-v1/C2/t1/p1-x7.mp3",
+  "bytes": 252864,
+  "sec": 42,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "96d70f264b4affbe8922d64515ce63a5"
+ },
+ "C2/t1/p2-x1": {
+  "url": "/audio/cils-v1/C2/t1/p2-x1.mp3",
+  "bytes": 1539072,
+  "sec": 257,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "LAURA"
+  ],
+  "scriptMd5": "4e0cddd53c643788184ca7bca788e2b8"
+ },
+ "C2/t1/p3-x1": {
+  "url": "/audio/cils-v1/C2/t1/p3-x1.mp3",
+  "bytes": 1424592,
+  "sec": 237,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "RELATORE"
+  ],
+  "scriptMd5": "a8c75848bce3d8035a31b1c243c41941"
+ },
+ "C2/t2/p1-x1": {
+  "url": "/audio/cils-v1/C2/t2/p1-x1.mp3",
+  "bytes": 326592,
+  "sec": 54,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "ae6b4a45f2f861537cc3387c3ea86628"
+ },
+ "C2/t2/p1-x2": {
+  "url": "/audio/cils-v1/C2/t2/p1-x2.mp3",
+  "bytes": 354240,
+  "sec": 59,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "7b4c98e898d07c63f6135b5b432b4872"
+ },
+ "C2/t2/p1-x3": {
+  "url": "/audio/cils-v1/C2/t2/p1-x3.mp3",
+  "bytes": 304128,
+  "sec": 51,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "a1597207639240c193e230ca595f60c8"
+ },
+ "C2/t2/p1-x4": {
+  "url": "/audio/cils-v1/C2/t2/p1-x4.mp3",
+  "bytes": 246816,
+  "sec": 41,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "81812c754b755e87581ed2bff7345211"
+ },
+ "C2/t2/p1-x5": {
+  "url": "/audio/cils-v1/C2/t2/p1-x5.mp3",
+  "bytes": 263520,
+  "sec": 44,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "6898d788c9c2c5765276d4d65049cc9a"
+ },
+ "C2/t2/p1-x6": {
+  "url": "/audio/cils-v1/C2/t2/p1-x6.mp3",
+  "bytes": 248544,
+  "sec": 41,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "180562be8921ee536dc0a52caa7c8222"
+ },
+ "C2/t2/p1-x7": {
+  "url": "/audio/cils-v1/C2/t2/p1-x7.mp3",
+  "bytes": 275328,
+  "sec": 46,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "f3652dbfc734886b6e823bdf434df00b"
+ },
+ "C2/t2/p2-x1": {
+  "url": "/audio/cils-v1/C2/t2/p2-x1.mp3",
+  "bytes": 1528416,
+  "sec": 255,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "MARCO"
+  ],
+  "scriptMd5": "cce069a068bac9c07bf35e25f9b2b6ce"
+ },
+ "C2/t2/p3-x1": {
+  "url": "/audio/cils-v1/C2/t2/p3-x1.mp3",
+  "bytes": 1314288,
+  "sec": 219,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "NARRATRICE"
+  ],
+  "scriptMd5": "8fc383fcf87e736d2dc2d4cb1180ff15"
+ },
+ "C2/t3/p1-x1": {
+  "url": "/audio/cils-v1/C2/t3/p1-x1.mp3",
+  "bytes": 324720,
+  "sec": 54,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "cc6df04e4f81b92864adb4cd8618fb9d"
+ },
+ "C2/t3/p1-x2": {
+  "url": "/audio/cils-v1/C2/t3/p1-x2.mp3",
+  "bytes": 274608,
+  "sec": 46,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "feb670ce8065ecbf9cd6178fb1e46cd6"
+ },
+ "C2/t3/p1-x3": {
+  "url": "/audio/cils-v1/C2/t3/p1-x3.mp3",
+  "bytes": 294192,
+  "sec": 49,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "b204309760a6d6ea22b90032ca3c6d8d"
+ },
+ "C2/t3/p1-x4": {
+  "url": "/audio/cils-v1/C2/t3/p1-x4.mp3",
+  "bytes": 232128,
+  "sec": 39,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "dfacd6575b2f15c165fd2ca6e9b98849"
+ },
+ "C2/t3/p1-x5": {
+  "url": "/audio/cils-v1/C2/t3/p1-x5.mp3",
+  "bytes": 295776,
+  "sec": 49,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "37ae3fe0da18fffd15b6e905712b6bd4"
+ },
+ "C2/t3/p1-x6": {
+  "url": "/audio/cils-v1/C2/t3/p1-x6.mp3",
+  "bytes": 254592,
+  "sec": 42,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "356d435d0db16925f9c34c4d679d70e1"
+ },
+ "C2/t3/p1-x7": {
+  "url": "/audio/cils-v1/C2/t3/p1-x7.mp3",
+  "bytes": 263664,
+  "sec": 44,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "566b03667f510db103b785bdbbadf749"
+ },
+ "C2/t3/p2-x1": {
+  "url": "/audio/cils-v1/C2/t3/p2-x1.mp3",
+  "bytes": 1581552,
+  "sec": 264,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "FRANCESCA"
+  ],
+  "scriptMd5": "04029b590ef26865df968c67392b63b1"
+ },
+ "C2/t3/p3-x1": {
+  "url": "/audio/cils-v1/C2/t3/p3-x1.mp3",
+  "bytes": 1517328,
+  "sec": 253,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "PROFESSORE"
+  ],
+  "scriptMd5": "be8908d523cb342c8d4164be68e9a390"
+ },
+ "C2/t4/p1-x1": {
+  "url": "/audio/cils-v1/C2/t4/p1-x1.mp3",
+  "bytes": 338400,
+  "sec": 56,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "6a76e92769c6eb28ecbfaf9ddc9691f9"
+ },
+ "C2/t4/p1-x2": {
+  "url": "/audio/cils-v1/C2/t4/p1-x2.mp3",
+  "bytes": 314928,
+  "sec": 52,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "a6ccdbc673c767113304d4688cf6ead3"
+ },
+ "C2/t4/p1-x3": {
+  "url": "/audio/cils-v1/C2/t4/p1-x3.mp3",
+  "bytes": 277488,
+  "sec": 46,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "35c02a2b3507f9aec9e3b488f0c881ed"
+ },
+ "C2/t4/p1-x4": {
+  "url": "/audio/cils-v1/C2/t4/p1-x4.mp3",
+  "bytes": 258048,
+  "sec": 43,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "21764e20b12b9235b7ec200c5b9413d2"
+ },
+ "C2/t4/p1-x5": {
+  "url": "/audio/cils-v1/C2/t4/p1-x5.mp3",
+  "bytes": 289872,
+  "sec": 48,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "6c3d25b1a817aca2057281968f5f59a6"
+ },
+ "C2/t4/p1-x6": {
+  "url": "/audio/cils-v1/C2/t4/p1-x6.mp3",
+  "bytes": 259344,
+  "sec": 43,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "c3b44c09902c16ef192ad31c1b852b9e"
+ },
+ "C2/t4/p1-x7": {
+  "url": "/audio/cils-v1/C2/t4/p1-x7.mp3",
+  "bytes": 241344,
+  "sec": 40,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "11255de8f1dc15195b1bd5e816ebed68"
+ },
+ "C2/t4/p2-x1": {
+  "url": "/audio/cils-v1/C2/t4/p2-x1.mp3",
+  "bytes": 1601712,
+  "sec": 267,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "DAVIDE"
+  ],
+  "scriptMd5": "95af781ed7fcbe8ffdcb7a7bb0629d1b"
+ },
+ "C2/t4/p3-x1": {
+  "url": "/audio/cils-v1/C2/t4/p3-x1.mp3",
+  "bytes": 1391904,
+  "sec": 232,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "RELATRICE"
+  ],
+  "scriptMd5": "8919e2b4122c2688a8e07cd30af71786"
+ },
+ "C2/t5/p1-x1": {
+  "url": "/audio/cils-v1/C2/t5/p1-x1.mp3",
+  "bytes": 314496,
+  "sec": 52,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "9d387bdeedac579d86c0c1a62f7bc3de"
+ },
+ "C2/t5/p1-x2": {
+  "url": "/audio/cils-v1/C2/t5/p1-x2.mp3",
+  "bytes": 272736,
+  "sec": 45,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "8aa3b1f2b74f4c6873a6fc8c824d358a"
+ },
+ "C2/t5/p1-x3": {
+  "url": "/audio/cils-v1/C2/t5/p1-x3.mp3",
+  "bytes": 271440,
+  "sec": 45,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "bf9ed4accf51f5943289c1b8dc5a3610"
+ },
+ "C2/t5/p1-x4": {
+  "url": "/audio/cils-v1/C2/t5/p1-x4.mp3",
+  "bytes": 269568,
+  "sec": 45,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "VOCE"
+  ],
+  "scriptMd5": "ed08698890dc795219b5177d8396d95d"
+ },
+ "C2/t5/p1-x5": {
+  "url": "/audio/cils-v1/C2/t5/p1-x5.mp3",
+  "bytes": 289728,
+  "sec": 48,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "DONNA",
+   "UOMO"
+  ],
+  "scriptMd5": "453c4d03e76d879c2ebe75a2a70a24da"
+ },
+ "C2/t5/p1-x6": {
+  "url": "/audio/cils-v1/C2/t5/p1-x6.mp3",
+  "bytes": 296064,
+  "sec": 49,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "SPEAKER"
+  ],
+  "scriptMd5": "cd7bd5dca7087a968fe37e3fb6d12827"
+ },
+ "C2/t5/p1-x7": {
+  "url": "/audio/cils-v1/C2/t5/p1-x7.mp3",
+  "bytes": 262368,
+  "sec": 44,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "UOMO",
+   "DONNA"
+  ],
+  "scriptMd5": "aa0ad2de621ca797d072aeb1c04d6a8c"
+ },
+ "C2/t5/p2-x1": {
+  "url": "/audio/cils-v1/C2/t5/p2-x1.mp3",
+  "bytes": 1347408,
+  "sec": 225,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "labels": [
+   "GIORNALISTA",
+   "SARA"
+  ],
+  "scriptMd5": "18e06a7d6c4a82a90e70531f6bcbee8a"
+ },
+ "C2/t5/p3-x1": {
+  "url": "/audio/cils-v1/C2/t5/p3-x1.mp3",
+  "bytes": 1486080,
+  "sec": 248,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "labels": [
+   "PROFESSORE"
+  ],
+  "scriptMd5": "8a6d7802c770df32fa241593d9469219"
+ }
+}

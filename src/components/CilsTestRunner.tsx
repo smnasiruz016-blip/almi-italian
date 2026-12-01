@@ -1,0 +1,269 @@
+"use client";
+
+// RR-427 · one section of a CILS content-v1 practice test.
+//
+// Receives a ServedSection (@/lib/cils-v1/types): questions, options and texts, never a key.
+// Ascolto scripts are not in it at all — only the audio URL — and come back from the marking
+// route as `transcripts` after submission. Marking is done by /api/it/cils-v1/submit on the
+// server; everything this component shows after submission comes from that reply, and the
+// explanations and transcripts go through RevealAfterSubmit.
+//
+// The section timer is the pack's own `minutes` for this section. The start time is kept in
+// sessionStorage, so a reload does not restart the clock; at zero the section is submitted
+// as it stands.
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { SectionResult, ServedItem, ServedPart, ServedSection } from "@/lib/cils-v1/types";
+import { RevealAfterSubmit } from "@/components/RevealAfterSubmit";
+import { AudioPlay } from "@/components/PracticeRunner";
+
+const LETTERS = "abcdefghijklmnopqrstuvwxyz";
+const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+
+export function CilsTestRunner({ section }: { section: ServedSection }) {
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [result, setResult] = useState<SectionResult | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [left, setLeft] = useState(section.minutes * 60);
+  const startKey = `cilsv1:${section.levelSlug}:${section.test}:${section.slug}:start`;
+  const sent = useRef(false);
+
+  const set = (id: string, v: string) => setAnswers((a) => ({ ...a, [id]: v }));
+  const answered = Object.values(answers).filter((v) => v.trim()).length;
+
+  const submit = useCallback(async () => {
+    if (sent.current) return;
+    sent.current = true;
+    setBusy(true);
+    setError(null);
+    try {
+      const r = await fetch("/api/it/cils-v1/submit", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ level: section.levelSlug, test: section.test, section: section.slug, answers }),
+      });
+      const j = await r.json();
+      if (!r.ok || !j.ok) {
+        sent.current = false;
+        setError(j.error ?? "The section could not be marked. Try again.");
+      } else {
+        setResult(j as SectionResult);
+        try { sessionStorage.removeItem(startKey); } catch { /* storage unavailable */ }
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    } catch {
+      sent.current = false;
+      setError("Network error: the section was not marked. Try again.");
+    } finally {
+      setBusy(false);
+    }
+  }, [answers, section.levelSlug, section.test, section.slug, startKey]);
+
+  // The section clock.
+  useEffect(() => {
+    if (result) return;
+    let start = Date.now();
+    try {
+      const s = Number(sessionStorage.getItem(startKey));
+      if (s > 0) start = s;
+      else sessionStorage.setItem(startKey, String(start));
+    } catch { /* storage unavailable: the clock starts on this load */ }
+    const tick = () => setLeft(Math.max(0, section.minutes * 60 - Math.floor((Date.now() - start) / 1000)));
+    tick();
+    const t = setInterval(tick, 1000);
+    return () => clearInterval(t);
+  }, [result, section.minutes, startKey]);
+
+  const submitRef = useRef(submit);
+  useEffect(() => { submitRef.current = submit; }, [submit]);
+  useEffect(() => {
+    if (left === 0 && !result && !sent.current) void submitRef.current();
+  }, [left, result]);
+
+  const done = result !== null;
+
+  return (
+    <div className="space-y-6">
+      <div className="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-almi-line bg-almi-paper px-4 py-2 text-sm">
+        <span className="font-medium text-almi-ink">{done ? "Section closed" : `Time left ${fmt(left)}`}</span>
+        <span className="text-almi-text-muted">
+          {section.minutes} min · {answered}/{section.total} answered
+        </span>
+      </div>
+
+      {result && (
+        <div className="rounded-2xl border-2 border-almi-coral bg-almi-paper p-5" role="status">
+          <p className="text-xs font-semibold uppercase tracking-widest text-almi-coral-text">{result.label}</p>
+          <p className="mt-2 text-3xl font-bold text-almi-ink">
+            {result.score} / {result.total}
+          </p>
+          <p className="mt-2 text-sm text-almi-text">{result.note}</p>
+          <p className="mt-1 text-sm text-almi-text">Practice score only: the official CILS result comes only from the Università per Stranieri di Siena.</p>
+        </div>
+      )}
+
+      {section.parts.map((p, pi) => (
+        <PartView
+          key={pi}
+          part={p}
+          partIndex={pi}
+          isListening={section.key === "asc"}
+          answers={answers}
+          set={set}
+          result={result}
+          done={done}
+        />
+      ))}
+
+      {error && <p className="rounded-lg border border-almi-line bg-almi-bg-peach/40 p-3 text-sm text-almi-text">{error}</p>}
+
+      {!done && (
+        <div className="flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            onClick={() => void submit()}
+            disabled={busy}
+            className="rounded-full bg-almi-coral px-6 py-2.5 font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-50"
+          >
+            {busy ? "Marking…" : "Submit section"}
+          </button>
+          <span className="text-sm text-almi-text-muted">{section.total - answered} not answered yet</span>
+        </div>
+      )}
+    </div>
+  );
+}
+
+  function PartView({ part, partIndex, isListening, answers, set, result, done }: {
+    part: ServedPart; partIndex: number; isListening: boolean; done: boolean;
+    answers: Record<string, string>; set: (id: string, v: string) => void; result: SectionResult | null;
+  }) {
+    const used = useMemo(() => new Set(part.items.filter((i) => i.kind === "S").map((i) => answers[i.id]).filter(Boolean)), [part, answers]);
+    const transcripts = result?.transcripts?.[partIndex];
+    return (
+      <section className="rounded-2xl border border-almi-line bg-almi-paper p-5">
+        <h2 className="text-lg font-semibold text-almi-ink">{part.head}</h2>
+        <p className="mt-1 text-sm text-almi-text">{part.anweisung}</p>
+
+        {part.texts.map((x, xi) => (
+          <div key={xi} className="mt-4">
+            <p className="text-xs font-semibold uppercase tracking-wide text-almi-text-muted">{x.title}</p>
+            {isListening ? (
+              // The section bank's two-play player (no scrubbing, no caption track: the caption
+              // would be the answer — see the note in PracticeRunner). The script is revealed
+              // below after submission.
+              <div className="mt-2"><AudioPlay url={x.audio?.url} title={x.title} /></div>
+            ) : (
+              <p className="mt-2 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{x.body}</p>
+            )}
+            {transcripts?.[xi] && (
+              <RevealAfterSubmit submitted={done} label="Show the transcript">
+                {transcripts[xi].body}
+              </RevealAfterSubmit>
+            )}
+          </div>
+        ))}
+
+        {part.ads.length > 0 && (
+          <ul className="mt-4 space-y-2 text-sm text-almi-text">
+            {part.ads.map((a) => (
+              <li key={a.id} className="rounded-lg bg-almi-bg-peach/30 p-2">
+                <span className="font-semibold text-almi-ink">{a.id})</span> {a.text}
+              </li>
+            ))}
+          </ul>
+        )}
+
+        <ol className="mt-4 space-y-4">
+          {part.items.map((it) => (
+            <li key={it.id}>
+              <ItemView item={it} part={part} value={answers[it.id] ?? ""} onChange={(v) => set(it.id, v)} used={used} result={result} done={done} />
+            </li>
+          ))}
+        </ol>
+      </section>
+    );
+  }
+
+  function ItemView({ item, part, value, onChange, used, result, done }: {
+    item: ServedItem; part: ServedPart; value: string; onChange: (v: string) => void; used: Set<string>; result: SectionResult | null; done: boolean;
+  }) {
+    const m = result?.items[item.id];
+    const mark = m ? (m.correct ? "✓" : "✗") : null;
+    return (
+      <div>
+        <p className="text-sm font-medium text-almi-ink">
+          {mark && <span aria-label={m!.correct ? "correct" : "wrong"} className="mr-2">{mark}</span>}
+          {item.stem}
+        </p>
+        {item.kind === "Q" && (
+          <div className="mt-2 grid gap-1.5">
+            {item.options!.map((o, oi) => (
+              <label key={oi} className="flex items-start gap-2 text-sm text-almi-text">
+                <input type="radio" name={item.id} value={LETTERS[oi]} checked={value === LETTERS[oi]} disabled={done} onChange={() => onChange(LETTERS[oi])} className="mt-1" />
+                <span>{LETTERS[oi]}) {o}</span>
+              </label>
+            ))}
+          </div>
+        )}
+        {item.kind === "J" && (
+          <div className="mt-2 flex gap-4">
+            {item.choices!.map((c) => (
+              <label key={c} className="flex items-center gap-2 text-sm text-almi-text">
+                <input type="radio" name={item.id} value={c} checked={value === c} disabled={done} onChange={() => onChange(c)} />
+                <span>{c}</span>
+              </label>
+            ))}
+          </div>
+        )}
+        {item.kind === "S" && (
+          <select
+            value={value}
+            disabled={done}
+            onChange={(e) => onChange(e.target.value)}
+            aria-label={item.stem}
+            className="mt-2 rounded-lg border border-almi-line bg-almi-paper px-3 py-1.5 text-sm text-almi-ink"
+          >
+            <option value="">—</option>
+            {part.ads.map((a) => (
+              <option key={a.id} value={a.id} disabled={a.id !== value && used.has(a.id)}>
+                {a.id}
+              </option>
+            ))}
+          </select>
+        )}
+        {item.kind === "C" && (
+          item.sentence ? (
+            <textarea
+              value={value}
+              disabled={done}
+              onChange={(e) => onChange(e.target.value)}
+              rows={2}
+              maxLength={400}
+              aria-label={item.stem}
+              className="mt-2 w-full rounded-lg border border-almi-line bg-almi-paper px-3 py-1.5 text-sm text-almi-ink"
+            />
+          ) : (
+            <input
+              type="text"
+              value={value}
+              disabled={done}
+              onChange={(e) => onChange(e.target.value)}
+              maxLength={400}
+              autoCapitalize="off"
+              autoCorrect="off"
+              spellCheck={false}
+              aria-label={item.stem}
+              className="mt-2 w-full max-w-xs rounded-lg border border-almi-line bg-almi-paper px-3 py-1.5 text-sm text-almi-ink"
+            />
+          )
+        )}
+        {m && (
+          <RevealAfterSubmit submitted={done} label={m.correct ? "Why" : "Right answer and why"}>
+            {`${m.duplicate ? "This letter was used for more than one position, so it scores 0 here.\n" : ""}Answer: ${m.answer}${m.alsoAccepted?.length ? `\nAlso accepted: ${m.alsoAccepted.join(" · ")}` : ""}${m.given ? `\nYour answer: ${m.given}` : "\nNo answer given."}\n${m.why}`}
+          </RevealAfterSubmit>
+        )}
+      </div>
+    );
+  }

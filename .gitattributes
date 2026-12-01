@@ -10,3 +10,7 @@
 #
 # So it is stated rather than inferred. Evidence that can be silently rewritten is not evidence.
 docs/sources/*.pdf binary
+
+# RR-427: the CILS content-v1 pack is pinned by md5 (scripts/gates/cils-v1-gate.mts). With core.autocrlf
+# = true a checkout could rewrite its line endings and break the pin, so its bytes are kept as committed.
+src/data/cils-v1/*.json -text

@@ -77,7 +77,9 @@ console.log("PAYWALL GATE — paid door (hasPaidAccess) first, then the free 48 
 
 /** Reaching any of these means the file can hand a learner an item, mark one, or spend on
  *  one. This is the definition of the population; it is not a list of routes. */
-const CONTENT_REACH = /\b(itemsFor|runnerItemsFor|toRunnerItem|getItemByStableId|gradeAttempt)\s*\(/;
+// RR-427 added the CILS content-v1 doors: servedSection / gradeSection (tests) and
+// servedPack / packModel (writing and speaking models), all in src/lib/cils-v1/content.ts.
+const CONTENT_REACH = /\b(itemsFor|runnerItemsFor|toRunnerItem|getItemByStableId|gradeAttempt|servedSection|gradeSection|servedPack|packModel)\s*\(/;
 const SPEND_REACH = /\bevaluate\s*\(|\btranscribeAudio\s*\(/;
 
 /** hasPaidAccess() directly, or one of the two functions PROVEN below to call it. */

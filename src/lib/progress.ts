@@ -14,6 +14,9 @@
 // for every learner forever — the same lie as a link to the wrong page, just slower to notice.
 // Those sections are deliberately absent until something writes the rows. That is a separate
 // change, and this file is where it would be added.
+// RR-460: that change is made. Each marked objective section now writes one ItalianSession row
+// (src/lib/practice-log.ts, not ItalianAttempt: its itemId must reference a DB ItalianItem and
+// the served banks are bundled JSON), and /account lists them via recentSections().
 //
 // ── WHY THE LABEL TRAVELS WITH THE NUMBER ───────────────────────────────────
 // A score is never returned bare. `LabelledEstimate` carries `labelKind: "ESTIMATE"` as a

@@ -20,6 +20,7 @@ import { logRefusal } from "@/lib/observability";
 import { limitByClient, tooManyRequests } from "@/lib/rate-limit";
 import { getItemByStableId } from "@/lib/item-id";
 import { evaluate } from "@/lib/ai/evaluate";
+import { gradableLength, MIN_GRADE_CHARS, UNDER_FLOOR_COPY } from "@/lib/text/word-count";
 import { LabelledEstimateSchema } from "@/lib/ai/schemas";
 import { prisma } from "@/lib/prisma";
 
@@ -74,6 +75,10 @@ export async function POST(req: Request): Promise<NextResponse> {
 
   const text = typeof body.response === "string" ? body.response.trim() : "";
   if (!text) return refuse({ ok: false, error: "Nothing to evaluate." }, { status: 400 });
+  // RR-460: a real-words floor before any provider is called (dashes and dots are not words).
+  if (gradableLength(text) < MIN_GRADE_CHARS) {
+    return refuse({ ok: false, error: UNDER_FLOOR_COPY }, { status: 422 });
+  }
   if (text.length > MAX_RESPONSE_CHARS) {
     return refuse({ ok: false, error: "That response is too long to evaluate." }, { status: 413 });
   }

@@ -11,13 +11,34 @@
 // prompt as a fact. If the composer and the server counted separately they would eventually
 // disagree by a space or a hyphen, and the disagreement would be invisible.
 
-/** Whitespace-separated tokens. Deliberately the same rule the composer's live counter has
- *  always used, so the number under the textarea and the number in the prompt are the same
- *  number and not two implementations that happen to agree today. */
+// RR-460 · a word must contain a letter or a digit (the Goethe #38 / RR-456 rule). Before, every
+// run of non-space characters counted, so a lone dash was a word: "Vivo a Roma — è bella." showed
+// 6 words for 5. Every counter in the product (the composer, the CILS pack tasks, the model-answer
+// route and the evaluator's prompt) now reads this one function.
+const IS_WORD = /[\p{L}\p{N}]/u;
+const realWords = (s: string) => s.split(/\s+/).filter((t) => IS_WORD.test(t));
+
+/** Words as a learner counts them: whitespace-separated pieces that contain a letter or a digit.
+ *  The composer's live counter and the number in the prompt are this same number. */
 export function wordCount(s: string): number {
-  const t = s.trim();
-  return t ? t.split(/\s+/).length : 0;
+  return realWords(s).length;
 }
+
+/** The AI feedback floor: at least this many characters of real words (dashes, dots and extra
+ *  spaces do not count). Checked on the server before any provider is called, and on screen. */
+export const MIN_GRADE_CHARS = 20;
+
+/** Characters of the answer's real words, joined by one space: what the AI floor measures. */
+export function gradableLength(s: string): number {
+  return realWords(s).join(" ").length;
+}
+
+/** A CILS pack model answer is handed over only after an attempt of at least this many real
+ *  words (checked by /api/it/cils-v1/model and on screen by CilsPackTask). */
+export const MODEL_MIN_WORDS = 5;
+
+/** The refusal a learner reads when an answer is under the floor. */
+export const UNDER_FLOOR_COPY = `Write a little more first: feedback needs at least ${MIN_GRADE_CHARS} letters of real words.`;
 
 /**
  * Numbers the model claimed about the text's LENGTH that contradict the real count.

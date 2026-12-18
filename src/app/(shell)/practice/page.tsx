@@ -70,11 +70,11 @@ export default async function Page() {
         ))}
       </div>
 
-      {/* RR-427: full CILS practice tests, 5 per level (src/lib/cils-v1). A list of levels and counts only. */}
+      {/* RR-427 / RR-460: CILS practice tests (listening, reading, structures), 5 per level (src/lib/cils-v1). A list of levels and counts only. */}
       <div className="mt-10">
-        <h2 className="text-xl font-semibold text-almi-ink">CILS full practice tests</h2>
+        <h2 className="text-xl font-semibold text-almi-ink">CILS practice tests</h2>
         <p className="mt-2 text-sm text-almi-text">
-          Five complete, timed practice tests per level, with the sections and parts of the real paper. Scored as {SCORE_LABEL}, never as an official CILS result.
+          Five timed practice tests per level: the Ascolto, Lettura and (where the level has it) Analisi sections of the real paper, with its parts. Scored as {SCORE_LABEL}, never as an official CILS result.
         </p>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           {LEVELS.map((l) => (

@@ -7,7 +7,8 @@
 import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { refuseSection } from "@/lib/section-access";
-import { gradeSection, type GradeBody } from "@/lib/cils-v1/content";
+import { gradeSection, levelBySlug, type GradeBody } from "@/lib/cils-v1/content";
+import { cilsV1Record, saveSectionResult } from "@/lib/practice-log";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -35,5 +36,13 @@ export async function POST(req: Request): Promise<NextResponse> {
   }
   const graded = gradeSection(body ?? {});
   if (!graded.ok) return NextResponse.json({ ok: false, error: graded.error }, { status: graded.status });
-  return NextResponse.json(graded);
+  // RR-460: the marked section is stored (one ItalianSession row); see @/lib/practice-log.
+  const lv = levelBySlug(String(body.level));
+  const saved = lv
+    ? await saveSectionResult(
+        user.id,
+        cilsV1Record({ levelCode: lv.code, test: Number(body.test), sectionSlug: String(body.section), score: graded.score, total: graded.total, items: graded.items }),
+      )
+    : false;
+  return NextResponse.json({ ...graded, saved });
 }

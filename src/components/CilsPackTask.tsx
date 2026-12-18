@@ -9,6 +9,7 @@
 
 import { useState } from "react";
 import { RevealAfterSubmit } from "@/components/RevealAfterSubmit";
+import { MODEL_MIN_WORDS, wordCount } from "@/lib/text/word-count";
 
 export type PackTaskProps = {
   levelSlug: string;
@@ -19,7 +20,10 @@ export type PackTaskProps = {
   prompt: string;
 };
 
-const countWords = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+// RR-460: the shared counter (a word must contain a letter or a digit) and the same minimum the
+// model route checks on the server.
+const countWords = wordCount;
+const MIN = MODEL_MIN_WORDS;
 
 export function CilsPackTask({ levelSlug, skill, n, task, words, prompt }: PackTaskProps) {
   const [attempt, setAttempt] = useState("");
@@ -48,7 +52,7 @@ export function CilsPackTask({ levelSlug, skill, n, task, words, prompt }: PackT
     }
   }
 
-  const canReveal = skill === "writing" ? wc >= 5 : spoken || wc >= 5;
+  const canReveal = skill === "writing" ? wc >= MIN : spoken || wc >= MIN;
 
   return (
     <div className="rounded-2xl border border-almi-line bg-almi-paper p-5">
@@ -69,7 +73,7 @@ export function CilsPackTask({ levelSlug, skill, n, task, words, prompt }: PackT
         placeholder={skill === "writing" ? "Write your answer here." : "Optional: notes for your spoken answer."}
         className="mt-3 w-full rounded-lg border border-almi-line bg-almi-paper px-3 py-2 text-sm text-almi-ink"
       />
-      <p className="mt-1 text-xs text-almi-text-muted">{wc} words</p>
+      <p className="mt-1 text-xs text-almi-text-muted">{wc} {wc === 1 ? "word" : "words"}</p>
 
       {skill === "speaking" && !modello && (
         <label className="mt-2 flex items-center gap-2 text-sm text-almi-text">
@@ -90,7 +94,7 @@ export function CilsPackTask({ levelSlug, skill, n, task, words, prompt }: PackT
       )}
       {!modello && !canReveal && (
         <p className="mt-2 text-xs text-almi-text-muted">
-          {skill === "writing" ? "Write at least 5 words first: the model answer comes after your attempt." : "Answer aloud first, then tick the box."}
+          {skill === "writing" ? `Write at least ${MIN} words first: the model answer comes after your attempt.` : "Answer aloud first, then tick the box."}
         </p>
       )}
       {error && <p className="mt-2 text-sm text-almi-text">{error}</p>}

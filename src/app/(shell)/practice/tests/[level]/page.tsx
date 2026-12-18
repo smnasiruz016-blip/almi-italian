@@ -1,4 +1,4 @@
-// RR-427 · one CILS level: its 5 full practice tests and, where the pack has one, its writing /
+// RR-427 · one CILS level: its 5 practice tests and, where the pack has one, its writing /
 // speaking models. A LIST: counts, minutes and links only — no item, no key — so it is public,
 // like /practice. The tests themselves are behind refuseSection().
 import type { Metadata } from "next";
@@ -6,6 +6,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LEVELS, levelBySlug, levelOverview, SCORE_LABEL } from "@/lib/cils-v1/content";
 import { canonical } from "@/lib/site";
+import { CilsResumeBar } from "@/components/CilsResumeBar";
 
 export function generateStaticParams() {
   return LEVELS.map((l) => ({ level: l.slug }));
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ level: st
   const lv = levelBySlug(level);
   if (!lv) return {};
   return {
-    title: `${lv.label} — 5 full practice tests`,
+    title: `${lv.label} — 5 practice tests`,
     description: `Five original ${lv.label} practice tests with timed Ascolto, Lettura and Analisi sections, marked on the server. Practice score only, not an official CILS result.`,
     alternates: { canonical: canonical(`/practice/tests/${lv.slug}`) },
   };
@@ -32,9 +33,10 @@ export default async function Page({ params }: { params: Promise<{ level: string
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
       <p className="text-xs font-semibold uppercase tracking-widest text-almi-coral-text">Practice · {lv.label}</p>
-      <h1 className="mt-3 text-3xl font-bold text-almi-ink">{lv.label}: 5 full practice tests</h1>
+      <h1 className="mt-3 text-3xl font-bold text-almi-ink">{lv.label}: 5 practice tests</h1>
       <p className="mt-4 text-almi-text">
-        Each test has the sections and parts of the real paper, timed with the minutes of the real paper. {ov.total} questions in all, marked on the server.
+        {/* RR-460: the tests hold the listening, reading and structures sections only, so they are not called "full". */}
+        Each test has the {ov.tests[0].sections.map((s) => s.label).join(", ")} sections of the real paper, with its parts, each timed with the minutes of the real paper. Produzione scritta and orale are not part of these tests. {ov.total} questions in all, marked on the server.
         The score is the {SCORE_LABEL} (1 point per right answer). It is not an official CILS score: only the Università per Stranieri di Siena awards one.
         These are original AlmiItalian tests, not official papers.
       </p>
@@ -54,6 +56,7 @@ export default async function Page({ params }: { params: Promise<{ level: string
                 </Link>
               ))}
             </div>
+            <CilsResumeBar levelSlug={lv.slug} test={t.n} sections={t.sections.map((s) => ({ slug: s.slug, label: s.label }))} />
           </div>
         ))}
       </div>

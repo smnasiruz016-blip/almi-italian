@@ -43,6 +43,7 @@ import { gradeAttempt, resolveAttemptSection, type AttemptBody } from "@/lib/it/
 import { refuseSection, type RefusalReason } from "@/lib/section-access";
 import { isTasteOver } from "@/lib/taste";
 import { lockedCopy } from "@/lib/free-access";
+import { bankRecord, saveSectionResult } from "@/lib/practice-log";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -106,5 +107,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   if (!graded.ok) {
     return NextResponse.json({ ok: false, error: graded.error }, { status: graded.status });
   }
-  return NextResponse.json(graded);
+  // RR-460: the marked section is stored (one ItalianSession row); see @/lib/practice-log.
+  const saved = await saveSectionResult(user.id, bankRecord(graded));
+  return NextResponse.json({ ...graded, saved });
 }

@@ -25,6 +25,7 @@ import { putAudio, isBlobConfigured } from "@/lib/storage/blob";
 import { transcribeAudio, CONFIDENCE_REVIEW_THRESHOLD } from "@/lib/ai/transcribe";
 import { recordTranscriptionCost } from "@/lib/ai/anthropic-client";
 import { evaluate } from "@/lib/ai/evaluate";
+import { gradableLength, MIN_GRADE_CHARS } from "@/lib/text/word-count";
 import { LabelledEstimateSchema } from "@/lib/ai/schemas";
 import { prisma } from "@/lib/prisma";
 
@@ -139,6 +140,15 @@ export async function POST(req: Request): Promise<NextResponse> {
     durationSeconds: transcription.durationSeconds || durationSeconds,
     success: true,
   });
+
+  // RR-460: a real-words floor on the transcript before the evaluator is called. A recording
+  // with (almost) no words is not scored and does not use up the free evaluation.
+  if (gradableLength(transcription.text) < MIN_GRADE_CHARS) {
+    return refuse(
+      { ok: false, error: `We heard too few words to give feedback (at least ${MIN_GRADE_CHARS} letters of real words). Nothing was scored.` },
+      { status: 422 },
+    );
+  }
 
   const p = item.payload as { task?: string; criteria?: string[]; speakSeconds?: number };
   const result = await evaluate({

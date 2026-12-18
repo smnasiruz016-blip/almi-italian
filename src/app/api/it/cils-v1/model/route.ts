@@ -8,11 +8,13 @@ import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { refuseSection } from "@/lib/section-access";
 import { packModel } from "@/lib/cils-v1/content";
+import { MODEL_MIN_WORDS, wordCount } from "@/lib/text/word-count";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const MIN_WORDS = 5;
+// RR-460: one shared counter (a word must contain a letter or a digit) and one shared minimum.
+const MIN_WORDS = MODEL_MIN_WORDS;
 
 export async function POST(req: Request): Promise<NextResponse> {
   const user = await getCurrentUser();
@@ -28,7 +30,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   if (typeof b.level !== "string" || (b.skill !== "writing" && b.skill !== "speaking") || typeof b.n !== "number") {
     return NextResponse.json({ ok: false, error: "Unknown task" }, { status: 400 });
   }
-  const words = typeof b.attempt === "string" ? b.attempt.trim().split(/\s+/).filter(Boolean).length : 0;
+  const words = typeof b.attempt === "string" ? wordCount(b.attempt) : 0;
   const attempted = b.skill === "writing" ? words >= MIN_WORDS : b.spoken === true || words >= MIN_WORDS;
   if (!attempted) {
     return NextResponse.json(

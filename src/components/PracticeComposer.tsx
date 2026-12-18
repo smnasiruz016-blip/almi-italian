@@ -11,7 +11,7 @@ import { EstimateReport } from "@/components/EstimateReport";
 import type { LabelledEstimate } from "@/lib/ai/schemas";
 // ONE word-count implementation, shared with the evaluator — the number under the textarea and
 // the number the model is given must be the same number, not two that happen to agree.
-import { wordCount } from "@/lib/text/word-count";
+import { gradableLength, MIN_GRADE_CHARS, UNDER_FLOOR_COPY, wordCount } from "@/lib/text/word-count";
 
 
 
@@ -57,6 +57,8 @@ function WritingTask({ itemId, p }: { itemId: string; p: RunnerWritingPayload })
   const s = useEstimate();
   const n = wordCount(text);
   const under = n < p.minWords;
+  // RR-460: the same real-words floor the server checks before any feedback is requested.
+  const belowFloor = gradableLength(text) < MIN_GRADE_CHARS;
   const over = p.maxWords !== undefined && n > p.maxWords;
 
   const submit = async () => {
@@ -103,11 +105,12 @@ function WritingTask({ itemId, p }: { itemId: string; p: RunnerWritingPayload })
       <button
         type="button"
         onClick={submit}
-        disabled={s.busy || n === 0}
+        disabled={s.busy || belowFloor}
         className="mt-4 inline-flex rounded-full bg-almi-coral px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-50"
       >
         {s.busy ? "Valutazione in corso…" : "Ricevi la valutazione"}
       </button>
+      {belowFloor && text.trim() !== "" && <p className="mt-2 text-xs text-almi-text-muted">{UNDER_FLOOR_COPY}</p>}
       {s.error && <p className="mt-2 text-sm text-almi-coral-text">{s.error}</p>}
       {s.estimate && <EstimateReport estimate={s.estimate} />}
     </div>

@@ -42,6 +42,12 @@ export default async function Page({ params }: { params: Promise<{ level: string
   const served = refusal ? null : servedSection(level, n, section);
   if (!refusal && !served) notFound();
   const sm = sectionBySlug(section)!;
+  // RR-460: when a section ends (submitted, or time up), the test moves on to its next section.
+  const order = levelOverview(lv.code)?.tests.find((t) => t.n === n)?.sections ?? [];
+  const after = order[order.findIndex((s) => s.slug === section) + 1];
+  const next = after
+    ? { href: `/practice/tests/${lv.slug}/${n}/${after.slug}`, label: `Next section: ${after.label}` }
+    : { href: `/practice/tests/${lv.slug}`, label: `Back to the ${lv.label} tests` };
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
@@ -57,7 +63,7 @@ export default async function Page({ params }: { params: Promise<{ level: string
       ) : (
         <div className="mt-6 space-y-4">
           {user && <FreeTimeBanner user={user} />}
-          <CilsTestRunner section={served!} />
+          <CilsTestRunner section={served!} next={next} />
         </div>
       )}
     </main>

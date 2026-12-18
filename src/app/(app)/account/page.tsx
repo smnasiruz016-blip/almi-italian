@@ -6,6 +6,7 @@ import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { ReviewCard } from "@/components/reviews/ReviewCard";
 import { ProgressSection } from "@/components/ProgressSection";
 import { recentAttempts } from "@/lib/progress";
+import { recentSections } from "@/lib/practice-log";
 
 export const metadata: Metadata = { title: "Your account", robots: { index: false } };
 
@@ -14,9 +15,11 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ w
   const user = await requireUser();
   // Both lists are scoped to this user in the query. Fetched together rather than in sequence:
   // the page already waits on the session, and two short indexed reads should not stack.
-  const [scritta, orale] = await Promise.all([
+  const [scritta, orale, sections] = await Promise.all([
     recentAttempts(user.id, "SCRITTA"),
     recentAttempts(user.id, "ORALE"),
+    // RR-460: marked Ascolto / Lettura / Analisi sections are stored now (@/lib/practice-log).
+    recentSections(user.id),
   ]);
   const paid = hasPaidAccess(user);
   const billingOn = isBillingEnabled();
@@ -77,6 +80,31 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ w
         emptyLine="Nessuna prova valutata per ora. Quando registri una Produzione orale, la stima compare qui."
         attempts={orale}
       />
+
+      <section className="mt-8 rounded-2xl border border-almi-line bg-almi-paper p-6">
+        <h2 className="text-lg font-semibold text-almi-ink">Ascolto, Lettura e Analisi</h2>
+        {sections.length === 0 ? (
+          <p className="mt-2 text-sm text-almi-text-muted">
+            Nessuna sezione corretta per ora. Quando invii una sezione di Ascolto, Lettura o Analisi, il punteggio compare qui.
+          </p>
+        ) : (
+          <ul className="mt-3 space-y-2 text-sm text-almi-text">
+            {sections.map((s) => (
+              <li key={s.id} className="flex flex-wrap justify-between gap-2">
+                <span>
+                  {s.exam === "CILS_B1C" ? "CILS B1 Cittadinanza" : s.exam === "CELI" ? `CELI ${s.level}` : `CILS ${s.level}`}
+                  {s.test !== null ? ` · Prova ${s.test}` : ""} · {s.section.charAt(0) + s.section.slice(1).toLowerCase()}
+                </span>
+                <span className="text-almi-ink">
+                  {s.score !== null && s.total !== null ? `${s.score} / ${s.total}` : "—"}{" "}
+                  <span className="text-almi-text-muted">· {s.createdAt.toISOString().slice(0, 10)}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+        <p className="mt-3 text-xs text-almi-text-muted">Punteggio AlmiItalian: practice scores, never an official CILS or CELI result.</p>
+      </section>
       <div className="mt-8">
         <ReviewCard />
       </div>

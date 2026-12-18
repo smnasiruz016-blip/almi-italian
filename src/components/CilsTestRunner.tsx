@@ -8,31 +8,66 @@
 // server; everything this component shows after submission comes from that reply, and the
 // explanations and transcripts go through RevealAfterSubmit.
 //
-// The section timer is the pack's own `minutes` for this section. The start time is kept in
-// sessionStorage, so a reload does not restart the clock; at zero the section is submitted
-// as it stands.
+// RR-460 · the section clock follows the network mock countdown standard (@/lib/cils-v1/clock):
+// - the deadline and the answers are kept in localStorage, keyed by level, test and section, so
+//   a reload or a new visit keeps the same deadline and the same answers;
+// - at zero while the learner is here, the inputs lock, "Time is up for this section" shows,
+//   and what was answered is marked;
+// - if the deadline passed while the learner was away, nothing is submitted until the learner
+//   chooses "Submit what I had" or "Start this section again".
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import type { SectionResult, ServedItem, ServedPart, ServedSection } from "@/lib/cils-v1/types";
+import {
+  AWAY_COPY,
+  START_AGAIN,
+  SUBMIT_WHAT_I_HAD,
+  TIME_UP_COPY,
+  autoSubmitAtZero,
+  newDeadline,
+  parseStored,
+  phaseOnLoad,
+  secondsLeft,
+  storageKey,
+  type ClockPhase,
+} from "@/lib/cils-v1/clock";
 import { RevealAfterSubmit } from "@/components/RevealAfterSubmit";
 import { AudioPlay } from "@/components/PracticeRunner";
 
 const LETTERS = "abcdefghijklmnopqrstuvwxyz";
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
-export function CilsTestRunner({ section }: { section: ServedSection }) {
+type Next = { href: string; label: string } | null;
+
+export function CilsTestRunner({ section, next = null }: { section: ServedSection; next?: Next }) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
-  const [result, setResult] = useState<SectionResult | null>(null);
+  const [result, setResult] = useState<(SectionResult & { saved?: boolean }) | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [left, setLeft] = useState(section.minutes * 60);
-  const startKey = `cilsv1:${section.levelSlug}:${section.test}:${section.slug}:start`;
+  const [deadline, setDeadline] = useState<number | null>(null);
+  // null until the stored state has been read in the browser (no clock is shown before that).
+  const [phase, setPhase] = useState<ClockPhase | null>(null);
+  const key = storageKey(section.levelSlug, section.test, section.slug);
   const sent = useRef(false);
 
-  const set = (id: string, v: string) => setAnswers((a) => ({ ...a, [id]: v }));
+  const persist = useCallback(
+    (d: number, a: Record<string, string>) => {
+      try { localStorage.setItem(key, JSON.stringify({ deadline: d, answers: a })); } catch { /* storage unavailable */ }
+    },
+    [key],
+  );
+
+  const set = (id: string, v: string) =>
+    setAnswers((a) => {
+      const nextAnswers = { ...a, [id]: v };
+      if (deadline !== null) persist(deadline, nextAnswers);
+      return nextAnswers;
+    });
   const answered = Object.values(answers).filter((v) => v.trim()).length;
 
-  const submit = useCallback(async () => {
+  const submit = useCallback(async (given: Record<string, string>) => {
     if (sent.current) return;
     sent.current = true;
     setBusy(true);
@@ -41,15 +76,15 @@ export function CilsTestRunner({ section }: { section: ServedSection }) {
       const r = await fetch("/api/it/cils-v1/submit", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ level: section.levelSlug, test: section.test, section: section.slug, answers }),
+        body: JSON.stringify({ level: section.levelSlug, test: section.test, section: section.slug, answers: given }),
       });
       const j = await r.json();
       if (!r.ok || !j.ok) {
         sent.current = false;
         setError(j.error ?? "The section could not be marked. Try again.");
       } else {
-        setResult(j as SectionResult);
-        try { sessionStorage.removeItem(startKey); } catch { /* storage unavailable */ }
+        setResult(j as SectionResult & { saved?: boolean });
+        try { localStorage.removeItem(key); } catch { /* storage unavailable */ }
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     } catch {
@@ -58,39 +93,103 @@ export function CilsTestRunner({ section }: { section: ServedSection }) {
     } finally {
       setBusy(false);
     }
-  }, [answers, section.levelSlug, section.test, section.slug, startKey]);
+  }, [key, section.levelSlug, section.test, section.slug]);
 
-  // The section clock.
+  // Start a new clock for this section (first visit, or "Start this section again").
+  const startFresh = useCallback(() => {
+    const d = newDeadline(Date.now(), section.minutes);
+    setAnswers({});
+    setDeadline(d);
+    setLeft(section.minutes * 60);
+    setPhase("fresh");
+    persist(d, {});
+  }, [persist, section.minutes]);
+
+  // Read the stored state once, in the browser (after the first paint, so the server markup and
+  // the first client render agree).
   useEffect(() => {
-    if (result) return;
-    let start = Date.now();
-    try {
-      const s = Number(sessionStorage.getItem(startKey));
-      if (s > 0) start = s;
-      else sessionStorage.setItem(startKey, String(start));
-    } catch { /* storage unavailable: the clock starts on this load */ }
-    const tick = () => setLeft(Math.max(0, section.minutes * 60 - Math.floor((Date.now() - start) / 1000)));
-    tick();
-    const t = setInterval(tick, 1000);
-    return () => clearInterval(t);
-  }, [result, section.minutes, startKey]);
+    const id = setTimeout(() => {
+      let raw: string | null = null;
+      try { raw = localStorage.getItem(key); } catch { /* storage unavailable */ }
+      const stored = parseStored(raw);
+      const now = Date.now();
+      const p = phaseOnLoad(stored, now);
+      if (p === "fresh") {
+        startFresh();
+        return;
+      }
+      setAnswers(stored!.answers);
+      setDeadline(stored!.deadline);
+      setLeft(secondsLeft(stored!.deadline, now));
+      setPhase(p);
+    }, 0);
+    return () => clearTimeout(id);
+  }, [key, startFresh]);
 
+  // The section clock, while the learner is here.
+  useEffect(() => {
+    if (result || deadline === null || phase === null || phase === "expired-away") return;
+    const t = setInterval(() => setLeft(secondsLeft(deadline, Date.now())), 1000);
+    return () => clearInterval(t);
+  }, [result, deadline, phase]);
+
+  // Zero while present: lock, say so, mark what was answered. Never for "expired-away".
+  const timeUp = phase !== null && deadline !== null && autoSubmitAtZero(phase, left);
+  const answersRef = useRef(answers);
+  useEffect(() => { answersRef.current = answers; }, [answers]);
   const submitRef = useRef(submit);
   useEffect(() => { submitRef.current = submit; }, [submit]);
   useEffect(() => {
-    if (left === 0 && !result && !sent.current) void submitRef.current();
-  }, [left, result]);
+    if (timeUp && !result && !sent.current) void submitRef.current(answersRef.current);
+  }, [timeUp, result]);
 
   const done = result !== null;
+  const away = phase === "expired-away" && !done;
+  const locked = done || timeUp || away || phase === null;
 
   return (
     <div className="space-y-6">
       <div className="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-almi-line bg-almi-paper px-4 py-2 text-sm">
-        <span className="font-medium text-almi-ink">{done ? "Section closed" : `Time left ${fmt(left)}`}</span>
+        <span className="font-medium text-almi-ink" role="timer" aria-live="off">
+          {done ? "Section closed" : phase === null ? "Loading the clock…" : `Time left ${fmt(left)}`}
+        </span>
         <span className="text-almi-text-muted">
           {section.minutes} min · {answered}/{section.total} answered
         </span>
       </div>
+
+      {timeUp && !away && (
+        <p className="rounded-xl border-2 border-almi-coral bg-almi-paper p-4 text-sm font-medium text-almi-ink" role="alert">
+          {TIME_UP_COPY}. Your answers so far are being marked.
+        </p>
+      )}
+
+      {away && (
+        <div className="rounded-2xl border-2 border-almi-coral bg-almi-paper p-5" role="alert">
+          <p className="font-semibold text-almi-ink">{AWAY_COPY}.</p>
+          <p className="mt-1 text-sm text-almi-text">
+            You answered {answered} of {section.total} questions before the time ran out. Nothing has been submitted.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <button
+              type="button"
+              onClick={() => void submit(answers)}
+              disabled={busy}
+              className="rounded-full bg-almi-coral px-5 py-2 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-50"
+            >
+              {busy ? "Marking…" : SUBMIT_WHAT_I_HAD}
+            </button>
+            <button
+              type="button"
+              onClick={startFresh}
+              disabled={busy}
+              className="rounded-full border border-almi-line px-5 py-2 text-sm font-medium text-almi-ink hover:border-almi-coral disabled:opacity-50"
+            >
+              {START_AGAIN}
+            </button>
+          </div>
+        </div>
+      )}
 
       {result && (
         <div className="rounded-2xl border-2 border-almi-coral bg-almi-paper p-5" role="status">
@@ -100,6 +199,14 @@ export function CilsTestRunner({ section }: { section: ServedSection }) {
           </p>
           <p className="mt-2 text-sm text-almi-text">{result.note}</p>
           <p className="mt-1 text-sm text-almi-text">Practice score only: the official CILS result comes only from the Università per Stranieri di Siena.</p>
+          {result.saved === false && (
+            <p className="mt-1 text-sm text-almi-text-muted">This result could not be saved to your account; your marks are shown here.</p>
+          )}
+          {next && (
+            <Link href={next.href} className="mt-4 inline-flex rounded-full bg-almi-coral px-5 py-2 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep">
+              {next.label}
+            </Link>
+          )}
         </div>
       )}
 
@@ -112,17 +219,17 @@ export function CilsTestRunner({ section }: { section: ServedSection }) {
           answers={answers}
           set={set}
           result={result}
-          done={done}
+          done={locked}
         />
       ))}
 
       {error && <p className="rounded-lg border border-almi-line bg-almi-bg-peach/40 p-3 text-sm text-almi-text">{error}</p>}
 
-      {!done && (
+      {!locked && (
         <div className="flex flex-wrap items-center gap-3">
           <button
             type="button"
-            onClick={() => void submit()}
+            onClick={() => void submit(answers)}
             disabled={busy}
             className="rounded-full bg-almi-coral px-6 py-2.5 font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-50"
           >
@@ -130,6 +237,16 @@ export function CilsTestRunner({ section }: { section: ServedSection }) {
           </button>
           <span className="text-sm text-almi-text-muted">{section.total - answered} not answered yet</span>
         </div>
+      )}
+      {timeUp && error && !done && (
+        <button
+          type="button"
+          onClick={() => void submit(answers)}
+          disabled={busy}
+          className="rounded-full bg-almi-coral px-6 py-2.5 font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-50"
+        >
+          {busy ? "Marking…" : "Try marking again"}
+        </button>
       )}
     </div>
   );

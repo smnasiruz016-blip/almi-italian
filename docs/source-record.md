@@ -24,13 +24,15 @@ at 120 days and never fails, because Siena and CVCL publish when they publish.
 
 Re-read **2026-08-30**. Previous recorded read: 2026-07-05.
 
+**RR-490 round 2, 2026-12-20:** both B1-cittadinanza criteria PDFs re-fetched with curl from the URLs below: HTTP 200, same byte counts, **same sha256** (a40ca44c…, f542ad81…), so only their dates move. The other Siena pages read that day for the B1 Cittadinanza facts (module page, FAQ, prototype Quaderno, writing sheet, sample oral paper, answer sheet, 2027 dates, results, La valutazione) are listed with their URLs in `src/lib/pack2026/siena-facts.ts` and in the frozen specs change note (S1–S12). `I_punteggi.htm` and `Le_date_degli_esami_2026.htm` returned HTTP 500 that day.
+
 All three are committed at `docs/sources/` under the filename in the first column. The `url`
 column records where the bytes came from; the committed copy is what the gate re-hashes.
 
 | document | url | fetched | http | bytes | sha256 |
 |---|---|---|---|---|---|
-| `Criteri di valutazione B1 cittadinanza_nuovi.pdf` | `https://cils.unistrasi.it/public/articoli/382/Criteri%20di%20valutazione%20B1%20cittadinanza_nuovi.pdf` | 2026-08-30 | 200 | 98125 | `a40ca44cff8adfe13fe24b20d35226d9f5f1d0ceb482ed90eb67e654fa81fa67` |
-| `Criteri di valutazione B1 cittadinanza.pdf` (older sibling) | `https://cils.unistrasi.it/public/articoli/382/Criteri%20di%20valutazione%20B1%20cittadinanza.pdf` | 2026-08-30 | 200 | 77314 | `f542ad812c7d023f9907e9d8892e3afa612f721ba0885dfbd5a95e430879a98a` |
+| `Criteri di valutazione B1 cittadinanza_nuovi.pdf` | `https://cils.unistrasi.it/public/articoli/382/Criteri%20di%20valutazione%20B1%20cittadinanza_nuovi.pdf` | 2026-12-20 | 200 | 98125 | `a40ca44cff8adfe13fe24b20d35226d9f5f1d0ceb482ed90eb67e654fa81fa67` |
+| `Criteri di valutazione B1 cittadinanza.pdf` (older sibling) | `https://cils.unistrasi.it/public/articoli/382/Criteri%20di%20valutazione%20B1%20cittadinanza.pdf` | 2026-12-20 | 200 | 77314 | `f542ad812c7d023f9907e9d8892e3afa612f721ba0885dfbd5a95e430879a98a` |
 | `Linee_guida_cils_pdf.pdf` | `https://cils.unistrasi.it/public/articoli/52/Linee_guida_cils_pdf.pdf` | 2026-08-30 | 200 | 618086 | `40a4446a50acbc8d93f53f1c0bd6bdde2d26e06ee2b755e49541f7a9141e0224` |
 
 ### What the criteria PDF says, verbatim

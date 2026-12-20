@@ -71,7 +71,7 @@ export default async function Page({ params }: { params: Promise<{ exam: string;
           {user && <FreeTimeBanner user={user} />}
           <p className="text-sm text-almi-text">
             {e.code === "CILS_B1C"
-              ? "Practice format (AlmiItalian practice guidance — Siena does not publish the task type): talk about the topic for 2–3 minutes, then answer the examiner's 3 questions."
+              ? "In Siena's sample oral you give a short personal presentation (about 1 minute), then talk with the examiner for 2–3 minutes on a topic you choose. Practice format here (AlmiItalian practice guidance, shaped after it): talk about the topic for 2–3 minutes, then answer the examiner's 3 questions."
               : "The CELI 2 i oral has 5 parts (CVCL): presentation, image description, intercultural comparison, civic topics, role-play. About 10–12 minutes in all."}
           </p>
           {speaking!.map((t) => <P26SpeakingTask key={t.id} {...t} />)}

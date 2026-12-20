@@ -38,7 +38,7 @@ Università per Stranieri di Siena publishes the fee for its citizenship module 
 >
 > *The exam fee is 100 euros, in Italy and abroad.* — Unistrasi, page for the CILS B1 Cittadinanza exam
 
-Two qualifications belong with it. It is a point-in-time figure: fees change, and we recorded this one in August 2026. And it applies to that module only. Unistrasi publishes no equivalent figure for A1, A2, the standard UNO–B1, B2, C1 or C2 on any page we could reach.
+Two qualifications belong with it. It is a point-in-time figure: fees change; we recorded this one in August 2026 and read it again on Siena's page on 20 December 2026 (unchanged). And it applies to that module only. Unistrasi publishes no equivalent figure for A1, A2, the standard UNO–B1, B2, C1 or C2 on any page we could reach.
 
 ## How CILS fees are actually set
 

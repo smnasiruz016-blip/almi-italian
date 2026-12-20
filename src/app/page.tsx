@@ -224,6 +224,8 @@ export default function HomePage() {
               {
                 q: "How much does it cost?",
                 a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. The free 48 hours include every practice section, 1 AI-assessed Produzione scritta and 1 Produzione orale.",
+                // RR-495: a signed-in learner may have used the 48 hours or pay: the price only
+                aIn: "$12/month. Cancel anytime.",
               },
               {
                 q: "Which Italian exams do you cover?",
@@ -236,15 +238,17 @@ export default function HomePage() {
               {
                 q: "Do I need an account to start?",
                 a: "Yes — create an account and your free 48 hours start straight away, no card.",
+                aIn: "Yes — you are signed in, so you can go straight to Practice.",
               },
               {
                 q: "Can I cancel?",
                 a: "Yes, anytime, from your account. The free 48 hours need no card, so there is nothing to cancel until you unlock.",
+                aIn: "Yes, anytime, from your account.",
               },
-            ].map((item) => (
+            ].map((item: { q: string; a: string; aIn?: string }) => (
               <div key={item.q} className="rounded-2xl border border-almi-line bg-almi-paper p-6">
                 <dt className="font-semibold text-almi-ink">{item.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text"><TrialText>{item.a}</TrialText></dd>
+                <dd className="mt-2 text-sm text-almi-text"><TrialText signedIn={item.aIn}>{item.a}</TrialText></dd>
               </div>
             ))}
           </dl>

@@ -39,6 +39,7 @@ const FILES = {
   practicePage: "src/app/(shell)/practice/page.tsx",
   resumeBar: "src/components/CilsResumeBar.tsx",
   authNav: "src/components/AuthNav.tsx",
+  signedIn: "src/components/useSignedIn.ts",
 } as const;
 
 const NETWORK_OFFER = "Try free for 48 hours, no card. Then $12/month. Cancel anytime.";
@@ -220,7 +221,9 @@ const RULES: Rule[] = [
     check: (c) => {
       const s = c.files.authNav;
       const e: string[] = [];
-      if (!/fetch\("\/api\/me"/.test(s)) e.push("header does not ask /api\/me");
+      // RR-490c: the header may ask through the one shared probe (useMe in useSignedIn.ts), which fetches /api/me
+      const asks = /fetch\("\/api\/me"/.test(s) || (/useMe\(\)/.test(s) && /fetch\("\/api\/me"/.test(c.files.signedIn));
+      if (!asks) e.push("header does not ask /api\/me");
       if (!/loggedIn \? \(\s*<Link href="\/account"/.test(s)) e.push("signed-in branch is not the Account link");
       return e;
     },

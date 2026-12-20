@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SignupLink } from "@/components/SignupLink";
+import { TrialText } from "@/components/TrialText";
 import { scoreCilsStandard, scoreCilsB1c, scoreCeli, CILS_B1C_FLOOR, CILS_B1C_SECTION_MAX, CILS_B1C_TOTAL_FLOOR } from "@/lib/scoring";
 import { SECTION_STATUS_LABEL_EN } from "@/lib/scoring/section-status";
 import { canonical } from "@/lib/site";
@@ -51,15 +53,16 @@ export default function HomePage() {
               <strong className="text-almi-ink">B1</strong>. Prepare for the right one.
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
-              <Link href="/signup" className="rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep">
+              {/* RR-490c: drawn only once /api/me said signed out (the Practice button sits beside it); decided in the browser, never in the static HTML */}
+              <SignupLink className="rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep" signedIn={null}>
                 Try free for 48 hours
-              </Link>
+              </SignupLink>
               <Link href="/practice" className="rounded-full border border-almi-line px-7 py-3 font-semibold text-almi-text hover:border-almi-coral">
                 Practice
               </Link>
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              Try free for 48 hours, no card. Then $12/month. Cancel anytime · CILS &amp; CELI, each on its own real scale · 100% original material, never copied
+              <TrialText>{"Try free for 48 hours, no card. Then $12/month. Cancel anytime · CILS & CELI, each on its own real scale · 100% original material, never copied"}</TrialText>
             </p>
           </div>
 
@@ -241,14 +244,14 @@ export default function HomePage() {
             ].map((item) => (
               <div key={item.q} className="rounded-2xl border border-almi-line bg-almi-paper p-6">
                 <dt className="font-semibold text-almi-ink">{item.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text">{item.a}</dd>
+                <dd className="mt-2 text-sm text-almi-text"><TrialText>{item.a}</TrialText></dd>
               </div>
             ))}
           </dl>
           <div className="mt-8 text-center">
-            <Link href="/signup" className="rounded-full bg-almi-coral px-7 py-3 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep">
+            <SignupLink className="rounded-full bg-almi-coral px-7 py-3 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep" signedIn={{ href: "/practice", label: "Go to practice →" }}>
               Create your account →
-            </Link>
+            </SignupLink>
           </div>
         </div>
       </section>

@@ -34,9 +34,7 @@
 // takes the pill. It is the same two-item shape, ending the same way.
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-
-type Me = { loggedIn: boolean; email: string | null };
+import { useMe } from "./useSignedIn";
 
 /** Plain link treatment — matches the family strip's weight so the cluster reads as one group. */
 const LINK =
@@ -47,16 +45,7 @@ const PILL =
   "inline-flex min-h-[40px] items-center justify-center rounded-full bg-almi-coral px-5 py-2 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30";
 
 export function AuthNav() {
-  const [me, setMe] = useState<Me | null>(null);
-
-  useEffect(() => {
-    let alive = true;
-    fetch("/api/me", { cache: "no-store" })
-      .then((r) => r.json())
-      .then((d: Me) => { if (alive) setMe(d); })
-      .catch(() => { if (alive) setMe({ loggedIn: false, email: null }); });
-    return () => { alive = false; };
-  }, []);
+  const me = useMe(); // RR-490c: the one shared /api/me probe (the home page trial pieces use the same answer)
 
   // null = not answered yet. Deliberately distinct from "answered: signed out".
   const resolved = me !== null;

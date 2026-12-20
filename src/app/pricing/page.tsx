@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Article } from "@/components/Article";
+import { SignupLink } from "@/components/SignupLink";
+import { TrialText } from "@/components/TrialText";
 import { canonical } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -24,16 +26,17 @@ export default function Page() {
     <Article
       eyebrow="Pricing"
       title="Simple, honest pricing"
-      lede="Try free for 48 hours, no card. Then $12/month. Cancel anytime."
     >
+      {/* RR-490c: the lede asks /api/me (this page is static): signed in it reads "$12/month. Cancel anytime." */}
+      <p className="text-lg text-almi-text"><TrialText>{"Try free for 48 hours, no card. Then $12/month. Cancel anytime."}</TrialText></p>
       <ul className="space-y-2">
         {INCLUDED.map((li) => (
           <li key={li} className="flex gap-2"><span className="text-almi-teal-text">✓</span>{li}</li>
         ))}
       </ul>
-      <Link href="/signup" className="inline-flex rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep">
+      <SignupLink className="inline-flex rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep" signedIn={{ href: "/account", label: "Go to your account →" }}>
         Try free for 48 hours, no card
-      </Link>
+      </SignupLink>
       <p className="text-sm text-almi-text-muted">
         No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from
         your account. Already signed up?{" "}

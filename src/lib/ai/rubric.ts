@@ -49,6 +49,20 @@ export function rubricFor(input: {
   section: string;
   criteria: string[];
 }): Rubric {
+  // RR-490 · CELI 2 i Cittadinanza (pack2026 mocks and extra bank). Not a TRACKS level: its own
+  // exam, whose written part is examiner-marked on the CELI 2 scales (CVCL criteri PDF, docs/sources/).
+  // Part-scored like every CELI, so no out-of-N figure is invented; the oral threshold CVCL prints
+  // does not fit its own scale, so none is quoted.
+  if (input.exam === "CELI" && input.level === "DUE_I") {
+    if (input.criteria.length === 0) throw new Error("CELI 2 i task has no authored criteria");
+    return {
+      trackLabel: "CELI 2 i Cittadinanza (B1)",
+      scale: null,
+      engineNote: "CELI 2 i is scored by PART: the written part (reading, writing, listening) is out of 120 with a published pass of 72, and the exam total out of 160 with a published pass of 92. This task is one component of a part, so no out-of-N score is given for it.",
+      criteria: input.criteria,
+      mode: "AUTHORED",
+    };
+  }
   const track = TRACKS.find((t) => t.exam === input.exam && t.level === input.level);
   if (!track) {
     throw new Error(`no track for ${input.exam}/${input.level} — refusing to pick a scale`);

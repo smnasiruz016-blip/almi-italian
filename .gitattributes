@@ -14,3 +14,9 @@ docs/sources/*.pdf binary
 # RR-427: the CILS content-v1 pack is pinned by md5 (scripts/gates/cils-v1-gate.mts). With core.autocrlf
 # = true a checkout could rewrite its line endings and break the pin, so its bytes are kept as committed.
 src/data/cils-v1/*.json -text
+
+# RR-490: the pack2026 JSONs are pinned by md5 (scripts/gates/pack2026-gate.mts); keep their bytes as committed.
+src/data/pack2026/*.json -text
+
+# RR-490: pre-rendered audio; gate:pack2026 checks each file size against src/data/pack2026/audio.json.
+public/audio/**/*.mp3 binary

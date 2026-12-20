@@ -19,6 +19,7 @@ import { checkAiEntitlement, releaseFreeEvaluation } from "@/lib/ai/entitlement"
 import { logRefusal } from "@/lib/observability";
 import { limitByClient, tooManyRequests } from "@/lib/rate-limit";
 import { getItemByStableId } from "@/lib/item-id";
+import { p26EvaluableItem } from "@/lib/pack2026/content";
 import { evaluate } from "@/lib/ai/evaluate";
 import { gradableLength, MIN_GRADE_CHARS, UNDER_FLOOR_COPY } from "@/lib/text/word-count";
 import { LabelledEstimateSchema } from "@/lib/ai/schemas";
@@ -83,7 +84,8 @@ export async function POST(req: Request): Promise<NextResponse> {
     return refuse({ ok: false, error: "That response is too long to evaluate." }, { status: 413 });
   }
 
-  const item = typeof body.itemId === "string" ? getItemByStableId(body.itemId) : undefined;
+  // RR-490: a pack2026 writing task (CILS B1C / CELI 2 i mocks and extra bank) is resolved server-side the same way.
+  const item = typeof body.itemId === "string" ? (getItemByStableId(body.itemId) ?? p26EvaluableItem(body.itemId)) : undefined;
   if (!item) return refuse({ ok: false, error: "Unknown item" }, { status: 404 });
   if (item.section !== "SCRITTA") {
     return refuse({ ok: false, error: "That item is not a Produzione scritta task." }, { status: 400 });

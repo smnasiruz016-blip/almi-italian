@@ -45,6 +45,10 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
     entry("/login", 0.3),
     entry("/about", 0.5),
     entry("/italian-descent", 0.7),
+    // RR-490: the citizenship B1 guide (Ministry facts only) and the two citizenship-mock overviews (lists, no items).
+    entry("/citizenship-b1", 0.7),
+    entry("/practice/mocks/cils-b1-cittadinanza", 0.7),
+    entry("/practice/mocks/celi-2-i-cittadinanza", 0.7),
     // The /guides hub and its nine pages used to be listed here. They are now /learn articles;
     // next.config.ts 301s every old URL. They are NOT listed as /learn URLs here either --
     // learnUrls() below derives those from the content directory, so an article appears in the

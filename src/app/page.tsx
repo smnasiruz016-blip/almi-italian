@@ -197,7 +197,7 @@ export default function HomePage() {
             </div>
             <div className="rounded-2xl border border-almi-line bg-almi-paper p-6">
               <h3 className="font-semibold text-almi-ink">The slow clock, stated plainly</h3>
-              <p className="mt-2 text-sm text-almi-text">CELI results can take up to ~3 months and the certificate up to ~4–5 — a real planning fact competitors hide. We tell you, so your certificate is valid when your application needs it.</p>
+              <p className="mt-2 text-sm text-almi-text">CVCL says CELI results come about 90 working days after it receives the papers — not after exam day. We tell you, so you can plan your application date around it.</p>
             </div>
             <div className="rounded-2xl border border-almi-line bg-almi-paper p-6">
               <h3 className="font-semibold text-almi-ink">100% original items</h3>

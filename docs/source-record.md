@@ -97,6 +97,8 @@ been listed in `SOURCES.md`.
 | `celi-3-a-valutazione.pdf` | `docs/sources/` | 2026-07-05 | 217173 | `2baeb377d182662b46b17251421bae8a71f9933d83e202064443116b97836f25` |
 | `celi-4-valutazione.pdf` | `docs/sources/` | 2026-07-05 | 219648 | `3937fc88ae05290cd7d0b33b3903d4b8580ee13b420560991440ef0886624ce1` |
 | `celi-5-valutazione.pdf` | `docs/sources/` | 2026-07-05 | 216527 | `b5b913253b295da6602c0203179b4cbbd1fe7d867847187552a8fbb7c007850a` |
+| `celi-i-b1-criteri-valutazione.pdf` (RR-490, CELI 2 i Cittadinanza) | `docs/sources/` | 2026-12-19 | 275493 | `3aa5657210694da35e25ecbbcfa0059bf14dd5b722255bb0bb3734685370ce45` |
+| `celi-i-b1-descrizione-esame.pdf` (RR-490, CELI 2 i Cittadinanza) | `docs/sources/` | 2026-12-19 | 315585 | `41748eebf6305cc89a2a3033c08137ec16d4c7098aa01274bc9ceb16a4735813` |
 
 **`almi-italian-data/` is no longer a dependency of anything here.** It was where these PDFs
 used to live, and while they lived there no check could reach them — a second place to look, a

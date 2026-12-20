@@ -5,7 +5,8 @@
 // Nothing here carries an answer, an accept list or an explanation.
 
 export type SectionKey = "asc" | "let" | "ana";
-export type ItemKind = "Q" | "J" | "S" | "C";
+/** RR-490: "W" = a free writing answer (pack2026). Not keyed: word count, models and notes come back after submission. */
+export type ItemKind = "Q" | "J" | "S" | "C" | "W";
 
 /** One item as served: the question, never the key. */
 export type ServedItem = {
@@ -20,6 +21,11 @@ export type ServedItem = {
   choices?: [string, string];
   /** C only: true for a whole-sentence transformation (TRASF), false for a one-gap answer. */
   sentence?: boolean;
+  /** RR-490 · W only: the word range of the task. */
+  words?: [number, number];
+  /** RR-490 · listening items that each have their own clip (CILS B1C ascolto 1, CELI 2 i C3). */
+  audio?: { url: string; sec: number };
+  audioTitle?: string;
 };
 
 export type ServedText = {
@@ -39,6 +45,10 @@ export type ServedPart = {
   /** S only: the lettered fragments / announcements to choose from. */
   ads: { id: string; text: string }[];
   items: ServedItem[];
+  /** RR-490 · CELI 2 i A2: one section letter can answer several statements (no duplicate rule). */
+  repeatLetters?: boolean;
+  /** RR-490 · plays allowed per clip in this part (default 2). */
+  plays?: number;
 };
 
 export type ServedSection = {
@@ -51,6 +61,10 @@ export type ServedSection = {
   minutes: number;
   parts: ServedPart[];
   total: number;
+  /** RR-490 · pack2026 sections are marked by their own route and carry their own exam line. */
+  endpoint?: string;
+  officialNote?: string;
+  exam?: "CILS_B1C" | "CELI2I";
 };
 
 /** What the marking route returns for one item, after submission. */
@@ -65,6 +79,8 @@ export type MarkedItem = {
   why: string;
   /** S only: this letter was given to more than one position in the part, so it scores 0 here. */
   duplicate?: boolean;
+  /** RR-490 · the script of an item that has its own clip, revealed after submission. */
+  transcript?: string;
 };
 
 export type SectionResult = {
@@ -77,4 +93,8 @@ export type SectionResult = {
   items: Record<string, MarkedItem>;
   /** Ascolto only: each part's scripts, revealed now that the attempt is closed. */
   transcripts?: { title: string; body: string }[][];
+  /** RR-490 · the same answers on the exam's published scale. */
+  points?: { value: number; max: number; label: string };
+  /** RR-490 · W items: the learner's word count against the range, and the models, after submission. */
+  written?: Record<string, { words: number; range: [number, number]; inRange: boolean; models: { label: string; text: string }[]; notes: string[] }>;
 };

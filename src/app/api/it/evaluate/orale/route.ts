@@ -21,6 +21,7 @@ import { checkAiEntitlement, releaseFreeEvaluation } from "@/lib/ai/entitlement"
 import { logRefusal } from "@/lib/observability";
 import { limitByClient, tooManyRequests } from "@/lib/rate-limit";
 import { getItemByStableId } from "@/lib/item-id";
+import { p26EvaluableItem } from "@/lib/pack2026/content";
 import { putAudio, isBlobConfigured } from "@/lib/storage/blob";
 import { transcribeAudio, CONFIDENCE_REVIEW_THRESHOLD } from "@/lib/ai/transcribe";
 import { recordTranscriptionCost } from "@/lib/ai/anthropic-client";
@@ -86,7 +87,8 @@ export async function POST(req: Request): Promise<NextResponse> {
   const durationSeconds = Math.min(MAX_DURATION_SECONDS, Number(form.get("durationSeconds") ?? 0) || 0);
 
   const itemId = String(form.get("itemId") ?? "");
-  const item = itemId ? getItemByStableId(itemId) : undefined;
+  // RR-490: a pack2026 speaking task (CILS B1C / CELI 2 i mocks and extra bank) is resolved server-side the same way.
+  const item = itemId ? (getItemByStableId(itemId) ?? p26EvaluableItem(itemId)) : undefined;
   if (!item) return refuse({ ok: false, error: "Unknown item" }, { status: 404 });
   if (item.section !== "ORALE") {
     return refuse({ ok: false, error: "That item is not a Produzione orale task." }, { status: 400 });

@@ -6,6 +6,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { P26_EXAMS, p26ExamBySlug, p26Section, objectiveCount, p26Counts, CILS, CELI } from "@/lib/pack2026/content";
 import { P26RetakeScreen } from "@/components/P26RetakeScreen";
+import { SIENA_FACTS, SIENA_NOT_PUBLISHED, SIENA_READ_ON_LABEL } from "@/lib/pack2026/siena-facts";
 import { canonical } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -45,10 +46,22 @@ export default async function Page({ params }: { params: Promise<{ exam: string 
             {" "}{counts.items} auto-marked questions in all, marked on Siena&apos;s published points (multiple choice 1, true/false 0.5: 12 per skill).
           </p>
           <p className="rounded-lg border border-almi-line bg-almi-bg-peach/30 p-3 text-xs">
-            <strong>What is ours, not Siena&apos;s:</strong> Siena publishes no pass mark for B1 Cittadinanza, so the 7/12 line on the results screen is the
-            AlmiItalian practice benchmark. The speaking format (a short talk, then 3 questions) and the preparation timers are AlmiItalian practice guidance.
+            <strong>What is ours, not Siena&apos;s:</strong> Siena publishes no pass mark for B1 Cittadinanza, so the 7/12 line on the results screen is the{" "}
+            AlmiItalian practice benchmark. Siena&apos;s sample oral is a 1-minute presentation, then a 2–3-minute conversation on a topic you pick; our
+            speaking tasks (a short talk, then 3 questions) and the preparation timers are AlmiItalian practice guidance shaped after it.
             Every score here is an AlmiItalian estimate, never an official result.
           </p>
+          <details className="rounded-lg border border-almi-line p-3 text-xs" data-siena-facts>
+            <summary className="cursor-pointer font-semibold text-almi-ink">What Siena itself publishes for this module (pages read {SIENA_READ_ON_LABEL})</summary>
+            <ul className="mt-2 list-disc space-y-1.5 pl-5">
+              {SIENA_FACTS.map((f) => (
+                <li key={f.id}>
+                  {f.fact} <span className="text-almi-text-muted">Source: <a href={f.url} className="underline" rel="noopener">{f.source}</a>, read {SIENA_READ_ON_LABEL}.</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-2">Not published by Siena on any page we read that day: {SIENA_NOT_PUBLISHED.join("; ")}.</p>
+          </details>
         </div>
       ) : (
         <div className="mt-4 space-y-2 text-sm text-almi-text">

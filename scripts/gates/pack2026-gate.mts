@@ -28,6 +28,10 @@
 //   P9 reveal     nothing served before submission carries a key, reason, evidence, script or model
 //   P10 claims    the false claims stay gone; every mock page says "estimate"; the citizenship guide
 //                 names no validity period and cites the Ministry; UNCONFIRMED items are labelled
+//   P12 siena     RR-490 round 2: Siena's own published B1 Cittadinanza facts are shown with their
+//                 official URL and the date read (src/lib/pack2026/siena-facts.ts); the sentences
+//                 they replaced ("Siena does not publish the task type", "No official page we read
+//                 states a validity period") stay gone; the pass mark stays labelled as ours
 //   P11 engines   CILS B1C / CELI 2 i engines: points, B conversion, retake verdicts at the boundaries
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, statSync } from "node:fs";
@@ -37,7 +41,7 @@ const RED = process.argv.find((a) => a.startsWith("--red="))?.slice(6) ?? null;
 if (RED === "all") {
   // one process per fault: each fault is injected into a fresh in-memory copy
   const { spawnSync } = await import("node:child_process");
-  const all = ["pin", "count", "weight", "key", "evidence", "model", "audio", "image", "dupe", "reveal", "claim", "engine"];
+  const all = ["pin", "count", "weight", "key", "evidence", "model", "audio", "image", "dupe", "reveal", "claim", "engine", "siena", "sienaurl"];
   let bad = 0;
   for (const f of all) {
     const r = spawnSync(process.execPath, [...process.execArgv, process.argv[1], `--red=${f}`], { encoding: "utf8", windowsHide: true });
@@ -68,6 +72,7 @@ const E = (await import("../../src/lib/pack2026/engines.ts")) as Any;
 const R = (await import("../pack2026/render-audio.mts")) as Any;
 const D = (await import("../pack2026/draw-images.mts")) as Any;
 const WC = (await import("../../src/lib/text/word-count.ts")) as Any;
+const SF = (await import("../../src/lib/pack2026/siena-facts.ts")) as Any;
 
 const FAULTS: Record<string, string> = {
   "pin": "one byte of the CILS pack changes",
@@ -82,6 +87,8 @@ const FAULTS: Record<string, string> = {
   "reveal": "the served section carries the reasons",
   "claim": "the home page says the certificate stays valid",
   "engine": "the CELI B conversion forgets to scale to 40",
+  "siena": "the speaking page says again that Siena does not publish the task type",
+  "sienaurl": "a Siena fact loses its official URL",
 };
 
 const fails: Record<string, string[]> = {};
@@ -118,6 +125,8 @@ if (RED === "dupe") EXT.cils_b1c.scrittura.tasks[0].id = `${CILS.mocks[0].id}-W`
 if (RED === "reveal") servedTap = (served, sec) => { served.parts[0].items[0].why = sec.parts[0].items[0].why; return served; };
 if (RED === "claim") files.home += "\nso your certificate is valid when your application needs it";
 if (RED === "engine") celiBConverted = (n: number) => n;
+if (RED === "siena") files.section += "\nPractice format (AlmiItalian practice guidance — Siena does not publish the task type)";
+if (RED === "sienaurl") SF.SIENA_FACTS[3].url = "https://viverelitaliano.com/CILS_B1/x.pdf";
 
 // ── P1 pins ───────────────────────────────────────────────────────────────
 for (const [f, want] of Object.entries(PINNED)) {
@@ -337,6 +346,29 @@ if (!/prefettura\.interno\.gov\.it/.test(files.guide)) fail("P10", "the citizens
 if (/\b\d+\s*(?:years?|anni|months?|mesi)\b/i.test(files.guide.replace(/\/\/.*$/gm, ""))) fail("P10", "the citizenship guide states a time period");
 if (!/not an official result/i.test(String(E.ESTIMATE_LABEL))) fail("P10", "the engine label no longer says 'not an official result'");
 
+// ── P12 siena ─────────────────────────────────────────────────────────────
+// The facts Siena itself publishes for B1 Cittadinanza, each with its official URL and read date.
+const SIENA_WANT = ["scale", "writing", "timings", "oral", "no-capitalizzazione", "fee", "sessions-2027", "results", "certificate"];
+const sf: Any[] = SF.SIENA_FACTS ?? [];
+for (const id of SIENA_WANT) if (!sf.some((f) => f.id === id)) fail("P12", `Siena fact '${id}' is missing`);
+for (const f of sf) {
+  if (!/^https:\/\/cils\.unistrasi\.it\//.test(String(f.url))) fail("P12", `Siena fact '${f.id}': URL is not on cils.unistrasi.it (${f.url})`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(f.read))) fail("P12", `Siena fact '${f.id}': no read date`);
+  if (!String(f.fact).trim()) fail("P12", `Siena fact '${f.id}': empty`);
+}
+const fact = (id: string) => String(sf.find((f) => f.id === id)?.fact ?? "");
+if (!/80.120/.test(fact("writing"))) fail("P12", "the writing fact no longer says 80–120 words");
+if (!/12 points each/.test(fact("scale")) || !/48/.test(fact("scale"))) fail("P12", "the scale fact no longer says 12 per skill, 48 in all");
+if (!/presentation/.test(fact("oral")) || !/2.3 minutes/.test(fact("oral"))) fail("P12", "the oral fact no longer states Siena's sample format");
+if (/pass mark/i.test(sf.map((f) => f.fact).join(" "))) fail("P12", "a Siena fact mentions a pass mark: Siena publishes none");
+if (!(SF.SIENA_NOT_PUBLISHED ?? []).some((s: string) => /pass mark/.test(s) && /practice benchmark/.test(s))) fail("P12", "'no pass mark published' is no longer stated");
+if (!/SIENA_FACTS\.map/.test(files.mocks) || !/SIENA_READ_ON_LABEL/.test(files.mocks)) fail("P12", "the CILS mocks page does not show the Siena facts with their read date");
+if (!/SIENA_CERTIFICATE\.url/.test(files.guide) || !/attualmente non ha una scadenza/.test(files.guide)) fail("P12", "the citizenship guide does not quote Siena's FAQ with its URL");
+for (const [name, src] of Object.entries(files)) {
+  if (/Siena does not publish the task type/i.test(src)) fail("P12", `${name}: 'Siena does not publish the task type' is back (Siena's sample oral paper shows it)`);
+  if (/No official page we read states a validity period/i.test(src)) fail("P12", `${name}: 'no official page states a validity period' is back (Siena's FAQ does)`);
+}
+
 // ── P11 engines ───────────────────────────────────────────────────────────
 const eq = (got: unknown, want: unknown, what: string) => { if (JSON.stringify(got) !== JSON.stringify(want)) fail("P11", `${what}: got ${JSON.stringify(got)}, want ${JSON.stringify(want)}`); };
 eq(celiBConverted(47), 40, "CELI B raw 47 → 40");
@@ -354,8 +386,8 @@ if (!k1.lines.length || !/72/.test(JSON.stringify(k1))) fail("P11", "CELI 2 i re
 if (/oral[^"]{0,40}\b11\b/i.test(JSON.stringify(k1))) fail("P11", "CELI 2 i retake shows the oral '11' that does not fit CVCL's 8–40 scale");
 
 // ── report ────────────────────────────────────────────────────────────────
-const RULES = ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9", "P10", "P11"];
-const FAULT_RULE: Record<string, string> = { pin: "P1", count: "P2", weight: "P2", key: "P3", evidence: "P4", model: "P5", audio: "P6", image: "P7", dupe: "P8", reveal: "P9", claim: "P10", engine: "P11" };
+const RULES = ["P1", "P2", "P3", "P4", "P5", "P6", "P7", "P8", "P9", "P10", "P11", "P12"];
+const FAULT_RULE: Record<string, string> = { pin: "P1", count: "P2", weight: "P2", key: "P3", evidence: "P4", model: "P5", audio: "P6", image: "P7", dupe: "P8", reveal: "P9", claim: "P10", engine: "P11", siena: "P12", sienaurl: "P12" };
 const counts = C.p26Counts();
 if (!RED) {
   console.log(`pack2026 gate — CILS B1C ${counts.cils.mocks} mocks / ${counts.cils.items} items / ${counts.cils.writing} W / ${counts.cils.speaking} S · CELI 2 i ${counts.celi.mocks} mocks / ${counts.celi.items} items / ${counts.celi.writing} W / ${counts.celi.speaking} S · ${jobs.length} clips · ${briefs.length} drawings`);

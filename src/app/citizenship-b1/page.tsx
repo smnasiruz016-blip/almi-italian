@@ -1,11 +1,14 @@
 // RR-490 · gap 8 — the citizenship language certificate guide, built ONLY from the Ministry of the
 // Interior's own document (read 2026-12-18 for the frozen specs, ITALIAN_official_specs_2026-12.md §0).
 // Nothing here comes from a school, a centre or a forum. No certificate validity period is shown,
-// because no official page we read states one. scripts/gates/pack2026-gate.mts pins this page.
+// because the Ministry states none. RR-490 round 2 (read 2026-12-20): Siena's own FAQ says a CILS
+// certificate "attualmente non ha una scadenza"; that is quoted as Siena's statement about its
+// certificate, never as a rule for applications. scripts/gates/pack2026-gate.mts pins this page.
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Article } from "@/components/Article";
 import { canonical } from "@/lib/site";
+import { SIENA_FACTS, SIENA_READ_ON_LABEL } from "@/lib/pack2026/siena-facts";
 
 const MINISTRY_SOURCE =
   "https://prefettura.interno.gov.it/sites/default/files/2024-04/ISTANZE%20ON%20LINE-cittadinanza-requisito%20conoscenza%20lingua%20italiana_0.pdf";
@@ -16,6 +19,8 @@ export const metadata: Metadata = {
     "The B1 Italian language requirement for citizenship applications, only as the Ministry of the Interior states it: who it applies to, which four bodies certify it, and the other ways to meet it.",
   alternates: { canonical: canonical("/citizenship-b1") },
 };
+
+const SIENA_CERTIFICATE = SIENA_FACTS.find((f) => f.id === "certificate")!;
 
 export default function Page() {
   return (
@@ -52,8 +57,10 @@ export default function Page() {
       <h2>What the Ministry&apos;s document does not say</h2>
       <ul>
         <li>
-          <strong>How long a certificate stays valid for an application.</strong> No official page we read states a validity period, so we show none. Ask
-          the office that will receive your application.
+          <strong>How long a certificate stays valid for an application.</strong> The Ministry&apos;s document states no validity period, so we show{" "}
+          none. Siena&apos;s own FAQ says a CILS certificate &ldquo;attualmente non ha una scadenza&rdquo; (at present it has no expiry date){" "}
+          (<a href={SIENA_CERTIFICATE.url}>Siena, CILS FAQ</a>, read {SIENA_READ_ON_LABEL}). That is Siena about its own certificate, not the Ministry
+          about applications. Ask the office that will receive your application.
         </li>
         <li>
           <strong>Which exact exam names count.</strong> The document names the four bodies, not individual exams. Exam centres describe CILS B1

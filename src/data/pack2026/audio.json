@@ -1,0 +1,2211 @@
+{
+ "celi/m1/c1": {
+  "url": "/audio/p26/celi/m1/c1.mp3",
+  "bytes": 482112,
+  "sec": 80,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "69464fcbde2cd27e2b8447d7986e9a3c"
+ },
+ "celi/m1/c2": {
+  "url": "/audio/p26/celi/m1/c2.mp3",
+  "bytes": 384048,
+  "sec": 64,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "822ca063c085a3764d225d737385f690"
+ },
+ "celi/m1/c3-1": {
+  "url": "/audio/p26/celi/m1/c3-1.mp3",
+  "bytes": 14112,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "c7edeb247b81aa0ea1ba2e378cc90cc7"
+ },
+ "celi/m1/c3-10": {
+  "url": "/audio/p26/celi/m1/c3-10.mp3",
+  "bytes": 13824,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "91108af1a39a3ea537a554c23644d639"
+ },
+ "celi/m1/c3-11": {
+  "url": "/audio/p26/celi/m1/c3-11.mp3",
+  "bytes": 13104,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "eddb833f03b5474829339ec594bd08a7"
+ },
+ "celi/m1/c3-12": {
+  "url": "/audio/p26/celi/m1/c3-12.mp3",
+  "bytes": 12528,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "a61a408e2662ee5b89eaf3857f527d41"
+ },
+ "celi/m1/c3-2": {
+  "url": "/audio/p26/celi/m1/c3-2.mp3",
+  "bytes": 14400,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "55003659201b2af2954a6fda2e2fde08"
+ },
+ "celi/m1/c3-3": {
+  "url": "/audio/p26/celi/m1/c3-3.mp3",
+  "bytes": 13248,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "3dd3b5d84321bc06979f30e3595c8613"
+ },
+ "celi/m1/c3-4": {
+  "url": "/audio/p26/celi/m1/c3-4.mp3",
+  "bytes": 12672,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "673bf13b9b3d717a98729274e9ae0d14"
+ },
+ "celi/m1/c3-5": {
+  "url": "/audio/p26/celi/m1/c3-5.mp3",
+  "bytes": 12816,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "c8439339d247d2fc55a8af782818bde4"
+ },
+ "celi/m1/c3-6": {
+  "url": "/audio/p26/celi/m1/c3-6.mp3",
+  "bytes": 13968,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "b0229f54b981333b5cdb64e0d2203560"
+ },
+ "celi/m1/c3-7": {
+  "url": "/audio/p26/celi/m1/c3-7.mp3",
+  "bytes": 14112,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "5ed3e8cd37aa8eeecb45a3fc36b9277b"
+ },
+ "celi/m1/c3-8": {
+  "url": "/audio/p26/celi/m1/c3-8.mp3",
+  "bytes": 12528,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "5c7bc051fdb4c68cf5ebea2381a62860"
+ },
+ "celi/m1/c3-9": {
+  "url": "/audio/p26/celi/m1/c3-9.mp3",
+  "bytes": 13536,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "aa3f949b7b178b3089be0e7b97e24437"
+ },
+ "celi/m1/c4": {
+  "url": "/audio/p26/celi/m1/c4.mp3",
+  "bytes": 592704,
+  "sec": 99,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "12679362448625e6b0a751cdfa1e7f73"
+ },
+ "celi/m2/c1": {
+  "url": "/audio/p26/celi/m2/c1.mp3",
+  "bytes": 533808,
+  "sec": 89,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "12ce78b2492722f683a657e4310d6a9b"
+ },
+ "celi/m2/c2": {
+  "url": "/audio/p26/celi/m2/c2.mp3",
+  "bytes": 410400,
+  "sec": 68,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "9ae67154a7436eeadcdff3047c5dac9f"
+ },
+ "celi/m2/c3-1": {
+  "url": "/audio/p26/celi/m2/c3-1.mp3",
+  "bytes": 12960,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "64f9b719f7d6e8abd78af249f1e38461"
+ },
+ "celi/m2/c3-10": {
+  "url": "/audio/p26/celi/m2/c3-10.mp3",
+  "bytes": 14112,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "08add6c726234d09575b8a039feb2a8b"
+ },
+ "celi/m2/c3-11": {
+  "url": "/audio/p26/celi/m2/c3-11.mp3",
+  "bytes": 12384,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "b41788ccfeadcc98998d78677eb73b64"
+ },
+ "celi/m2/c3-12": {
+  "url": "/audio/p26/celi/m2/c3-12.mp3",
+  "bytes": 14112,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "ee2d95015bd887f29809135825642901"
+ },
+ "celi/m2/c3-2": {
+  "url": "/audio/p26/celi/m2/c3-2.mp3",
+  "bytes": 15408,
+  "sec": 3,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "b62c6ca70c7422cb01f21612b3c68bd8"
+ },
+ "celi/m2/c3-3": {
+  "url": "/audio/p26/celi/m2/c3-3.mp3",
+  "bytes": 11520,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "45957a8d95261415a85b2b4504c4a083"
+ },
+ "celi/m2/c3-4": {
+  "url": "/audio/p26/celi/m2/c3-4.mp3",
+  "bytes": 15120,
+  "sec": 3,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "8513c7b57abe19a4c60baa8ba02bfb23"
+ },
+ "celi/m2/c3-5": {
+  "url": "/audio/p26/celi/m2/c3-5.mp3",
+  "bytes": 12096,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "11115f23b6dd7fcbb676f6874e63926d"
+ },
+ "celi/m2/c3-6": {
+  "url": "/audio/p26/celi/m2/c3-6.mp3",
+  "bytes": 14112,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "3a496a8fe93ababfe8a3edfe1d66551d"
+ },
+ "celi/m2/c3-7": {
+  "url": "/audio/p26/celi/m2/c3-7.mp3",
+  "bytes": 12816,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "75bd20c7c5838a85b6c72f713c4f45b0"
+ },
+ "celi/m2/c3-8": {
+  "url": "/audio/p26/celi/m2/c3-8.mp3",
+  "bytes": 11520,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "e91b0b6df40646b514061854ee4ae95d"
+ },
+ "celi/m2/c3-9": {
+  "url": "/audio/p26/celi/m2/c3-9.mp3",
+  "bytes": 13392,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "d6026d63b3e8c8fd9e664b9366828ac3"
+ },
+ "celi/m2/c4": {
+  "url": "/audio/p26/celi/m2/c4.mp3",
+  "bytes": 676800,
+  "sec": 113,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "c1bbed405d47ecd41591bc53e314f4cd"
+ },
+ "celi/m3/c1": {
+  "url": "/audio/p26/celi/m3/c1.mp3",
+  "bytes": 521712,
+  "sec": 87,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "b27d47f57d0f90aad84c3497a96fd539"
+ },
+ "celi/m3/c2": {
+  "url": "/audio/p26/celi/m3/c2.mp3",
+  "bytes": 389808,
+  "sec": 65,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "90ccbc17d05244e38cfdf7fa376df361"
+ },
+ "celi/m3/c3-1": {
+  "url": "/audio/p26/celi/m3/c3-1.mp3",
+  "bytes": 12960,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "59010fbcc474f3bf3dec78a405231e44"
+ },
+ "celi/m3/c3-10": {
+  "url": "/audio/p26/celi/m3/c3-10.mp3",
+  "bytes": 13104,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "52474aa8a982f2162776793aa8eb72ab"
+ },
+ "celi/m3/c3-11": {
+  "url": "/audio/p26/celi/m3/c3-11.mp3",
+  "bytes": 13104,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "4d35d8a841926c6856fa85f9e32605ca"
+ },
+ "celi/m3/c3-12": {
+  "url": "/audio/p26/celi/m3/c3-12.mp3",
+  "bytes": 13680,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "e2079aa8261c8d1efca57ed29570027f"
+ },
+ "celi/m3/c3-2": {
+  "url": "/audio/p26/celi/m3/c3-2.mp3",
+  "bytes": 12240,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "6adbb78247ec8e429ee92db1ac61cdda"
+ },
+ "celi/m3/c3-3": {
+  "url": "/audio/p26/celi/m3/c3-3.mp3",
+  "bytes": 12672,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "d33b290d29b484434f6b1280ae534144"
+ },
+ "celi/m3/c3-4": {
+  "url": "/audio/p26/celi/m3/c3-4.mp3",
+  "bytes": 13392,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "d7d25f87be8b49815abfa4c9f722922c"
+ },
+ "celi/m3/c3-5": {
+  "url": "/audio/p26/celi/m3/c3-5.mp3",
+  "bytes": 13680,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "234ffc22a1e7b152ec4662412d56f8c7"
+ },
+ "celi/m3/c3-6": {
+  "url": "/audio/p26/celi/m3/c3-6.mp3",
+  "bytes": 12960,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "a1b29d520e882fe1f0f816203ae27006"
+ },
+ "celi/m3/c3-7": {
+  "url": "/audio/p26/celi/m3/c3-7.mp3",
+  "bytes": 11808,
+  "sec": 2,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "e8eacf5adf3b8c11d82d5f2ceb550a9b"
+ },
+ "celi/m3/c3-8": {
+  "url": "/audio/p26/celi/m3/c3-8.mp3",
+  "bytes": 13104,
+  "sec": 2,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "7c79c81e5368ccaf881555215211e016"
+ },
+ "celi/m3/c3-9": {
+  "url": "/audio/p26/celi/m3/c3-9.mp3",
+  "bytes": 13248,
+  "sec": 2,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "ea259ad8caedf5d38da17a5ba6c37eba"
+ },
+ "celi/m3/c4": {
+  "url": "/audio/p26/celi/m3/c4.mp3",
+  "bytes": 716256,
+  "sec": 119,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "98764cc3c6fdb81002ee620d5696b7f1"
+ },
+ "cils/m1/asc1-1": {
+  "url": "/audio/p26/cils/m1/asc1-1.mp3",
+  "bytes": 147888,
+  "sec": 25,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "781783a5ab2c7b35b5f57f15287ca85a"
+ },
+ "cils/m1/asc1-2": {
+  "url": "/audio/p26/cils/m1/asc1-2.mp3",
+  "bytes": 177552,
+  "sec": 30,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "21720ff10065b959050e9678d4362727"
+ },
+ "cils/m1/asc1-3": {
+  "url": "/audio/p26/cils/m1/asc1-3.mp3",
+  "bytes": 100944,
+  "sec": 17,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "9cc4e7b0ea15987ac564fb1310be1bac"
+ },
+ "cils/m1/asc1-4": {
+  "url": "/audio/p26/cils/m1/asc1-4.mp3",
+  "bytes": 139680,
+  "sec": 23,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "c72335ac51a0b6c3f777c6683fcc7610"
+ },
+ "cils/m1/asc1-5": {
+  "url": "/audio/p26/cils/m1/asc1-5.mp3",
+  "bytes": 137952,
+  "sec": 23,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "c2fb45ce5fa6edfc42b5ba2e5ad06338"
+ },
+ "cils/m1/asc1-6": {
+  "url": "/audio/p26/cils/m1/asc1-6.mp3",
+  "bytes": 142560,
+  "sec": 24,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "1a9ea633660c3b1565905c491c38c4ca"
+ },
+ "cils/m1/asc2": {
+  "url": "/audio/p26/cils/m1/asc2.mp3",
+  "bytes": 827136,
+  "sec": 138,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "5b9d6bf3e97f15293471c1232acae241"
+ },
+ "cils/m2/asc1-1": {
+  "url": "/audio/p26/cils/m2/asc1-1.mp3",
+  "bytes": 163296,
+  "sec": 27,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "b6cc77e069215aa56759c638f12d9c4d"
+ },
+ "cils/m2/asc1-2": {
+  "url": "/audio/p26/cils/m2/asc1-2.mp3",
+  "bytes": 151920,
+  "sec": 25,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "821a54567a125554d585fdf7cffd81ca"
+ },
+ "cils/m2/asc1-3": {
+  "url": "/audio/p26/cils/m2/asc1-3.mp3",
+  "bytes": 114192,
+  "sec": 19,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "35b57a545c6b8e98893105d3f6296c6f"
+ },
+ "cils/m2/asc1-4": {
+  "url": "/audio/p26/cils/m2/asc1-4.mp3",
+  "bytes": 138960,
+  "sec": 23,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "55eb6a8e6614020cc921e5d5c93258d6"
+ },
+ "cils/m2/asc1-5": {
+  "url": "/audio/p26/cils/m2/asc1-5.mp3",
+  "bytes": 134208,
+  "sec": 22,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "ca154cf0f9180599c279acc1e701f515"
+ },
+ "cils/m2/asc1-6": {
+  "url": "/audio/p26/cils/m2/asc1-6.mp3",
+  "bytes": 226944,
+  "sec": 38,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "e80bd60e814e320bfd916d7bb1e30178"
+ },
+ "cils/m2/asc2": {
+  "url": "/audio/p26/cils/m2/asc2.mp3",
+  "bytes": 668736,
+  "sec": 111,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "5715f018fc725cb41c060eafb456a88c"
+ },
+ "cils/m3/asc1-1": {
+  "url": "/audio/p26/cils/m3/asc1-1.mp3",
+  "bytes": 129168,
+  "sec": 22,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "c93290cdfae3f59d2711fa483d9fc8b1"
+ },
+ "cils/m3/asc1-2": {
+  "url": "/audio/p26/cils/m3/asc1-2.mp3",
+  "bytes": 174816,
+  "sec": 29,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "b4f1754cbf5582b9d9b861b38110631a"
+ },
+ "cils/m3/asc1-3": {
+  "url": "/audio/p26/cils/m3/asc1-3.mp3",
+  "bytes": 108864,
+  "sec": 18,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "596b57d7f8d8aa3fd0e5ec6fd61f27e2"
+ },
+ "cils/m3/asc1-4": {
+  "url": "/audio/p26/cils/m3/asc1-4.mp3",
+  "bytes": 141840,
+  "sec": 24,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "11b03be9febbd566da208819b3dc28d0"
+ },
+ "cils/m3/asc1-5": {
+  "url": "/audio/p26/cils/m3/asc1-5.mp3",
+  "bytes": 137808,
+  "sec": 23,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "07da87f62ac61ddb3af349d11686af60"
+ },
+ "cils/m3/asc1-6": {
+  "url": "/audio/p26/cils/m3/asc1-6.mp3",
+  "bytes": 145152,
+  "sec": 24,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "72fef9450e0ccf2985e3029839bc4102"
+ },
+ "cils/m3/asc2": {
+  "url": "/audio/p26/cils/m3/asc2.mp3",
+  "bytes": 625680,
+  "sec": 104,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "60e6cf0999bbecaba0ba90dccb08ae77"
+ },
+ "cils/m4/asc1-1": {
+  "url": "/audio/p26/cils/m4/asc1-1.mp3",
+  "bytes": 116496,
+  "sec": 19,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "6e49ff5db5e5b385a1bac58ad28bedc5"
+ },
+ "cils/m4/asc1-2": {
+  "url": "/audio/p26/cils/m4/asc1-2.mp3",
+  "bytes": 127152,
+  "sec": 21,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "f641b59eea88efd9e6398b23e55b0809"
+ },
+ "cils/m4/asc1-3": {
+  "url": "/audio/p26/cils/m4/asc1-3.mp3",
+  "bytes": 129312,
+  "sec": 22,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "be8baa62b6807a35ebdfa3c4563f78b3"
+ },
+ "cils/m4/asc1-4": {
+  "url": "/audio/p26/cils/m4/asc1-4.mp3",
+  "bytes": 134064,
+  "sec": 22,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "7c8dd8a72219bf39a3e47ed7678ac61c"
+ },
+ "cils/m4/asc1-5": {
+  "url": "/audio/p26/cils/m4/asc1-5.mp3",
+  "bytes": 129024,
+  "sec": 22,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "bb316add44201fe7281ae9a813ef35e1"
+ },
+ "cils/m4/asc1-6": {
+  "url": "/audio/p26/cils/m4/asc1-6.mp3",
+  "bytes": 139392,
+  "sec": 23,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "ef62c6a4cd876d36a04963484abf5862"
+ },
+ "cils/m4/asc2": {
+  "url": "/audio/p26/cils/m4/asc2.mp3",
+  "bytes": 687600,
+  "sec": 115,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "571010ca22b063fe46a860db6f6d67aa"
+ },
+ "models/CELI2i-M1-OR1-model": {
+  "url": "/audio/p26/models/CELI2i-M1-OR1-model.mp3",
+  "bytes": 174528,
+  "sec": 29,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "be60cf8f1f01cb61ec946a8685dc0dfd"
+ },
+ "models/CELI2i-M1-OR2-model": {
+  "url": "/audio/p26/models/CELI2i-M1-OR2-model.mp3",
+  "bytes": 232128,
+  "sec": 39,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "0fff2e667b955ae1b4716bbeaf753aa4"
+ },
+ "models/CELI2i-M1-OR3-model": {
+  "url": "/audio/p26/models/CELI2i-M1-OR3-model.mp3",
+  "bytes": 218160,
+  "sec": 36,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "ea50688d6aab2a3f2ddd8a4a91b08c35"
+ },
+ "models/CELI2i-M1-OR4-model": {
+  "url": "/audio/p26/models/CELI2i-M1-OR4-model.mp3",
+  "bytes": 195552,
+  "sec": 33,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "8e450c1410074736a9faeaa05ca212b6"
+ },
+ "models/CELI2i-M1-OR5-model": {
+  "url": "/audio/p26/models/CELI2i-M1-OR5-model.mp3",
+  "bytes": 289296,
+  "sec": 48,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "11b7863fffe737b3a24063639af013df"
+ },
+ "models/CELI2i-M2-OR1-model": {
+  "url": "/audio/p26/models/CELI2i-M2-OR1-model.mp3",
+  "bytes": 197568,
+  "sec": 33,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "321860c11e8662a7a95038aa922e977d"
+ },
+ "models/CELI2i-M2-OR2-model": {
+  "url": "/audio/p26/models/CELI2i-M2-OR2-model.mp3",
+  "bytes": 251136,
+  "sec": 42,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "0bfca591d54cae1df0e94cd03cecd564"
+ },
+ "models/CELI2i-M2-OR3-model": {
+  "url": "/audio/p26/models/CELI2i-M2-OR3-model.mp3",
+  "bytes": 220320,
+  "sec": 37,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "aa0535bf5b03387d0a9596c5ce26d558"
+ },
+ "models/CELI2i-M2-OR4-model": {
+  "url": "/audio/p26/models/CELI2i-M2-OR4-model.mp3",
+  "bytes": 189504,
+  "sec": 32,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "2d2ee1a54dead923d76f1e08f92d9066"
+ },
+ "models/CELI2i-M2-OR5-model": {
+  "url": "/audio/p26/models/CELI2i-M2-OR5-model.mp3",
+  "bytes": 281952,
+  "sec": 47,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "89681eb71b1bc2709309f1d83b31ffa3"
+ },
+ "models/CELI2i-M3-OR1-model": {
+  "url": "/audio/p26/models/CELI2i-M3-OR1-model.mp3",
+  "bytes": 172080,
+  "sec": 29,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "47ea5d4304203245b5bae6a313a73f88"
+ },
+ "models/CELI2i-M3-OR2-model": {
+  "url": "/audio/p26/models/CELI2i-M3-OR2-model.mp3",
+  "bytes": 243792,
+  "sec": 41,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "3d32264979db2ce8f719175dc96745e2"
+ },
+ "models/CELI2i-M3-OR3-model": {
+  "url": "/audio/p26/models/CELI2i-M3-OR3-model.mp3",
+  "bytes": 194832,
+  "sec": 32,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "17a5ed0f5b6c5bbe6b86679c8de0e3e1"
+ },
+ "models/CELI2i-M3-OR4-model": {
+  "url": "/audio/p26/models/CELI2i-M3-OR4-model.mp3",
+  "bytes": 161856,
+  "sec": 27,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "3a0fdccda3b97d91fa0a0efbabdd9b5a"
+ },
+ "models/CELI2i-M3-OR5-model": {
+  "url": "/audio/p26/models/CELI2i-M3-OR5-model.mp3",
+  "bytes": 279792,
+  "sec": 47,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "c0f88f3b8a521954c7acbb13be272495"
+ },
+ "models/CELI2i-OR1-04-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-04-just_pass.mp3",
+  "bytes": 145152,
+  "sec": 24,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "bf698b3474a9a885a665be90fa7b5214"
+ },
+ "models/CELI2i-OR1-04-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-04-strong.mp3",
+  "bytes": 211680,
+  "sec": 35,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "092e53a96c50b53dbad0e12209c23107"
+ },
+ "models/CELI2i-OR1-05-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-05-just_pass.mp3",
+  "bytes": 129888,
+  "sec": 22,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "b7b8e06880f0aaccee77f4639f9b2acb"
+ },
+ "models/CELI2i-OR1-05-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-05-strong.mp3",
+  "bytes": 231120,
+  "sec": 39,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "30e9d8f33c74b8b4117981d88174294b"
+ },
+ "models/CELI2i-OR1-06-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-06-just_pass.mp3",
+  "bytes": 139248,
+  "sec": 23,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "161732c139313ef6b4e0bb6bc2d9fc9f"
+ },
+ "models/CELI2i-OR1-06-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-06-strong.mp3",
+  "bytes": 212544,
+  "sec": 35,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "b7978d26d88191591f94fb4719582097"
+ },
+ "models/CELI2i-OR1-07-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-07-just_pass.mp3",
+  "bytes": 120528,
+  "sec": 20,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "bdefe16ac868f55586a3a6a12f52be48"
+ },
+ "models/CELI2i-OR1-07-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-07-strong.mp3",
+  "bytes": 198864,
+  "sec": 33,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "e7bb84cfeaff237c73c984eedd903c84"
+ },
+ "models/CELI2i-OR1-08-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-08-just_pass.mp3",
+  "bytes": 136080,
+  "sec": 23,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "255332c6f604889d4b1ab7ad564ce853"
+ },
+ "models/CELI2i-OR1-08-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-08-strong.mp3",
+  "bytes": 208656,
+  "sec": 35,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "c3d45d9cb31325984add0adc38d41837"
+ },
+ "models/CELI2i-OR1-09-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-09-just_pass.mp3",
+  "bytes": 121104,
+  "sec": 20,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "a1f32d74ccdd8c595130910912ad8eaf"
+ },
+ "models/CELI2i-OR1-09-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-09-strong.mp3",
+  "bytes": 208656,
+  "sec": 35,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "c4136a1e265cf1d279a46183a2b9bd8f"
+ },
+ "models/CELI2i-OR1-10-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-10-just_pass.mp3",
+  "bytes": 118944,
+  "sec": 20,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "2e3307c939d4b97f57c942549be31a50"
+ },
+ "models/CELI2i-OR1-10-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-10-strong.mp3",
+  "bytes": 201168,
+  "sec": 34,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "0e1f6cf8b9aac0e1a89d7c2ffd9df3cd"
+ },
+ "models/CELI2i-OR1-11-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-11-just_pass.mp3",
+  "bytes": 132192,
+  "sec": 22,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "47093e1d43637f4f301dfd9bd7c91a58"
+ },
+ "models/CELI2i-OR1-11-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-11-strong.mp3",
+  "bytes": 216000,
+  "sec": 36,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "6f6efc3e21721d79540d1312f53d315d"
+ },
+ "models/CELI2i-OR1-12-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-12-just_pass.mp3",
+  "bytes": 118656,
+  "sec": 20,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "9c045214994991792f3b64fc70a184d2"
+ },
+ "models/CELI2i-OR1-12-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-12-strong.mp3",
+  "bytes": 208080,
+  "sec": 35,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "8edc33e8b961629e48ccfab14e629245"
+ },
+ "models/CELI2i-OR1-13-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-13-just_pass.mp3",
+  "bytes": 123408,
+  "sec": 21,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "f452b418f8c026f0679f62dc7483a2b4"
+ },
+ "models/CELI2i-OR1-13-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-13-strong.mp3",
+  "bytes": 204336,
+  "sec": 34,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "88a1f0c910934822ef8e7d1bad7b2ef8"
+ },
+ "models/CELI2i-OR1-14-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-14-just_pass.mp3",
+  "bytes": 140688,
+  "sec": 23,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "b8bd15c4ea10ef2c76d3a84fc861bbc2"
+ },
+ "models/CELI2i-OR1-14-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-14-strong.mp3",
+  "bytes": 193104,
+  "sec": 32,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "0071a83fce4d4df8a25360785bf5c025"
+ },
+ "models/CELI2i-OR1-15-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR1-15-just_pass.mp3",
+  "bytes": 131616,
+  "sec": 22,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "a1e8c253e460aeb1399e5f1177a70b60"
+ },
+ "models/CELI2i-OR1-15-strong": {
+  "url": "/audio/p26/models/CELI2i-OR1-15-strong.mp3",
+  "bytes": 210816,
+  "sec": 35,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "4e8fc6ec2ea64c9e756e7fae41abe933"
+ },
+ "models/CELI2i-OR2-04-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-04-just_pass.mp3",
+  "bytes": 144144,
+  "sec": 24,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "517feda8711506424762c977e3ad31d0"
+ },
+ "models/CELI2i-OR2-04-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-04-strong.mp3",
+  "bytes": 219168,
+  "sec": 37,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "64f32b242e178b9fc3d443d09644c8c5"
+ },
+ "models/CELI2i-OR2-05-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-05-just_pass.mp3",
+  "bytes": 114048,
+  "sec": 19,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "f2874a200542b6cdc7b0ebb197f3a43a"
+ },
+ "models/CELI2i-OR2-05-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-05-strong.mp3",
+  "bytes": 204336,
+  "sec": 34,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "cffcc2315be34e710ebef6590acfb193"
+ },
+ "models/CELI2i-OR2-06-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-06-just_pass.mp3",
+  "bytes": 141552,
+  "sec": 24,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "5ba3594cdc9238e9fad45d168f156d4f"
+ },
+ "models/CELI2i-OR2-06-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-06-strong.mp3",
+  "bytes": 227808,
+  "sec": 38,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "7accff2a6db1064340398e434aef0223"
+ },
+ "models/CELI2i-OR2-07-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-07-just_pass.mp3",
+  "bytes": 132192,
+  "sec": 22,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "7a7537561ebcf8bf985ce36fc1b30ad1"
+ },
+ "models/CELI2i-OR2-07-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-07-strong.mp3",
+  "bytes": 211536,
+  "sec": 35,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "000cac37a96b87e31960dca2871e173f"
+ },
+ "models/CELI2i-OR2-08-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-08-just_pass.mp3",
+  "bytes": 131760,
+  "sec": 22,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "2dce851d8ce6bd669de74c957e5c5c1d"
+ },
+ "models/CELI2i-OR2-08-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-08-strong.mp3",
+  "bytes": 213120,
+  "sec": 36,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "d5e3ea9d377a2d45ef7c15f72b510a11"
+ },
+ "models/CELI2i-OR2-09-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-09-just_pass.mp3",
+  "bytes": 125280,
+  "sec": 21,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "9fc98bfd0c60aa3682087d3abc12527a"
+ },
+ "models/CELI2i-OR2-09-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-09-strong.mp3",
+  "bytes": 220608,
+  "sec": 37,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "1d00a2672f83034402a3815c390dc764"
+ },
+ "models/CELI2i-OR2-10-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-10-just_pass.mp3",
+  "bytes": 133776,
+  "sec": 22,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "902d6426005e5514f67d62d8f90f5a16"
+ },
+ "models/CELI2i-OR2-10-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-10-strong.mp3",
+  "bytes": 212544,
+  "sec": 35,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "4927bacdb2c8a8ff2af2f6cb1494c5a0"
+ },
+ "models/CELI2i-OR2-11-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-11-just_pass.mp3",
+  "bytes": 120528,
+  "sec": 20,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "94529bbb1d0ac8b10a7fa48e1d6d5a6a"
+ },
+ "models/CELI2i-OR2-11-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-11-strong.mp3",
+  "bytes": 203616,
+  "sec": 34,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "713c0328afaa91baaf67eb14d74ad502"
+ },
+ "models/CELI2i-OR2-12-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-12-just_pass.mp3",
+  "bytes": 131472,
+  "sec": 22,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "8f321b168f5c3846444e3a6cfb9463de"
+ },
+ "models/CELI2i-OR2-12-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-12-strong.mp3",
+  "bytes": 196128,
+  "sec": 33,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "e26bb5c220ecdc760fd218cb36bf1932"
+ },
+ "models/CELI2i-OR2-13-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-13-just_pass.mp3",
+  "bytes": 125856,
+  "sec": 21,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "1c53269a8f797cd294c0a357899cbeab"
+ },
+ "models/CELI2i-OR2-13-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-13-strong.mp3",
+  "bytes": 199584,
+  "sec": 33,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "deb5ee6832d698473cee47cf4d7b0679"
+ },
+ "models/CELI2i-OR2-14-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-14-just_pass.mp3",
+  "bytes": 124416,
+  "sec": 21,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "2ea59d5055d8d0a5e9a795d36c8bff06"
+ },
+ "models/CELI2i-OR2-14-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-14-strong.mp3",
+  "bytes": 208368,
+  "sec": 35,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "3109ffea12d3a3a2c02f3e713610031b"
+ },
+ "models/CELI2i-OR2-15-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR2-15-just_pass.mp3",
+  "bytes": 123552,
+  "sec": 21,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "318b1794b2c5f6df255af2810b6d983a"
+ },
+ "models/CELI2i-OR2-15-strong": {
+  "url": "/audio/p26/models/CELI2i-OR2-15-strong.mp3",
+  "bytes": 228672,
+  "sec": 38,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "e545893ecff35a5d5ae2453efc77068a"
+ },
+ "models/CELI2i-OR3-04-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-04-just_pass.mp3",
+  "bytes": 147888,
+  "sec": 25,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "6e7dad2294753c46dd385819c61d379d"
+ },
+ "models/CELI2i-OR3-04-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-04-strong.mp3",
+  "bytes": 218016,
+  "sec": 36,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "5b5f2f9155e07d2e2b52ec4580ee57d6"
+ },
+ "models/CELI2i-OR3-05-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-05-just_pass.mp3",
+  "bytes": 136944,
+  "sec": 23,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "d34771d274306e83eef464f5298ad35f"
+ },
+ "models/CELI2i-OR3-05-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-05-strong.mp3",
+  "bytes": 221904,
+  "sec": 37,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "fffb86dfb7ffbc4bba9e36d421d91617"
+ },
+ "models/CELI2i-OR3-06-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-06-just_pass.mp3",
+  "bytes": 126144,
+  "sec": 21,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "2be22f6c47b4c9a0c4afe24101ab53ac"
+ },
+ "models/CELI2i-OR3-06-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-06-strong.mp3",
+  "bytes": 219744,
+  "sec": 37,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "fc58b2e3c8667ffcb02de4b13e7ce161"
+ },
+ "models/CELI2i-OR3-07-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-07-just_pass.mp3",
+  "bytes": 125568,
+  "sec": 21,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "18d7354480dec42ed23542dc858ddd5d"
+ },
+ "models/CELI2i-OR3-07-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-07-strong.mp3",
+  "bytes": 212544,
+  "sec": 35,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "2fdd406db883413b7c50e7fdeed1494d"
+ },
+ "models/CELI2i-OR3-08-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-08-just_pass.mp3",
+  "bytes": 145008,
+  "sec": 24,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "922f8e9ad090b131628b9da1f0d9f861"
+ },
+ "models/CELI2i-OR3-08-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-08-strong.mp3",
+  "bytes": 210816,
+  "sec": 35,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "66b6ecf699473a1e5dfad5e9bf2fdc04"
+ },
+ "models/CELI2i-OR3-09-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-09-just_pass.mp3",
+  "bytes": 118800,
+  "sec": 20,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "2e7b91d78260d7c52f1387bbb9ca2815"
+ },
+ "models/CELI2i-OR3-09-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-09-strong.mp3",
+  "bytes": 221616,
+  "sec": 37,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "d369bfd541b86d3bbccfb6b85d289ac6"
+ },
+ "models/CELI2i-OR3-10-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-10-just_pass.mp3",
+  "bytes": 122544,
+  "sec": 20,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "22e7144acbe3d5af13e3065d0970894a"
+ },
+ "models/CELI2i-OR3-10-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-10-strong.mp3",
+  "bytes": 215136,
+  "sec": 36,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "0e982c4ed6d5f7fd120e38d9e7153c70"
+ },
+ "models/CELI2i-OR3-11-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-11-just_pass.mp3",
+  "bytes": 130608,
+  "sec": 22,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "dce928de0ff074a90ce361f2cabba50e"
+ },
+ "models/CELI2i-OR3-11-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-11-strong.mp3",
+  "bytes": 215136,
+  "sec": 36,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "4d6d829b993a0d2f5c88211a8f88d252"
+ },
+ "models/CELI2i-OR3-12-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-12-just_pass.mp3",
+  "bytes": 133056,
+  "sec": 22,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "24e713e61f6e548678545b5e55989c4e"
+ },
+ "models/CELI2i-OR3-12-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-12-strong.mp3",
+  "bytes": 205776,
+  "sec": 34,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "51835a378dbc022551f87bcedd0bf420"
+ },
+ "models/CELI2i-OR3-13-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-13-just_pass.mp3",
+  "bytes": 123696,
+  "sec": 21,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "4fbfcf80a3ff718f0f55ef71c26f4448"
+ },
+ "models/CELI2i-OR3-13-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-13-strong.mp3",
+  "bytes": 210096,
+  "sec": 35,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "fe745a8b41173fbd552cbaf92b8d83e9"
+ },
+ "models/CELI2i-OR3-14-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-14-just_pass.mp3",
+  "bytes": 131328,
+  "sec": 22,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "12d52012d180800df98ad82ddaeb02f8"
+ },
+ "models/CELI2i-OR3-14-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-14-strong.mp3",
+  "bytes": 201744,
+  "sec": 34,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "3330a617f6d92c60b4038c0817079b5b"
+ },
+ "models/CELI2i-OR3-15-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR3-15-just_pass.mp3",
+  "bytes": 131472,
+  "sec": 22,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "4f814fbc8f1eb4af2bb4c1e0b652583a"
+ },
+ "models/CELI2i-OR3-15-strong": {
+  "url": "/audio/p26/models/CELI2i-OR3-15-strong.mp3",
+  "bytes": 219600,
+  "sec": 37,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "7bb1ebeb63bb11ddb6d2e2176a5bf5aa"
+ },
+ "models/CELI2i-OR4-04-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-04-just_pass.mp3",
+  "bytes": 93888,
+  "sec": 16,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "326e57f969abcb076177fab8ba76077b"
+ },
+ "models/CELI2i-OR4-04-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-04-strong.mp3",
+  "bytes": 180144,
+  "sec": 30,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "4ae9d7e17d64dbbdf91ef170031b2f8f"
+ },
+ "models/CELI2i-OR4-05-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-05-just_pass.mp3",
+  "bytes": 79056,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "64914a2f60ffa88a734909d133add1c0"
+ },
+ "models/CELI2i-OR4-05-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-05-strong.mp3",
+  "bytes": 143712,
+  "sec": 24,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "df98100f671c263051bce056ec1c798f"
+ },
+ "models/CELI2i-OR4-06-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-06-just_pass.mp3",
+  "bytes": 76464,
+  "sec": 13,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "e8ab39252db205cbad100797a5de8be1"
+ },
+ "models/CELI2i-OR4-06-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-06-strong.mp3",
+  "bytes": 133200,
+  "sec": 22,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "a3caeec3ebf0e5beba2ca5bb76abfe48"
+ },
+ "models/CELI2i-OR4-07-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-07-just_pass.mp3",
+  "bytes": 121248,
+  "sec": 20,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "d64e59007ad74b96564a656c64bdcbc8"
+ },
+ "models/CELI2i-OR4-07-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-07-strong.mp3",
+  "bytes": 201744,
+  "sec": 34,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "0c167b7a210971140a8476a33beb325a"
+ },
+ "models/CELI2i-OR4-08-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-08-just_pass.mp3",
+  "bytes": 94608,
+  "sec": 16,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "529cfd611ab35bbef6560b71412ceda6"
+ },
+ "models/CELI2i-OR4-08-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-08-strong.mp3",
+  "bytes": 173088,
+  "sec": 29,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "372cf2c5c959682395dbc5f722257bbd"
+ },
+ "models/CELI2i-OR4-09-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-09-just_pass.mp3",
+  "bytes": 94464,
+  "sec": 16,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "0445e7b656c730f0543ecb6db93de071"
+ },
+ "models/CELI2i-OR4-09-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-09-strong.mp3",
+  "bytes": 156096,
+  "sec": 26,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "03edf82d19b66f7b0ebe5bc60af3d30d"
+ },
+ "models/CELI2i-OR4-10-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-10-just_pass.mp3",
+  "bytes": 101376,
+  "sec": 17,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "dcd86698b47aa0418304a81530562ab5"
+ },
+ "models/CELI2i-OR4-10-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-10-strong.mp3",
+  "bytes": 156096,
+  "sec": 26,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "04a51c04cc0fe9331b1b78ab88382155"
+ },
+ "models/CELI2i-OR4-11-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-11-just_pass.mp3",
+  "bytes": 102384,
+  "sec": 17,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "d63259cf616ba527d4155a56a535d7ce"
+ },
+ "models/CELI2i-OR4-11-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-11-strong.mp3",
+  "bytes": 151200,
+  "sec": 25,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "88d44ad9941c8ae836c4660393354d88"
+ },
+ "models/CELI2i-OR4-12-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-12-just_pass.mp3",
+  "bytes": 79056,
+  "sec": 13,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "c8e459a43e1e7d7fc8e78ef119fb371e"
+ },
+ "models/CELI2i-OR4-12-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-12-strong.mp3",
+  "bytes": 170496,
+  "sec": 28,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "83627eb389ed7f2b5aa73f4499a7053e"
+ },
+ "models/CELI2i-OR4-13-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-13-just_pass.mp3",
+  "bytes": 86976,
+  "sec": 14,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "9dfaef9ff743d47013ff883874969938"
+ },
+ "models/CELI2i-OR4-13-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-13-strong.mp3",
+  "bytes": 176688,
+  "sec": 29,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "90f2a3072d7354d29c90276bb275bebb"
+ },
+ "models/CELI2i-OR4-14-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-14-just_pass.mp3",
+  "bytes": 70416,
+  "sec": 12,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "fd95bf83433a2bad4d9cca2b867f7dbb"
+ },
+ "models/CELI2i-OR4-14-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-14-strong.mp3",
+  "bytes": 161136,
+  "sec": 27,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "9ce3676233ca54b65b4b6f74fbd4681d"
+ },
+ "models/CELI2i-OR4-15-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR4-15-just_pass.mp3",
+  "bytes": 90720,
+  "sec": 15,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "84d523d4154924fee90510d381aa216d"
+ },
+ "models/CELI2i-OR4-15-strong": {
+  "url": "/audio/p26/models/CELI2i-OR4-15-strong.mp3",
+  "bytes": 169200,
+  "sec": 28,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "a1a1dcf51ae774b90839614637d15ec4"
+ },
+ "models/CELI2i-OR5-04-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-04-just_pass.mp3",
+  "bytes": 183600,
+  "sec": 31,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "2bbcf55b1d05de24aea86a000e8baeb3"
+ },
+ "models/CELI2i-OR5-04-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-04-strong.mp3",
+  "bytes": 257040,
+  "sec": 43,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "4bfb5e5be7e213e617867781e2af1c95"
+ },
+ "models/CELI2i-OR5-05-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-05-just_pass.mp3",
+  "bytes": 137952,
+  "sec": 23,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "3be12102f1b54700b5a359718109caea"
+ },
+ "models/CELI2i-OR5-05-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-05-strong.mp3",
+  "bytes": 271440,
+  "sec": 45,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "5a1d21488d40e39bb361ab324a9c73d4"
+ },
+ "models/CELI2i-OR5-06-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-06-just_pass.mp3",
+  "bytes": 171216,
+  "sec": 29,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "9a9a21f67fec374363152ab2ef21bf0c"
+ },
+ "models/CELI2i-OR5-06-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-06-strong.mp3",
+  "bytes": 272016,
+  "sec": 45,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "6e3bfe4f053706b3a337cd77d6c9be51"
+ },
+ "models/CELI2i-OR5-07-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-07-just_pass.mp3",
+  "bytes": 156240,
+  "sec": 26,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "9871508eceb33f98fc8505a049a0795d"
+ },
+ "models/CELI2i-OR5-07-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-07-strong.mp3",
+  "bytes": 275904,
+  "sec": 46,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "dc4989be141e20615da602e8645b5a75"
+ },
+ "models/CELI2i-OR5-08-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-08-just_pass.mp3",
+  "bytes": 166320,
+  "sec": 28,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "e598435e934bcbab267c4402400f6ab6"
+ },
+ "models/CELI2i-OR5-08-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-08-strong.mp3",
+  "bytes": 250416,
+  "sec": 42,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "3e3acd43f53f5f2500959a6a1af9b968"
+ },
+ "models/CELI2i-OR5-09-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-09-just_pass.mp3",
+  "bytes": 159408,
+  "sec": 27,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "f953bee6fc5b5fb40d1c459863ab50e6"
+ },
+ "models/CELI2i-OR5-09-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-09-strong.mp3",
+  "bytes": 254160,
+  "sec": 42,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "47085c3fefeddcd07adec147e0fe7f42"
+ },
+ "models/CELI2i-OR5-10-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-10-just_pass.mp3",
+  "bytes": 138528,
+  "sec": 23,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "342e38a3fbc3f3b700188c7efb1c17ef"
+ },
+ "models/CELI2i-OR5-10-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-10-strong.mp3",
+  "bytes": 235584,
+  "sec": 39,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "8ff11ba7549b3e9c5d4175eed724a679"
+ },
+ "models/CELI2i-OR5-11-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-11-just_pass.mp3",
+  "bytes": 152640,
+  "sec": 25,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "cddc67918c880c38336a542f7c53d789"
+ },
+ "models/CELI2i-OR5-11-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-11-strong.mp3",
+  "bytes": 272016,
+  "sec": 45,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "9bb3ab4d40ff048841690e29ecd9ec17"
+ },
+ "models/CELI2i-OR5-12-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-12-just_pass.mp3",
+  "bytes": 137088,
+  "sec": 23,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "e98fd7a9673017efd352b8cd77beb98a"
+ },
+ "models/CELI2i-OR5-12-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-12-strong.mp3",
+  "bytes": 222624,
+  "sec": 37,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "a8921e1cd966060fb1da2d2bfd5071f8"
+ },
+ "models/CELI2i-OR5-13-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-13-just_pass.mp3",
+  "bytes": 155952,
+  "sec": 26,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "86e266b7ff78708d72e98b7fd992465b"
+ },
+ "models/CELI2i-OR5-13-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-13-strong.mp3",
+  "bytes": 230832,
+  "sec": 38,
+  "voices": [
+   "it-IT-DiegoNeural",
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "a6a5fca9ea99c4b197bf06d9795b3049"
+ },
+ "models/CELI2i-OR5-14-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-14-just_pass.mp3",
+  "bytes": 152208,
+  "sec": 25,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "bfb787f758f7f629b2239da5640553e5"
+ },
+ "models/CELI2i-OR5-14-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-14-strong.mp3",
+  "bytes": 252864,
+  "sec": 42,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "14937e5501eb7aa76a3a2722f0e93bd6"
+ },
+ "models/CELI2i-OR5-15-just_pass": {
+  "url": "/audio/p26/models/CELI2i-OR5-15-just_pass.mp3",
+  "bytes": 150768,
+  "sec": 25,
+  "voices": [
+   "it-IT-ElsaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "ac2b8fe9d074f85a94c0447e1b012fd9"
+ },
+ "models/CELI2i-OR5-15-strong": {
+  "url": "/audio/p26/models/CELI2i-OR5-15-strong.mp3",
+  "bytes": 248544,
+  "sec": 41,
+  "voices": [
+   "it-IT-IsabellaNeural",
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "e22067bf7cc60435a2b8c6fe952db1cd"
+ },
+ "models/CILS-B1C-M1-S-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-M1-S-just_pass.mp3",
+  "bytes": 237456,
+  "sec": 40,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "79438d065726ea67e69bcbef3a40982a"
+ },
+ "models/CILS-B1C-M1-S-strong": {
+  "url": "/audio/p26/models/CILS-B1C-M1-S-strong.mp3",
+  "bytes": 354240,
+  "sec": 59,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "af58680a69f5342a5abecea1ad395a3e"
+ },
+ "models/CILS-B1C-M2-S-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-M2-S-just_pass.mp3",
+  "bytes": 258912,
+  "sec": 43,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "0e7fe73234dda2612196e96d7954515f"
+ },
+ "models/CILS-B1C-M2-S-strong": {
+  "url": "/audio/p26/models/CILS-B1C-M2-S-strong.mp3",
+  "bytes": 364320,
+  "sec": 61,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "a3b0235f2f3447dff3271dc6958bdf4f"
+ },
+ "models/CILS-B1C-M3-S-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-M3-S-just_pass.mp3",
+  "bytes": 244368,
+  "sec": 41,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "f6b5109fca10749a096f8b046971285c"
+ },
+ "models/CILS-B1C-M3-S-strong": {
+  "url": "/audio/p26/models/CILS-B1C-M3-S-strong.mp3",
+  "bytes": 352080,
+  "sec": 59,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "0ccf6a6a1498c91f0892766acb7c6744"
+ },
+ "models/CILS-B1C-M4-S-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-M4-S-just_pass.mp3",
+  "bytes": 245376,
+  "sec": 41,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "775bcab9ab2ddf260fab5613bc07c230"
+ },
+ "models/CILS-B1C-M4-S-strong": {
+  "url": "/audio/p26/models/CILS-B1C-M4-S-strong.mp3",
+  "bytes": 347760,
+  "sec": 58,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "a8013ac48a27ac40ed484c15a7eaec05"
+ },
+ "models/CILS-B1C-S-05-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-05-just_pass.mp3",
+  "bytes": 208656,
+  "sec": 35,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "24d6d721b189aceefeb7e646d42f08d1"
+ },
+ "models/CILS-B1C-S-05-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-05-strong.mp3",
+  "bytes": 311904,
+  "sec": 52,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "071d2073215d9aa4dc0e3c9e970f8748"
+ },
+ "models/CILS-B1C-S-06-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-06-just_pass.mp3",
+  "bytes": 215712,
+  "sec": 36,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "5b9104af8b20ec26bf1982b893723b16"
+ },
+ "models/CILS-B1C-S-06-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-06-strong.mp3",
+  "bytes": 320832,
+  "sec": 53,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "a22899ed57b3a98b98bb95e25a0667fa"
+ },
+ "models/CILS-B1C-S-07-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-07-just_pass.mp3",
+  "bytes": 192816,
+  "sec": 32,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "28b3521a5f0bbffbcc2fb7942865b436"
+ },
+ "models/CILS-B1C-S-07-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-07-strong.mp3",
+  "bytes": 300096,
+  "sec": 50,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "fec93edb1e571d988558f55fa3ef9ae3"
+ },
+ "models/CILS-B1C-S-08-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-08-just_pass.mp3",
+  "bytes": 209232,
+  "sec": 35,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "6d68461df9e9d08ee195b2c7cc532db0"
+ },
+ "models/CILS-B1C-S-08-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-08-strong.mp3",
+  "bytes": 312768,
+  "sec": 52,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "62da827fd6b50780e89928fdf9d3578c"
+ },
+ "models/CILS-B1C-S-09-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-09-just_pass.mp3",
+  "bytes": 194112,
+  "sec": 32,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "f8f7562f3b32a2b55f50ae2996390612"
+ },
+ "models/CILS-B1C-S-09-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-09-strong.mp3",
+  "bytes": 303840,
+  "sec": 51,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "cfc533e026f2a648b0bb071c7a970e10"
+ },
+ "models/CILS-B1C-S-10-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-10-just_pass.mp3",
+  "bytes": 183888,
+  "sec": 31,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "6ce0f97b725eaf22433f949ccacb386c"
+ },
+ "models/CILS-B1C-S-10-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-10-strong.mp3",
+  "bytes": 304704,
+  "sec": 51,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "981352a8e447f11192d57b9b94f26132"
+ },
+ "models/CILS-B1C-S-11-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-11-just_pass.mp3",
+  "bytes": 201312,
+  "sec": 34,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "ba8360efdafc527f2095c16a4902d206"
+ },
+ "models/CILS-B1C-S-11-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-11-strong.mp3",
+  "bytes": 316944,
+  "sec": 53,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "70c7c8e751cc493ff9c1b66fc29cffb9"
+ },
+ "models/CILS-B1C-S-12-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-12-just_pass.mp3",
+  "bytes": 205056,
+  "sec": 34,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "dbb08e40160a3db8c52d4b043f0430f6"
+ },
+ "models/CILS-B1C-S-12-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-12-strong.mp3",
+  "bytes": 308448,
+  "sec": 51,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "ed79c41d06f0b7681b90af9c833ee115"
+ },
+ "models/CILS-B1C-S-13-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-13-just_pass.mp3",
+  "bytes": 183312,
+  "sec": 31,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "aac3ea43411be0a3c76a44d316e02fae"
+ },
+ "models/CILS-B1C-S-13-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-13-strong.mp3",
+  "bytes": 277488,
+  "sec": 46,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "83b6b29776999d3d38c901b6d750907d"
+ },
+ "models/CILS-B1C-S-14-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-14-just_pass.mp3",
+  "bytes": 203472,
+  "sec": 34,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "8f73dde973f0f560d0a18904ac249146"
+ },
+ "models/CILS-B1C-S-14-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-14-strong.mp3",
+  "bytes": 296784,
+  "sec": 49,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "4425fba933d103ba4887f56365fc05f3"
+ },
+ "models/CILS-B1C-S-15-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-15-just_pass.mp3",
+  "bytes": 199728,
+  "sec": 33,
+  "voices": [
+   "it-IT-IsabellaNeural"
+  ],
+  "scriptMd5": "b3806a6e32e948df1929002995c30399"
+ },
+ "models/CILS-B1C-S-15-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-15-strong.mp3",
+  "bytes": 307296,
+  "sec": 51,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "ecf99f94e8c054417f4d082fa38f34bf"
+ },
+ "models/CILS-B1C-S-16-just_pass": {
+  "url": "/audio/p26/models/CILS-B1C-S-16-just_pass.mp3",
+  "bytes": 198864,
+  "sec": 33,
+  "voices": [
+   "it-IT-ElsaNeural"
+  ],
+  "scriptMd5": "c1086a3274312c36771d1545aa2ea1e4"
+ },
+ "models/CILS-B1C-S-16-strong": {
+  "url": "/audio/p26/models/CILS-B1C-S-16-strong.mp3",
+  "bytes": 318384,
+  "sec": 53,
+  "voices": [
+   "it-IT-DiegoNeural"
+  ],
+  "scriptMd5": "e09fcb1408434e33e55c6281a3bb207c"
+ }
+}

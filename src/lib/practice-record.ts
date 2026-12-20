@@ -9,7 +9,7 @@ export type SectionRecord = {
   /** ASCOLTO | LETTURA | ANALISI, the same words the section bank uses. */
   section: string;
   result: {
-    source: "cils-v1" | "bank";
+    source: "cils-v1" | "bank" | "pack2026";
     test?: number;
     score: number;
     total: number;

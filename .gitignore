@@ -17,3 +17,6 @@ next-env.d.ts
 
 # RR-427: scratch folder of scripts/audio/render-cils-v1.mts (deleted at the end of every run)
 scripts/audio/_tmp_cils_v1/
+
+# RR-490: render-audio.mts scratch folder (removed at the end of a run)
+scripts/pack2026/_tmp_audio/

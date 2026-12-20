@@ -59,7 +59,8 @@ import {
  *  syllabuses — if either differs, this becomes a per-track value rather than a constant. */
 const LISTENING_PLAYS = 2;
 
-export function AudioPlay({ url, title }: { url?: string; title: string }) {
+// RR-490: `plays` lets a part set its own count (CELI 2 i C3 sentences are heard once); default 2.
+export function AudioPlay({ url, title, plays = LISTENING_PLAYS }: { url?: string; title: string; plays?: number }) {
   const [played, setPlayed] = useState(0);
   const [playing, setPlaying] = useState(false);
   const ref = useRef<HTMLAudioElement>(null);
@@ -73,7 +74,7 @@ export function AudioPlay({ url, title }: { url?: string; title: string }) {
     );
   }
 
-  const left = LISTENING_PLAYS - played;
+  const left = plays - played;
   const spent = left <= 0;
 
   return (
@@ -105,10 +106,10 @@ export function AudioPlay({ url, title }: { url?: string; title: string }) {
           onClick={() => { setPlaying(true); ref.current?.play().catch(() => setPlaying(false)); }}
           className="rounded-full bg-almi-ink px-3 py-1 text-xs font-semibold text-almi-on-dark disabled:opacity-50"
         >
-          {playing ? "▶ Playing…" : spent ? "No plays left" : `▶ Play (${left} of ${LISTENING_PLAYS} left)`}
+          {playing ? "▶ Playing…" : spent ? "No plays left" : `▶ Play (${left} of ${plays} left)`}
         </button>
         <span className="text-xs text-almi-text-muted">
-          Played twice in the exam — you get {LISTENING_PLAYS}.
+          {plays === 1 ? "Heard once — you get 1 play." : `You get ${plays} plays (AlmiItalian practice convention).`}
         </span>
       </div>
     </div>

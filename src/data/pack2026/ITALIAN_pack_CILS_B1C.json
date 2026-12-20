@@ -1,0 +1,2554 @@
+{
+ "pack": "AlmiItalian — CILS B1 Cittadinanza practice mocks",
+ "version": "pack2026-1",
+ "date": "2026-12-18",
+ "originality": "Original AlmiWorld content. No text, item or audio taken from CILS Quaderni or any commercial book. Not affiliated with Università per Stranieri di Siena.",
+ "frozen_specs": "/mnt/user-data/outputs/italian/ITALIAN_official_specs_2026-12.md",
+ "exam_shape": {
+  "ascolto": "Parte 1: 6 multiple choice (3 options); Parte 2: 12 true/false",
+  "lettura_e_strutture": "Parte 1: 12 true/false on one text; Parte 2: 6-gap cloze, 3 options",
+  "scrittura": "1 task",
+  "parlato": "1 task",
+  "status": "UNCONFIRMED on an official Siena page — from centre documents (Padova 2025, IIC New York 2026) and the prototype Quaderno mirror, per frozen specs §1.3. Treat as best available, not official."
+ },
+ "timings_min": {
+  "ascolto": 30,
+  "lettura_e_strutture": 40,
+  "pausa": 15,
+  "scrittura": 40,
+  "orale": 10,
+  "status": "OFFICIAL — cils.unistrasi.it 'Istruzioni svolgimento prove' (Doc A), per frozen specs §1.2",
+  "source": "https://cils.unistrasi.it/public/articoli/28/Istruzioni%20svolgimento%20prove.pdf"
+ },
+ "scoring": {
+  "status": "AlmiItalian practice guidance — the official B1 Cittadinanza points per skill and pass mark are UNCONFIRMED; do not show them as official",
+  "practice_method": "Show raw score per part and percentage per skill; suggested practice target 60% per skill. Label in UI as 'AlmiItalian practice guidance'.",
+  "no_carry_over_note": "Centre documents say B1 Cittadinanza has no carry-over (full retake) — UNCONFIRMED (centre), do not present as official."
+ },
+ "audio": {
+  "engine": "Pre-rendered by CC with free Microsoft Edge neural voices (edge-tts). No runtime/paid TTS.",
+  "voices": {
+   "it-IT-ElsaNeural": "female",
+   "it-IT-IsabellaNeural": "female",
+   "it-IT-DiegoNeural": "male"
+  },
+  "playback": "Each listening text is played twice (practice convention)."
+ },
+ "word_count_rule": "Word = whitespace-separated token containing at least one letter or digit, counted over the whole text the candidate writes (greeting, body, closing, signature). Elided forms such as l'ufficio count as ONE word (rule A). The validator also counts with elisions split (rule B, l'ufficio = 2); every model must fall inside the range under BOTH rules.",
+ "mocks": [
+  {
+   "id": "CILS-B1C-M1",
+   "ascolto": {
+    "parte1": {
+     "items": [
+      {
+       "type": "mcq3",
+       "stem": "Perché la visita del signor Haddad viene spostata?",
+       "reason_en": "The receptionist says the doctor will be out of town for a conference.",
+       "evidence": "il dottore sarà fuori città per un convegno",
+       "audio": {
+        "title": "Messaggio in segreteria telefonica",
+        "turns": [
+         {
+          "speaker": "Segreteria",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Buongiorno, è un messaggio per il signor Karim Haddad. Sono Laura, dell'ambulatorio del dottor Ferri. La visita di giovedì mattina va spostata, perché il dottore sarà fuori città per un convegno. Possiamo proporle venerdì alle nove e mezza. Se l'orario non le va bene, ci richiami entro domani a mezzogiorno. Grazie e buona giornata."
+         }
+        ]
+       },
+       "options": {
+        "a": "Il paziente ha chiesto un altro orario.",
+        "b": "Il medico quel giorno sarà fuori città.",
+        "c": "L'ambulatorio resterà chiuso per lavori."
+       },
+       "key": "b",
+       "id": "CILS-B1C-M1-ASC1-01"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Quale spedizione sceglie il cliente?",
+       "reason_en": "He needs the parcel by Saturday, so the clerk suggests the fast option and he accepts.",
+       "evidence": "le conviene quella rapida",
+       "audio": {
+        "title": "All'ufficio postale",
+        "turns": [
+         {
+          "speaker": "Cliente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Buongiorno, devo spedire questo pacco a Torino. Quanto ci mette ad arrivare?"
+         },
+         {
+          "speaker": "Impiegata",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Con la spedizione ordinaria servono quattro o cinque giorni lavorativi. Con quella rapida arriva in due giorni, ma costa sei euro in più."
+         },
+         {
+          "speaker": "Cliente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Mi serve che arrivi entro sabato, per il compleanno di mia sorella. E oggi è già mercoledì."
+         },
+         {
+          "speaker": "Impiegata",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Allora le conviene quella rapida."
+         },
+         {
+          "speaker": "Cliente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "D'accordo, faccio così."
+         }
+        ]
+       },
+       "options": {
+        "a": "Quella ordinaria, perché è più economica.",
+        "b": "Nessuna: preferisce tornare un altro giorno.",
+        "c": "Quella rapida, anche se costa di più."
+       },
+       "key": "c",
+       "id": "CILS-B1C-M1-ASC1-02"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Che cosa cambia per chi deve prendere il treno per Bologna?",
+       "reason_en": "The train is about twenty minutes late and leaves from platform 6 instead of 3.",
+       "evidence": "dal binario 6 anziché dal binario 3",
+       "audio": {
+        "title": "Annuncio in stazione",
+        "turns": [
+         {
+          "speaker": "Annuncio",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Attenzione. Il treno regionale delle 17:40 per Bologna Centrale partirà con circa venti minuti di ritardo a causa di un guasto sulla linea. Il treno partirà dal binario 6 anziché dal binario 3. Ci scusiamo per il disagio."
+         }
+        ]
+       },
+       "options": {
+        "a": "Parte più tardi e da un altro binario.",
+        "b": "Deve cambiare treno a metà del viaggio.",
+        "c": "Parte in orario, ma dal binario tre."
+       },
+       "key": "a",
+       "id": "CILS-B1C-M1-ASC1-03"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Che cosa farà Ahmed?",
+       "reason_en": "Ahmed says he will fill some bottles the evening before the water is cut off.",
+       "evidence": "Riempirò qualche bottiglia la sera prima",
+       "audio": {
+        "title": "Tra vicini di casa",
+        "turns": [
+         {
+          "speaker": "Signora Rossi",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Ahmed, scusi, ha letto l'avviso dell'amministratore nell'atrio?"
+         },
+         {
+          "speaker": "Ahmed",
+          "voice": "it-IT-DiegoNeural",
+          "text": "No, non ancora. Di che cosa si tratta?"
+         },
+         {
+          "speaker": "Signora Rossi",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Lunedì prossimo tagliano l'acqua dalle otto all'una, perché devono sostituire i tubi in cantina."
+         },
+         {
+          "speaker": "Ahmed",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Meno male che me l'ha detto: lunedì lavoro da casa. Riempirò qualche bottiglia la sera prima."
+         }
+        ]
+       },
+       "options": {
+        "a": "Telefonerà all'amministratore per protestare.",
+        "b": "Lunedì andrà a lavorare in ufficio.",
+        "c": "Metterà da parte un po' d'acqua la sera prima."
+       },
+       "key": "c",
+       "id": "CILS-B1C-M1-ASC1-04"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Da marzo, come si potrà andare all'ufficio anagrafe?",
+       "reason_en": "From March the registry office will receive the public by appointment only.",
+       "evidence": "riceverà il pubblico solo su appuntamento",
+       "audio": {
+        "title": "Informazioni dal Comune",
+        "turns": [
+         {
+          "speaker": "Speaker",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Il Comune informa che da lunedì 3 marzo l'ufficio anagrafe riceverà il pubblico solo su appuntamento. Le prenotazioni si fanno online, sul sito del Comune, oppure per telefono, dal lunedì al venerdì, dalle nove alle dodici. Per i certificati, invece, resta attivo il servizio online, senza bisogno di andare allo sportello."
+         }
+        ]
+       },
+       "options": {
+        "a": "Solo dopo aver fissato un appuntamento.",
+        "b": "Senza appuntamento, ma solo la mattina.",
+        "c": "Solo il sabato, prenotando sul sito."
+       },
+       "key": "a",
+       "id": "CILS-B1C-M1-ASC1-05"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Che cosa decidono Giulia e Samir?",
+       "reason_en": "Samir covers tomorrow afternoon and asks Giulia to take his Saturday shift; she agrees.",
+       "evidence": "Tu però sabato fai il mio turno",
+       "audio": {
+        "title": "Tra colleghi",
+        "turns": [
+         {
+          "speaker": "Giulia",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Samir, domani potresti fare tu il mio turno del pomeriggio? Mia figlia ha la febbre e devo stare a casa con lei."
+         },
+         {
+          "speaker": "Samir",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Domani pomeriggio avrei il corso di italiano, ma posso saltare una lezione. Tu però sabato fai il mio turno, va bene?"
+         },
+         {
+          "speaker": "Giulia",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Certo, sabato mia madre può tenere la bambina. Grazie mille, Samir!"
+         }
+        ]
+       },
+       "options": {
+        "a": "Samir non può aiutare Giulia per via del corso.",
+        "b": "Si scambiano i turni: Giulia lavorerà sabato.",
+        "c": "Giulia porterà la figlia al lavoro sabato."
+       },
+       "key": "b",
+       "id": "CILS-B1C-M1-ASC1-06"
+      }
+     ],
+     "instructions": "Ascolterai sei brevi testi. Ogni testo sarà ripetuto due volte. Per ogni testo scegli la risposta corretta (A, B o C)."
+    },
+    "parte2": {
+     "audio": {
+      "title": "Intervista radiofonica: una scuola di italiano nel quartiere",
+      "turns": [
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Buonasera e benvenuti a «Città aperta». Oggi in studio c'è Marta Bellini, che coordina la scuola di italiano dell'associazione «Ponti». Marta, come è nata la scuola?"
+       },
+       {
+        "speaker": "Marta",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "È nata dieci anni fa, quasi per caso. Un gruppo di insegnanti in pensione voleva aiutare alcune famiglie arrivate nel quartiere. All'inizio facevamo lezione in una stanza della parrocchia, con dodici studenti. Oggi abbiamo una sede nostra e più di centocinquanta iscritti."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Chi frequenta i vostri corsi?"
+       },
+       {
+        "speaker": "Marta",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Persone molto diverse: mamme con bambini piccoli, operai, badanti, ma anche laureati che nel loro Paese facevano i medici o gli ingegneri. Molti si iscrivono perché devono sostenere l'esame per la cittadinanza, altri semplicemente per parlare con i vicini o con gli insegnanti dei figli."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Quanto costano i corsi?"
+       },
+       {
+        "speaker": "Marta",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Le lezioni sono gratuite. Chiediamo solo dieci euro all'anno per l'assicurazione e per il materiale. Chi non può pagarli, comunque, viene accolto lo stesso."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "E come sono organizzate le lezioni?"
+       },
+       {
+        "speaker": "Marta",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Ci sono corsi la mattina, pensati soprattutto per le mamme, e corsi la sera, dalle sette alle nove, per chi lavora. Durante i corsi del mattino c'è anche uno spazio con due volontarie che si occupano dei bambini."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Preparate anche agli esami di certificazione?"
+       },
+       {
+        "speaker": "Marta",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Sì, da tre anni abbiamo un corso specifico per il livello B1. Facciamo simulazioni complete, con i tempi dell'esame vero, perché molti studenti si bloccano soprattutto per l'ansia, non per la lingua."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Qual è la parte più difficile per i vostri studenti?"
+       },
+       {
+        "speaker": "Marta",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Di solito la scrittura. Tanti parlano già abbastanza bene, perché usano l'italiano al lavoro, ma non hanno mai scritto una lettera o una mail formale."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Avete bisogno di volontari?"
+       },
+       {
+        "speaker": "Marta",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Sempre! Non serve essere insegnanti: bastano un po' di pazienza e due ore libere alla settimana. Prima di cominciare, però, chiediamo a tutti di seguire un breve corso di formazione."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Grazie, Marta, e buon lavoro."
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "true_false",
+       "statement": "La scuola è stata fondata da insegnanti in pensione.",
+       "key": true,
+       "reason_en": "Marta says a group of retired teachers started it.",
+       "evidence": "Un gruppo di insegnanti in pensione voleva aiutare",
+       "id": "CILS-B1C-M1-ASC2-01"
+      },
+      {
+       "type": "true_false",
+       "statement": "Le prime lezioni si tenevano già nella sede attuale.",
+       "key": false,
+       "reason_en": "The first lessons were in a room of the parish.",
+       "evidence": "facevamo lezione in una stanza della parrocchia",
+       "id": "CILS-B1C-M1-ASC2-02"
+      },
+      {
+       "type": "true_false",
+       "statement": "Oggi gli iscritti sono più di centocinquanta.",
+       "key": true,
+       "reason_en": "She states the current number of students.",
+       "evidence": "più di centocinquanta iscritti",
+       "id": "CILS-B1C-M1-ASC2-03"
+      },
+      {
+       "type": "true_false",
+       "statement": "Ai corsi partecipano solo persone senza titolo di studio.",
+       "key": false,
+       "reason_en": "Graduates, even former doctors and engineers, also attend.",
+       "evidence": "anche laureati che nel loro Paese facevano i medici",
+       "id": "CILS-B1C-M1-ASC2-04"
+      },
+      {
+       "type": "true_false",
+       "statement": "Alcuni studenti vogliono comunicare meglio con gli insegnanti dei figli.",
+       "key": true,
+       "reason_en": "Some enrol to talk with neighbours or their children's teachers.",
+       "evidence": "con i vicini o con gli insegnanti dei figli",
+       "id": "CILS-B1C-M1-ASC2-05"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per frequentare bisogna pagare dieci euro al mese.",
+       "key": false,
+       "reason_en": "The fee is ten euros a year, not a month.",
+       "evidence": "dieci euro all'anno",
+       "id": "CILS-B1C-M1-ASC2-06"
+      },
+      {
+       "type": "true_false",
+       "statement": "Chi non ha soldi non può iscriversi.",
+       "key": false,
+       "reason_en": "People who cannot pay are welcomed anyway.",
+       "evidence": "viene accolto lo stesso",
+       "id": "CILS-B1C-M1-ASC2-07"
+      },
+      {
+       "type": "true_false",
+       "statement": "I corsi serali durano due ore.",
+       "key": true,
+       "reason_en": "Evening classes run from seven to nine.",
+       "evidence": "dalle sette alle nove",
+       "id": "CILS-B1C-M1-ASC2-08"
+      },
+      {
+       "type": "true_false",
+       "statement": "Durante i corsi della sera c'è un servizio per i bambini.",
+       "key": false,
+       "reason_en": "Childcare is offered during the morning classes.",
+       "evidence": "Durante i corsi del mattino c'è anche uno spazio",
+       "id": "CILS-B1C-M1-ASC2-09"
+      },
+      {
+       "type": "true_false",
+       "statement": "Nel corso B1 si fanno simulazioni con i tempi reali dell'esame.",
+       "key": true,
+       "reason_en": "They run full mock exams with real exam timings.",
+       "evidence": "con i tempi dell'esame vero",
+       "id": "CILS-B1C-M1-ASC2-10"
+      },
+      {
+       "type": "true_false",
+       "statement": "Secondo Marta, molti studenti trovano più difficile parlare che scrivere.",
+       "key": false,
+       "reason_en": "Writing is usually the hardest part.",
+       "evidence": "Di solito la scrittura.",
+       "id": "CILS-B1C-M1-ASC2-11"
+      },
+      {
+       "type": "true_false",
+       "statement": "I volontari devono seguire una formazione prima di iniziare.",
+       "key": true,
+       "reason_en": "All volunteers are asked to take a short training course first.",
+       "evidence": "chiediamo a tutti di seguire un breve corso di formazione",
+       "id": "CILS-B1C-M1-ASC2-12"
+      }
+     ],
+     "instructions": "Ascolterai un'intervista. Il testo sarà ripetuto due volte. Indica se le affermazioni sono vere (V) o false (F)."
+    },
+    "timing_min": 30
+   },
+   "lettura": {
+    "parte1": {
+     "title": "Una nuova vita tra pane e parole",
+     "text": "Quando è arrivata a Parma, nel 2015, Nadia Benali non conosceva nessuno e sapeva dire in italiano soltanto «grazie» e «buongiorno». In Marocco aveva lavorato per otto anni in una pasticceria del centro di Fès, ma in Italia il suo primo lavoro è stato molto diverso: per due anni ha fatto le pulizie negli uffici, di notte, mentre il marito lavorava in un magazzino.\n«Erano anni faticosi», racconta, «ma la sera, prima di uscire, studiavo l'italiano con i video su internet. Poi una vicina mi ha parlato di un corso gratuito in biblioteca e lì ho cominciato a fare progressi veri.» Proprio in biblioteca Nadia ha conosciuto Franca, una signora in pensione che aveva lavorato come commercialista. Le due donne sono diventate amiche e Franca le ha insegnato non solo la grammatica, ma anche come funzionano le tasse, i contratti e la burocrazia.\nNel 2019 Nadia ha deciso di realizzare il suo sogno: aprire un piccolo laboratorio di dolci. Non è stato facile. La banca le ha rifiutato il primo prestito, così ha chiesto aiuto a un'associazione che sostiene le donne che vogliono avviare un'attività. Con un piccolo finanziamento e i risparmi di famiglia, nel 2020 ha aperto «Dolce Incontro», a pochi passi dalla stazione.\nIl momento non era dei migliori: pochi mesi dopo l'apertura, il laboratorio è rimasto chiuso per alcune settimane. «Ho pensato di lasciar perdere», ammette Nadia. Invece ha cominciato a fare consegne a domicilio in bicicletta, e molti clienti di allora le sono rimasti fedeli.\nOggi «Dolce Incontro» ha tre dipendenti e vende sia dolci marocchini sia dolci della tradizione emiliana. «Le signore del quartiere mi hanno insegnato a fare la torta di riso», dice ridendo, «e io ho insegnato a loro i corni di gazzella.»\nIl sabato mattina il laboratorio organizza un corso di pasticceria per ragazzi, gratuito, in collaborazione con la scuola media del quartiere. Nadia, che l'anno scorso ha superato l'esame di italiano di livello B1, ha già un nuovo progetto: scrivere un libro di ricette in due lingue, per raccontare la sua storia attraverso i sapori.",
+     "items": [
+      {
+       "type": "true_false",
+       "statement": "Quando è arrivata in Italia, Nadia sapeva già sostenere una conversazione in italiano.",
+       "key": false,
+       "reason_en": "She could only say two words.",
+       "evidence": "sapeva dire in italiano soltanto «grazie» e «buongiorno»",
+       "id": "CILS-B1C-M1-LET1-01"
+      },
+      {
+       "type": "true_false",
+       "statement": "In Marocco Nadia lavorava nel settore dei dolci.",
+       "key": true,
+       "reason_en": "She worked eight years in a pastry shop.",
+       "evidence": "aveva lavorato per otto anni in una pasticceria",
+       "id": "CILS-B1C-M1-LET1-02"
+      },
+      {
+       "type": "true_false",
+       "statement": "Nei primi anni in Italia Nadia lavorava di giorno in un magazzino.",
+       "key": false,
+       "reason_en": "She cleaned offices at night; her husband worked in the warehouse.",
+       "evidence": "ha fatto le pulizie negli uffici, di notte",
+       "id": "CILS-B1C-M1-LET1-03"
+      },
+      {
+       "type": "true_false",
+       "statement": "Nadia ha saputo del corso in biblioteca grazie a una vicina.",
+       "key": true,
+       "reason_en": "A neighbour told her about the free course.",
+       "evidence": "una vicina mi ha parlato di un corso gratuito in biblioteca",
+       "id": "CILS-B1C-M1-LET1-04"
+      },
+      {
+       "type": "true_false",
+       "statement": "Franca ha aiutato Nadia anche a capire le tasse e i contratti.",
+       "key": true,
+       "reason_en": "Franca taught her about taxes, contracts and bureaucracy.",
+       "evidence": "come funzionano le tasse, i contratti e la burocrazia",
+       "id": "CILS-B1C-M1-LET1-05"
+      },
+      {
+       "type": "true_false",
+       "statement": "La banca ha concesso subito un prestito a Nadia.",
+       "key": false,
+       "reason_en": "The bank refused her first loan.",
+       "evidence": "La banca le ha rifiutato il primo prestito",
+       "id": "CILS-B1C-M1-LET1-06"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per aprire il laboratorio Nadia ha usato anche denaro della famiglia.",
+       "key": true,
+       "reason_en": "She used family savings as well as a small grant.",
+       "evidence": "i risparmi di famiglia",
+       "id": "CILS-B1C-M1-LET1-07"
+      },
+      {
+       "type": "true_false",
+       "statement": "Il laboratorio si trova lontano dalla stazione.",
+       "key": false,
+       "reason_en": "It is a few steps from the station.",
+       "evidence": "a pochi passi dalla stazione",
+       "id": "CILS-B1C-M1-LET1-08"
+      },
+      {
+       "type": "true_false",
+       "statement": "Durante la chiusura Nadia ha trovato un altro modo per vendere i suoi dolci.",
+       "key": true,
+       "reason_en": "She started home deliveries by bicycle.",
+       "evidence": "ha cominciato a fare consegne a domicilio in bicicletta",
+       "id": "CILS-B1C-M1-LET1-09"
+      },
+      {
+       "type": "true_false",
+       "statement": "Nel laboratorio si vendono soltanto dolci marocchini.",
+       "key": false,
+       "reason_en": "It sells both Moroccan and Emilian sweets.",
+       "evidence": "vende sia dolci marocchini sia dolci della tradizione emiliana",
+       "id": "CILS-B1C-M1-LET1-10"
+      },
+      {
+       "type": "true_false",
+       "statement": "Il corso del sabato per ragazzi è a pagamento.",
+       "key": false,
+       "reason_en": "The Saturday course is free.",
+       "evidence": "gratuito, in collaborazione con la scuola media",
+       "id": "CILS-B1C-M1-LET1-11"
+      },
+      {
+       "type": "true_false",
+       "statement": "Nadia vuole raccontare la propria storia in un libro di ricette.",
+       "key": true,
+       "reason_en": "Her new project is a bilingual recipe book telling her story.",
+       "evidence": "scrivere un libro di ricette in due lingue",
+       "id": "CILS-B1C-M1-LET1-12"
+      }
+     ],
+     "instructions": "Leggi il testo e indica se le affermazioni sono vere (V) o false (F)."
+    },
+    "parte2": {
+     "text": "Gentili genitori,\nvi informiamo che (1) ______ lunedì 14 ottobre sarà possibile iscrivere i bambini al servizio di mensa scolastica. La domanda va presentata online, sul sito del Comune, (2) ______ il 31 ottobre. Chi non ha un computer può rivolgersi alla segreteria della scuola, (3) ______ è aperta dal lunedì al venerdì dalle 8:30 alle 12:00. Per completare l'iscrizione è necessario avere (4) ______ disposizione il codice fiscale del bambino e di un genitore. Le famiglie con un reddito basso possono chiedere una riduzione del costo: in questo caso bisogna (5) ______ anche il modello ISEE. Se avete dubbi, non esitate a (6) ______: saremo felici di aiutarvi.\nLa Dirigente scolastica",
+     "items": [
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Da' + date marks the starting point ('from Monday'); 'fino' would need 'a'.",
+       "evidence": "lunedì 14 ottobre sarà possibile",
+       "gap": 1,
+       "options": {
+        "a": "per",
+        "b": "fino",
+        "c": "da"
+       },
+       "key": "c",
+       "id": "CILS-B1C-M1-LET2-01"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Entro' + date expresses a deadline; 'mentre' is a conjunction, 'durante' does not fit a single deadline date.",
+       "evidence": "La domanda va presentata online",
+       "gap": 2,
+       "options": {
+        "a": "mentre",
+        "b": "entro",
+        "c": "durante"
+       },
+       "key": "b",
+       "id": "CILS-B1C-M1-LET2-02"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Subject relative pronoun referring to 'la segreteria' is 'che'.",
+       "evidence": "è aperta dal lunedì al venerdì",
+       "gap": 3,
+       "options": {
+        "a": "che",
+        "b": "cui",
+        "c": "dove"
+       },
+       "key": "a",
+       "id": "CILS-B1C-M1-LET2-03"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Fixed expression 'avere a disposizione'.",
+       "evidence": "disposizione il codice fiscale",
+       "gap": 4,
+       "options": {
+        "a": "a",
+        "b": "di",
+        "c": "in"
+       },
+       "key": "a",
+       "id": "CILS-B1C-M1-LET2-04"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Bisogna' is followed by an infinitive.",
+       "evidence": "in questo caso bisogna",
+       "gap": 5,
+       "options": {
+        "a": "allegato",
+        "b": "allegare",
+        "c": "allegando"
+       },
+       "key": "b",
+       "id": "CILS-B1C-M1-LET2-05"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Non esitate a' requires an infinitive.",
+       "evidence": "non esitate a",
+       "gap": 6,
+       "options": {
+        "a": "contattando",
+        "b": "contattate",
+        "c": "contattarci"
+       },
+       "key": "c",
+       "id": "CILS-B1C-M1-LET2-06"
+      }
+     ],
+     "instructions": "Leggi il testo e scegli, per ogni spazio, la parola corretta (A, B o C)."
+    },
+    "timing_min": 40
+   },
+   "scrittura": {
+    "task": "Da tre mesi vivi in una nuova città italiana. Scrivi una mail a un amico italiano, Luca: racconta come hai trovato casa, descrivi il tuo quartiere (che cosa ti piace e che cosa no) e invitalo a venirti a trovare.",
+    "models": {
+     "just_pass": {
+      "text": "Caro Luca,\ncome stai? Io sto bene. Da tre mesi abito a Bologna, in un piccolo appartamento vicino alla stazione. Ho trovato la casa grazie a un collega: il proprietario è una persona gentile e l'affitto non è troppo caro. Il mio quartiere è tranquillo e ci sono molti negozi, un parco e un mercato il sabato mattina. Mi piace molto, ma la sera c'è un po' di traffico. Perché non vieni a trovarmi a maggio? Possiamo visitare il centro insieme e mangiare le tagliatelle!\nUn abbraccio,\nSamira",
+      "criterion_notes": [
+       "Efficacia comunicativa: all three points (house, neighbourhood likes/dislikes, invitation) are covered, plainly.",
+       "Morfosintassi: correct present and passato prossimo; simple sentences joined with 'e', 'ma'.",
+       "Lessico: everyday words, little variety (molti, molto, gentile).",
+       "Ortografia e punteggiatura: correct; informal greeting and closing are appropriate."
+      ]
+     },
+     "strong": {
+      "text": "Caro Luca,\nscusa se ti scrivo solo adesso, ma da quando mi sono trasferita a Bologna non ho avuto un attimo di respiro. Trovare casa è stato più difficile del previsto: per settimane ho visitato appartamenti bui o carissimi, finché un collega mi ha segnalato un bilocale in affitto proprio nella sua via. Il quartiere mi ha conquistata subito: è vivace, multietnico e pieno di botteghe dove i negozianti ti chiamano già per nome. L'unico difetto è il rumore dei treni, ma ormai quasi non ci faccio caso. Perché non vieni a trovarmi a maggio? Ti farei da guida tra portici e osterie.\nUn abbraccio,\nSamira",
+      "criterion_notes": [
+       "Efficacia comunicativa: every point is developed with detail and a clear sequence (problem → solution → result).",
+       "Morfosintassi: past tenses, 'finché', relative clauses, conditional 'ti farei'; agreement of 'conquistata' with the writer.",
+       "Lessico: precise and idiomatic ('non ho avuto un attimo di respiro', 'non ci faccio caso', 'bilocale').",
+       "Ortografia e punteggiatura: colons and commas used to structure ideas; consistent informal register."
+      ]
+     }
+    },
+    "timing_min": 40,
+    "word_range": [
+     80,
+     120
+    ],
+    "word_range_status": "AlmiItalian practice guidance — NOT an official figure (official B1 Cittadinanza writing word count UNCONFIRMED)"
+   },
+   "parlato": {
+    "task": "Parla del tuo lavoro o della tua attività principale (studio, casa, volontariato): che cosa fai in una giornata normale, che cosa ti piace e quali difficoltà incontri. Poi rispondi alle domande dell'esaminatore.",
+    "examiner_questions": [
+     "Come hai trovato questo lavoro (o questa attività)?",
+     "Che cosa vorresti fare tra cinque anni?",
+     "Secondo te, in Italia è facile conciliare lavoro e famiglia?"
+    ],
+    "models": {
+     "just_pass": {
+      "text": "Io lavoro in un supermercato, alla cassa. Comincio alle otto e finisco alle due, ma qualche volta faccio il turno del pomeriggio. Mi piace questo lavoro perché parlo con tante persone e così miglioro il mio italiano. I miei colleghi sono simpatici e il direttore è gentile. La difficoltà più grande è stare in piedi tante ore: la sera sono stanca. Un'altra difficoltà è quando i clienti parlano veloce o in dialetto, perché non capisco tutto. Ho trovato questo lavoro con un'agenzia, due anni fa. Tra cinque anni vorrei fare un corso per diventare responsabile del reparto.",
+      "criterion_notes": [
+       "Efficacia comunicativa: answers the task and keeps talking with a simple, linear structure.",
+       "Morfosintassi: present tense dominant, one passato prossimo, one conditional ('vorrei').",
+       "Lessico: basic work vocabulary (turno, cassa, colleghi); some repetition of 'tante'.",
+       "Pronuncia e intonazione (indicative): intelligible; short pauses acceptable at this level."
+      ]
+     },
+     "strong": {
+      "text": "Lavoro da quasi tre anni come cassiera in un supermercato di quartiere. La mia giornata cambia a seconda del turno: quando lavoro la mattina apro la cassa alle otto, controllo il fondo e poi, fino alle due, non mi fermo un attimo. Quello che mi piace di più è il contatto con i clienti: molti sono anziani che vengono ogni giorno, anche solo per scambiare due parole, e ormai li conosco per nome. Proprio grazie a loro il mio italiano è migliorato tantissimo. Le difficoltà, però, non mancano: stare in piedi per sei ore è faticoso, e nei giorni di punta, come il sabato, bisogna restare calmi anche con chi ha fretta o è nervoso. All'inizio mi mettevano in difficoltà soprattutto i clienti che parlavano in dialetto; adesso, invece, ci scherzo sopra. In futuro mi piacerebbe seguire un corso di formazione per diventare capo reparto, perché credo di avere la pazienza e l'organizzazione necessarie.",
+      "criterion_notes": [
+       "Efficacia comunicativa: well organised (routine → positives → difficulties → future), fluent and detailed.",
+       "Morfosintassi: imperfect vs present contrast ('All'inizio mi mettevano… adesso'), 'a seconda del', conditional, 'credo di' + infinitive.",
+       "Lessico: varied and precise ('fondo cassa', 'giorni di punta', 'capo reparto', 'ci scherzo sopra').",
+       "Pronuncia e intonazione (indicative): natural phrasing, clear stress on key words."
+      ]
+     }
+    },
+    "timing_min": 10,
+    "format_status": "AlmiItalian practice guidance — official B1 Cittadinanza oral task type UNCONFIRMED",
+    "practice_format": "Monologue of about 2–3 minutes on the topic, then 3 follow-up questions from the examiner."
+   }
+  },
+  {
+   "id": "CILS-B1C-M2",
+   "ascolto": {
+    "parte1": {
+     "items": [
+      {
+       "type": "mcq3",
+       "stem": "Che cosa deve fare la signora Okafor entro stasera?",
+       "reason_en": "The teacher asks her to sign the permission form and bring it back by this evening.",
+       "evidence": "deve firmare il modulo di autorizzazione e riportarlo entro stasera",
+       "audio": {
+        "title": "Messaggio dalla scuola dell'infanzia",
+        "turns": [
+         {
+          "speaker": "Maestra",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Buongiorno signora Okafor, sono Paola, la maestra della scuola dell'infanzia «Arcobaleno». Le ricordo che domani i bambini vanno in gita alla fattoria didattica. L'uscita è gratuita, ma deve firmare il modulo di autorizzazione e riportarlo entro stasera. Il pranzo al sacco lo offre la scuola, quindi nello zainetto basta mettere una bottiglietta d'acqua e un cappellino. Grazie e a presto."
+         }
+        ]
+       },
+       "options": {
+        "a": "Preparare il pranzo al sacco per la figlia.",
+        "b": "Firmare e riconsegnare un'autorizzazione.",
+        "c": "Pagare la quota per la gita scolastica."
+       },
+       "key": "b",
+       "id": "CILS-B1C-M2-ASC1-01"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Che cosa consiglia la farmacista al cliente?",
+       "reason_en": "Because the cough has lasted two weeks, she advises a visit to his doctor as well as the syrup.",
+       "evidence": "le consiglio di farsi visitare dal suo medico",
+       "audio": {
+        "title": "In farmacia",
+        "turns": [
+         {
+          "speaker": "Cliente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Buonasera, avrei bisogno di qualcosa per la tosse. Non ho la ricetta."
+         },
+         {
+          "speaker": "Farmacista",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Per la tosse secca c'è questo sciroppo, che si può comprare senza ricetta. Ha anche la febbre?"
+         },
+         {
+          "speaker": "Cliente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "No, la febbre no, ma tossisco da quasi due settimane."
+         },
+         {
+          "speaker": "Farmacista",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Allora, oltre allo sciroppo, le consiglio di farsi visitare dal suo medico: due settimane sono tante."
+         }
+        ]
+       },
+       "options": {
+        "a": "Di farsi visitare dal proprio medico.",
+        "b": "Di misurarsi la febbre ogni mattina.",
+        "c": "Di tornare in farmacia con la ricetta."
+       },
+       "key": "a",
+       "id": "CILS-B1C-M2-ASC1-02"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Perché oggi il supermercato chiude prima?",
+       "reason_en": "The announcement gives maintenance work as the reason for the early closing.",
+       "evidence": "per lavori di manutenzione",
+       "audio": {
+        "title": "Annuncio al supermercato",
+        "turns": [
+         {
+          "speaker": "Annuncio",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Gentili clienti, vi informiamo che oggi il nostro punto vendita chiuderà alle ore 19 invece che alle 21, per lavori di manutenzione. Domani riapriremo regolarmente alle 8. Ricordiamo inoltre che è attivo il servizio di spesa online, con ritiro gratuito in negozio."
+         }
+        ]
+       },
+       "options": {
+        "a": "Per la mancanza di personale.",
+        "b": "Per alcuni lavori di manutenzione.",
+        "c": "Per una festa nazionale."
+       },
+       "key": "b",
+       "id": "CILS-B1C-M2-ASC1-03"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Perché Omar cambia idea?",
+       "reason_en": "Sara explains that renewing in the app takes two minutes and gives a 10% discount.",
+       "evidence": "c'è uno sconto del dieci per cento",
+       "audio": {
+        "title": "Tra amici",
+        "turns": [
+         {
+          "speaker": "Sara",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Omar, hai già rinnovato l'abbonamento dell'autobus?"
+         },
+         {
+          "speaker": "Omar",
+          "voice": "it-IT-DiegoNeural",
+          "text": "No, pensavo di andare in biglietteria domani."
+         },
+         {
+          "speaker": "Sara",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Guarda che non serve più: adesso si fa con l'app dell'azienda dei trasporti, in due minuti. E per chi lo rinnova online c'è uno sconto del dieci per cento."
+         },
+         {
+          "speaker": "Omar",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Davvero? Allora lo faccio stasera dal telefono."
+         }
+        ]
+       },
+       "options": {
+        "a": "Domani la biglietteria sarà chiusa.",
+        "b": "Sara gli regala l'abbonamento nuovo.",
+        "c": "Online risparmia ed è più veloce."
+       },
+       "key": "c",
+       "id": "CILS-B1C-M2-ASC1-04"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Come si potrà arrivare in centro dalla stazione nel fine settimana?",
+       "reason_en": "A free shuttle bus will leave from the station every fifteen minutes.",
+       "evidence": "dalla stazione partirà una navetta gratuita",
+       "audio": {
+        "title": "Notiziario locale",
+        "turns": [
+         {
+          "speaker": "Speaker",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Notizie dalla città. Sabato e domenica il centro storico sarà chiuso al traffico per la festa del Santo Patrono. I parcheggi di via Roma e di piazza Garibaldi resteranno aperti, e dalla stazione partirà una navetta gratuita ogni quindici minuti. Gli autobus delle linee 2 e 5, invece, seguiranno un percorso diverso."
+         }
+        ]
+       },
+       "options": {
+        "a": "Con una navetta che non si paga.",
+        "b": "In auto, parcheggiando in centro.",
+        "c": "Con gli autobus delle linee 2 e 5."
+       },
+       "key": "a",
+       "id": "CILS-B1C-M2-ASC1-05"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Che cosa farà l'operatrice?",
+       "reason_en": "She says she will call the company first to check whether his licence situation is acceptable.",
+       "evidence": "prima di fissare il colloquio telefono all'azienda",
+       "audio": {
+        "title": "All'agenzia per il lavoro",
+        "turns": [
+         {
+          "speaker": "Operatrice",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Allora, signor Silva, ho visto il suo curriculum. Lei ha esperienza come elettricista, giusto?"
+         },
+         {
+          "speaker": "Candidato",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Sì, sei anni in Brasile e due qui in Italia, in un'impresa edile."
+         },
+         {
+          "speaker": "Operatrice",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Benissimo. C'è un'azienda che cerca un elettricista per un contratto di sei mesi. Però chiedono la patente, perché bisogna spostarsi tra vari cantieri."
+         },
+         {
+          "speaker": "Candidato",
+          "voice": "it-IT-DiegoNeural",
+          "text": "La patente ce l'ho, ma è brasiliana. La sto convertendo proprio in questi giorni."
+         },
+         {
+          "speaker": "Operatrice",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Allora, prima di fissare il colloquio telefono all'azienda e chiedo se per loro va bene."
+         }
+        ]
+       },
+       "options": {
+        "a": "Fisserà subito un colloquio per il signor Silva.",
+        "b": "Gli cercherà un lavoro che non richiede la patente.",
+        "c": "Telefonerà all'azienda prima del colloquio."
+       },
+       "key": "c",
+       "id": "CILS-B1C-M2-ASC1-06"
+      }
+     ],
+     "instructions": "Ascolterai sei brevi testi. Ogni testo sarà ripetuto due volte. Per ogni testo scegli la risposta corretta (A, B o C)."
+    },
+    "parte2": {
+     "audio": {
+      "title": "Intervista radiofonica: il mediatore culturale in ospedale",
+      "turns": [
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Buongiorno a tutti. Oggi parliamo di salute con Youssef Amrani, mediatore culturale all'ospedale San Carlo. Youssef, che cosa fa esattamente un mediatore culturale?"
+       },
+       {
+        "speaker": "Youssef",
+        "voice": "it-IT-DiegoNeural",
+        "text": "In pratica aiuto i pazienti stranieri e il personale sanitario a capirsi. Non faccio solo da interprete: spiego anche le differenze culturali, che a volte creano più incomprensioni delle parole."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Può farci un esempio?"
+       },
+       {
+        "speaker": "Youssef",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Certo. Alcuni pazienti, per rispetto, dicono sempre di sì al medico, anche quando non hanno capito. Il medico pensa che sia tutto chiaro e invece la persona torna a casa senza sapere come prendere le medicine."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Quali lingue parla?"
+       },
+       {
+        "speaker": "Youssef",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Arabo, francese e, naturalmente, italiano. In ospedale lavoriamo in sei mediatori e copriamo in tutto nove lingue."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Come si diventa mediatori?"
+       },
+       {
+        "speaker": "Youssef",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Io ho frequentato un corso regionale di quattrocento ore, con un tirocinio finale proprio in ospedale. Prima facevo il cameriere: ho cambiato lavoro a trentacinque anni."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "In quale reparto lavora di più?"
+       },
+       {
+        "speaker": "Youssef",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Al pronto soccorso, soprattutto di notte e nel fine settimana. Ma vado spesso anche in pediatria e in ginecologia, dove a volte le pazienti preferiscono parlare con una donna. In quei casi chiamo una collega."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Il servizio è a pagamento per i pazienti?"
+       },
+       {
+        "speaker": "Youssef",
+        "voice": "it-IT-DiegoNeural",
+        "text": "No, è completamente gratuito. Basta chiederlo all'accettazione o al personale del reparto."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-IsabellaNeural",
+        "text": "Che cosa le dà più soddisfazione?"
+       },
+       {
+        "speaker": "Youssef",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Quando un paziente esce dall'ospedale e mi dice: «Finalmente ho capito che cosa ho.» Per me quella frase vale più di qualsiasi stipendio."
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "true_false",
+       "statement": "Youssef lavora come mediatore culturale in un ospedale.",
+       "key": true,
+       "reason_en": "He is introduced as a cultural mediator at San Carlo hospital.",
+       "evidence": "mediatore culturale all'ospedale San Carlo",
+       "id": "CILS-B1C-M2-ASC2-01"
+      },
+      {
+       "type": "true_false",
+       "statement": "Secondo Youssef, il suo lavoro consiste soltanto nel tradurre.",
+       "key": false,
+       "reason_en": "He says he is not only an interpreter.",
+       "evidence": "Non faccio solo da interprete",
+       "id": "CILS-B1C-M2-ASC2-02"
+      },
+      {
+       "type": "true_false",
+       "statement": "Alcuni pazienti dicono di aver capito anche quando non è vero.",
+       "key": true,
+       "reason_en": "Some patients always say yes even when they have not understood.",
+       "evidence": "dicono sempre di sì al medico, anche quando non hanno capito",
+       "id": "CILS-B1C-M2-ASC2-03"
+      },
+      {
+       "type": "true_false",
+       "statement": "Youssef parla quattro lingue.",
+       "key": false,
+       "reason_en": "He lists three languages: Arabic, French and Italian.",
+       "evidence": "Arabo, francese e, naturalmente, italiano",
+       "id": "CILS-B1C-M2-ASC2-04"
+      },
+      {
+       "type": "true_false",
+       "statement": "I mediatori dell'ospedale coprono in tutto nove lingue.",
+       "key": true,
+       "reason_en": "Six mediators cover nine languages.",
+       "evidence": "copriamo in tutto nove lingue",
+       "id": "CILS-B1C-M2-ASC2-05"
+      },
+      {
+       "type": "true_false",
+       "statement": "Youssef ha studiato all'università per diventare mediatore.",
+       "key": false,
+       "reason_en": "He took a 400-hour regional course.",
+       "evidence": "ho frequentato un corso regionale di quattrocento ore",
+       "id": "CILS-B1C-M2-ASC2-06"
+      },
+      {
+       "type": "true_false",
+       "statement": "Il corso prevedeva un periodo di pratica in ospedale.",
+       "key": true,
+       "reason_en": "The course ended with a hospital traineeship.",
+       "evidence": "con un tirocinio finale proprio in ospedale",
+       "id": "CILS-B1C-M2-ASC2-07"
+      },
+      {
+       "type": "true_false",
+       "statement": "Prima di fare il mediatore, Youssef lavorava come cuoco.",
+       "key": false,
+       "reason_en": "He used to be a waiter.",
+       "evidence": "Prima facevo il cameriere",
+       "id": "CILS-B1C-M2-ASC2-08"
+      },
+      {
+       "type": "true_false",
+       "statement": "Youssef lavora soprattutto al pronto soccorso.",
+       "key": true,
+       "reason_en": "The emergency department is where he works most.",
+       "evidence": "Al pronto soccorso, soprattutto di notte",
+       "id": "CILS-B1C-M2-ASC2-09"
+      },
+      {
+       "type": "true_false",
+       "statement": "In ginecologia Youssef lavora sempre da solo.",
+       "key": false,
+       "reason_en": "When patients prefer a woman he calls a female colleague.",
+       "evidence": "In quei casi chiamo una collega.",
+       "id": "CILS-B1C-M2-ASC2-10"
+      },
+      {
+       "type": "true_false",
+       "statement": "I pazienti devono pagare il servizio di mediazione.",
+       "key": false,
+       "reason_en": "The service is completely free.",
+       "evidence": "è completamente gratuito",
+       "id": "CILS-B1C-M2-ASC2-11"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per Youssef la gratitudine dei pazienti conta più dello stipendio.",
+       "key": true,
+       "reason_en": "He says a patient's thanks is worth more than any salary.",
+       "evidence": "quella frase vale più di qualsiasi stipendio",
+       "id": "CILS-B1C-M2-ASC2-12"
+      }
+     ],
+     "instructions": "Ascolterai un'intervista. Il testo sarà ripetuto due volte. Indica se le affermazioni sono vere (V) o false (F)."
+    },
+    "timing_min": 30
+   },
+   "lettura": {
+    "parte1": {
+     "title": "Biblioteca civica «Natalia Ginzburg» – Guida per i nuovi utenti",
+     "text": "Iscrizione. L'iscrizione è gratuita e aperta a tutti, anche a chi non risiede in città. Per iscriversi basta presentare un documento d'identità valido; per i minori di quattordici anni deve essere presente un genitore, che firma il modulo al posto loro. Al momento dell'iscrizione si riceve una tessera personale, da mostrare ogni volta che si prende in prestito qualcosa.\nPrestiti. Ogni utente può prendere in prestito fino a cinque libri e due DVD alla volta. I libri si tengono per trenta giorni, i DVD per una settimana. Il prestito dei libri può essere rinnovato una sola volta, di persona, per telefono o dall'area personale del sito, purché nessun altro utente li abbia prenotati. Chi restituisce in ritardo non paga multe, ma non può prendere altri materiali finché non ha riportato quelli scaduti.\nSale e servizi. La sala studio al primo piano ha ottanta posti ed è aperta anche la domenica mattina. Il wi-fi è gratuito: la password si chiede al banco informazioni. Nella sala ragazzi, al piano terra, ogni mercoledì pomeriggio si tengono letture ad alta voce per bambini dai tre ai sei anni; non serve prenotare. Gli adulti che vogliono migliorare il proprio italiano possono partecipare al «Caffè delle lingue», un incontro di conversazione che si svolge il giovedì sera, dalle 18 alle 19:30.\nRegole di comportamento. Nelle sale si parla a bassa voce e il telefono va tenuto in modalità silenziosa. È vietato mangiare nella sala studio, mentre nell'area relax, vicino all'ingresso, si possono consumare bevande e snack. I computer pubblici si usano per un'ora al giorno al massimo; se nessuno è in attesa, però, il tempo può essere prolungato.\nOrari. Dal lunedì al venerdì la biblioteca è aperta dalle 9 alle 19, il sabato dalle 9 alle 13. La domenica apre soltanto la sala studio, dalle 9 alle 13.",
+     "items": [
+      {
+       "type": "true_false",
+       "statement": "Per iscriversi è necessario abitare in città.",
+       "key": false,
+       "reason_en": "Registration is open even to non-residents.",
+       "evidence": "anche a chi non risiede in città",
+       "id": "CILS-B1C-M2-LET1-01"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per i ragazzi sotto i quattordici anni il modulo viene firmato da un genitore.",
+       "key": true,
+       "reason_en": "A parent signs on their behalf.",
+       "evidence": "che firma il modulo al posto loro",
+       "id": "CILS-B1C-M2-LET1-02"
+      },
+      {
+       "type": "true_false",
+       "statement": "Si possono prendere in prestito al massimo cinque libri alla volta.",
+       "key": true,
+       "reason_en": "The limit is five books at a time.",
+       "evidence": "fino a cinque libri e due DVD alla volta",
+       "id": "CILS-B1C-M2-LET1-03"
+      },
+      {
+       "type": "true_false",
+       "statement": "I DVD si possono tenere per trenta giorni.",
+       "key": false,
+       "reason_en": "DVDs are lent for one week.",
+       "evidence": "i DVD per una settimana",
+       "id": "CILS-B1C-M2-LET1-04"
+      },
+      {
+       "type": "true_false",
+       "statement": "Il prestito dei libri si può rinnovare più volte.",
+       "key": false,
+       "reason_en": "It can be renewed only once.",
+       "evidence": "può essere rinnovato una sola volta",
+       "id": "CILS-B1C-M2-LET1-05"
+      },
+      {
+       "type": "true_false",
+       "statement": "Chi riporta i libri in ritardo deve pagare una multa.",
+       "key": false,
+       "reason_en": "No fines; borrowing is blocked instead.",
+       "evidence": "non paga multe",
+       "id": "CILS-B1C-M2-LET1-06"
+      },
+      {
+       "type": "true_false",
+       "statement": "La sala studio è aperta anche la domenica.",
+       "key": true,
+       "reason_en": "The study room opens on Sunday mornings.",
+       "evidence": "aperta anche la domenica mattina",
+       "id": "CILS-B1C-M2-LET1-07"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per avere la password del wi-fi bisogna rivolgersi al banco informazioni.",
+       "key": true,
+       "reason_en": "The password is requested at the information desk.",
+       "evidence": "la password si chiede al banco informazioni",
+       "id": "CILS-B1C-M2-LET1-08"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per le letture del mercoledì è obbligatorio prenotare.",
+       "key": false,
+       "reason_en": "No booking is needed.",
+       "evidence": "non serve prenotare",
+       "id": "CILS-B1C-M2-LET1-09"
+      },
+      {
+       "type": "true_false",
+       "statement": "Il «Caffè delle lingue» è un incontro di conversazione per adulti.",
+       "key": true,
+       "reason_en": "It is described as a conversation meeting for adults.",
+       "evidence": "un incontro di conversazione",
+       "id": "CILS-B1C-M2-LET1-10"
+      },
+      {
+       "type": "true_false",
+       "statement": "Nella sala studio si può mangiare uno spuntino.",
+       "key": false,
+       "reason_en": "Eating is forbidden in the study room.",
+       "evidence": "È vietato mangiare nella sala studio",
+       "id": "CILS-B1C-M2-LET1-11"
+      },
+      {
+       "type": "true_false",
+       "statement": "Se nessuno aspetta, si può usare il computer per più di un'ora.",
+       "key": true,
+       "reason_en": "Time can be extended if nobody is waiting.",
+       "evidence": "il tempo può essere prolungato",
+       "id": "CILS-B1C-M2-LET1-12"
+      }
+     ],
+     "instructions": "Leggi il testo e indica se le affermazioni sono vere (V) o false (F)."
+    },
+    "parte2": {
+     "text": "Ciao Elena,\nscusa se non ti ho risposto prima, ma (1) ______ settimana è stata pienissima. Lunedì ho cominciato il nuovo lavoro in un hotel del centro: per ora faccio il turno del mattino e mi trovo bene, anche (2) ______ devo alzarmi alle cinque! I colleghi sono gentili e il mio responsabile mi spiega tutto con molta pazienza. Ieri sera, (3) ______ tornavo a casa, ho incontrato la signora Teresa, la nostra vecchia vicina: ti saluta tanto. Sabato prossimo, se (4) ______ libera, potremmo andare insieme al mercatino dell'antiquariato: dicono che quest'anno ci (5) ______ più di duecento bancarelle. Fammi sapere qualcosa entro giovedì, così (6) ______ organizziamo con calma.\nUn abbraccio,\nAmina",
+     "items": [
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Settimana' is feminine singular, so the demonstrative is 'questa'.",
+       "evidence": "settimana è stata pienissima",
+       "gap": 1,
+       "options": {
+        "a": "questa",
+        "b": "questo",
+        "c": "questi"
+       },
+       "key": "a",
+       "id": "CILS-B1C-M2-LET2-01"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Anche se' (even though) + indicative; 'anche siccome' and 'anche benché' are not Italian.",
+       "evidence": "mi trovo bene, anche",
+       "gap": 2,
+       "options": {
+        "a": "siccome",
+        "b": "benché",
+        "c": "se"
+       },
+       "key": "c",
+       "id": "CILS-B1C-M2-LET2-02"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Mentre' introduces a clause with a verb; 'durante' needs a noun.",
+       "evidence": "tornavo a casa",
+       "gap": 3,
+       "options": {
+        "a": "durante",
+        "b": "intanto",
+        "c": "mentre"
+       },
+       "key": "c",
+       "id": "CILS-B1C-M2-LET2-03"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Real condition: 'se' + present indicative 'sei'.",
+       "evidence": "Sabato prossimo, se",
+       "gap": 4,
+       "options": {
+        "a": "sei",
+        "b": "sia",
+        "c": "essere"
+       },
+       "key": "a",
+       "id": "CILS-B1C-M2-LET2-04"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Plural subject 'più di duecento bancarelle' needs a plural verb.",
+       "evidence": "più di duecento bancarelle",
+       "gap": 5,
+       "options": {
+        "a": "sarà",
+        "b": "saranno",
+        "c": "è"
+       },
+       "key": "b",
+       "id": "CILS-B1C-M2-LET2-05"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Reflexive 'organizzarsi' with 'noi': 'ci organizziamo'.",
+       "evidence": "organizziamo con calma",
+       "gap": 6,
+       "options": {
+        "a": "si",
+        "b": "ci",
+        "c": "ne"
+       },
+       "key": "b",
+       "id": "CILS-B1C-M2-LET2-06"
+      }
+     ],
+     "instructions": "Leggi il testo e scegli, per ogni spazio, la parola corretta (A, B o C)."
+    },
+    "timing_min": 40
+   },
+   "scrittura": {
+    "task": "Abiti in un condominio e da una settimana il riscaldamento del tuo appartamento non funziona. Scrivi una mail all'amministratore del condominio: descrivi il problema, spiega che cosa hai già fatto e chiedi un intervento rapido.",
+    "models": {
+     "just_pass": {
+      "text": "Gentile amministratore,\nmi chiamo Rania Saleh e abito al terzo piano, interno 8. Le scrivo perché da una settimana il riscaldamento del mio appartamento non funziona. I termosifoni sono sempre freddi, anche la mattina. Ho già controllato la caldaia e ho chiamato il numero dell'assistenza, ma nessuno mi ha risposto. In casa ho due bambini piccoli e fa molto freddo. Per questo le chiedo di mandare un tecnico il prima possibile. Sono a casa tutti i pomeriggi.\nGrazie e cordiali saluti,\nRania Saleh",
+      "criterion_notes": [
+       "Efficacia comunicativa: problem, actions taken and request are all present.",
+       "Adeguatezza: formal 'Lei' kept throughout; standard opening and closing.",
+       "Morfosintassi: correct but simple; mostly present and passato prossimo.",
+       "Lessico: functional (termosifoni, tecnico, assistenza), limited variety."
+      ]
+     },
+     "strong": {
+      "text": "Gentile Amministratore,\nsono Rania Saleh, proprietaria dell'appartamento al terzo piano, interno 8. Le scrivo per segnalarle che da lunedì scorso l'impianto di riscaldamento del mio alloggio non funziona: i termosifoni restano freddi a qualsiasi ora, mentre negli appartamenti dei vicini sembra tutto regolare. Ho già verificato che le valvole fossero aperte e ho contattato due volte il numero di assistenza, senza però ricevere risposta. Considerate le temperature di questi giorni e la presenza in casa di due bambini piccoli, le chiederei cortesemente di far intervenire un tecnico al più presto. Resto disponibile tutti i pomeriggi.\nDistinti saluti,\nRania Saleh",
+      "criterion_notes": [
+       "Efficacia comunicativa: precise description, evidence that the fault is local, clear and polite request.",
+       "Adeguatezza: consistently formal ('Le scrivo per segnalarle', 'le chiederei cortesemente', 'Distinti saluti').",
+       "Morfosintassi: imperfect subjunctive after past ('che le valvole fossero aperte'), absolute participle 'Considerate…'.",
+       "Lessico: precise domestic/administrative vocabulary (impianto, alloggio, valvole, far intervenire)."
+      ]
+     }
+    },
+    "timing_min": 40,
+    "word_range": [
+     80,
+     120
+    ],
+    "word_range_status": "AlmiItalian practice guidance — NOT an official figure (official B1 Cittadinanza writing word count UNCONFIRMED)"
+   },
+   "parlato": {
+    "task": "Parla di una festa o di una tradizione importante del tuo Paese: come si festeggia, con chi, che cosa si mangia. Poi confrontala con una festa italiana che conosci. Rispondi alle domande dell'esaminatore.",
+    "examiner_questions": [
+     "Festeggi questa festa anche in Italia? Come?",
+     "Quale festa italiana ti piace di più e perché?",
+     "Secondo te, è importante mantenere le tradizioni quando si vive all'estero?"
+    ],
+    "models": {
+     "just_pass": {
+      "text": "Nel mio Paese, il Senegal, la festa più importante per la mia famiglia è la Tabaski. È una festa religiosa. La mattina tutti si vestono con abiti nuovi e vanno a pregare. Poi la famiglia mangia insieme la carne di montone, con le cipolle e il riso. Vengono anche i vicini e gli amici, e i bambini ricevono piccoli regali. In Italia festeggio con alcuni amici senegalesi, ma è diverso, perché il giorno dopo devo lavorare. La festa italiana che conosco meglio è il Natale. Anche a Natale le famiglie mangiano insieme e fanno regali. Secondo me le due feste sono simili, perché sono feste della famiglia.",
+      "criterion_notes": [
+       "Efficacia comunicativa: describes and compares as requested, with a short personal conclusion.",
+       "Morfosintassi: present tense, accurate agreement; few complex sentences.",
+       "Lessico: adequate; some repetition ('festa', 'insieme').",
+       "Pronuncia e intonazione (indicative): clear, pauses between ideas."
+      ]
+     },
+     "strong": {
+      "text": "La festa che sento più mia è la Tabaski, che in Senegal è il momento più atteso dell'anno. Già qualche settimana prima le famiglie cominciano i preparativi: si comprano stoffe nuove e i sarti lavorano giorno e notte. La mattina della festa si va alla preghiera collettiva e poi si torna a casa, dove si prepara il montone, di solito alla griglia con una salsa di cipolle. Quello che conta, però, non è il cibo in sé, ma la condivisione: una parte della carne viene sempre regalata ai vicini e a chi ha meno. Qui in Italia la festeggio con un gruppo di amici, anche se, purtroppo, quasi mai riusciamo a prenderci il giorno libero. Se dovessi paragonarla a una festa italiana, penserei al Natale: anche lì la tavola diventa il centro di tutto e le famiglie si riuniscono, magari dopo mesi di lontananza. La differenza principale è che il Natale si prolunga per giorni, mentre da noi l'atmosfera si concentra in un'unica, intensissima giornata.",
+      "criterion_notes": [
+       "Efficacia comunicativa: rich description, explicit comparison and a well-argued contrast.",
+       "Morfosintassi: impersonal 'si', passive 'viene regalata', hypothetical 'Se dovessi… penserei', 'anche se'.",
+       "Lessico: precise and varied (preparativi, stoffe, condivisione, lontananza, si prolunga).",
+       "Pronuncia e intonazione (indicative): natural rhythm, contrastive stress on 'non è il cibo… ma la condivisione'."
+      ]
+     }
+    },
+    "timing_min": 10,
+    "format_status": "AlmiItalian practice guidance — official B1 Cittadinanza oral task type UNCONFIRMED",
+    "practice_format": "Monologue of about 2–3 minutes on the topic, then 3 follow-up questions from the examiner."
+   }
+  },
+  {
+   "id": "CILS-B1C-M3",
+   "ascolto": {
+    "parte1": {
+     "items": [
+      {
+       "type": "mcq3",
+       "stem": "Che cosa manca per completare la domanda?",
+       "reason_en": "The caller says a copy of the wife's identity card is still missing.",
+       "evidence": "manca ancora la copia della carta d'identità di sua moglie",
+       "audio": {
+        "title": "Messaggio dal patronato",
+        "turns": [
+         {
+          "speaker": "Operatore",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Buongiorno, sono Davide del patronato di via Verdi. Ho controllato i documenti per la sua domanda: manca ancora la copia della carta d'identità di sua moglie. Può mandarcela anche per email, non è necessario passare in ufficio. Appena la riceviamo, inviamo la domanda. Buona giornata."
+         }
+        ]
+       },
+       "options": {
+        "a": "Una ricevuta di pagamento.",
+        "b": "La firma del richiedente.",
+        "c": "Un documento della moglie."
+       },
+       "key": "c",
+       "id": "CILS-B1C-M3-ASC1-01"
+      },
+      {
+       "type": "mcq3",
+       "stem": "A che ora cenerà la famiglia?",
+       "reason_en": "Eight o'clock is fully booked; the customer picks 7:15 because of the children.",
+       "evidence": "Prendiamo quello delle sette e un quarto",
+       "audio": {
+        "title": "Prenotazione al ristorante",
+        "turns": [
+         {
+          "speaker": "Ristorante",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Trattoria Da Gino, buonasera."
+         },
+         {
+          "speaker": "Cliente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Buonasera, vorrei prenotare un tavolo per sabato sera, per sei persone: quattro adulti e due bambini."
+         },
+         {
+          "speaker": "Ristorante",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Sabato alle otto siamo al completo, mi dispiace. Posso offrirle un tavolo alle sette e un quarto oppure alle nove e mezza."
+         },
+         {
+          "speaker": "Cliente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Con i bambini è meglio presto. Prendiamo quello delle sette e un quarto."
+         },
+         {
+          "speaker": "Ristorante",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Perfetto. A che nome, scusi?"
+         }
+        ]
+       },
+       "options": {
+        "a": "Alle sette e un quarto.",
+        "b": "Alle nove e mezza.",
+        "c": "Alle otto in punto."
+       },
+       "key": "a",
+       "id": "CILS-B1C-M3-ASC1-02"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Perché le sale del secondo piano sono chiuse?",
+       "reason_en": "The second floor is closed while the new exhibition is being set up.",
+       "evidence": "per l'allestimento della nuova mostra",
+       "audio": {
+        "title": "Annuncio al museo",
+        "turns": [
+         {
+          "speaker": "Annuncio",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Si informano i gentili visitatori che il museo chiuderà tra trenta minuti. Le sale del secondo piano sono già chiuse per l'allestimento della nuova mostra, che sarà inaugurata venerdì. Il bookshop resterà aperto fino alla chiusura del museo. Grazie per la visita."
+         }
+        ]
+       },
+       "options": {
+        "a": "Il museo chiuderà fra mezz'ora.",
+        "b": "Si sta preparando una nuova esposizione.",
+        "c": "Ci sono lavori di pulizia in corso."
+       },
+       "key": "b",
+       "id": "CILS-B1C-M3-ASC1-03"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Come verrà giustificata l'assenza di Tommaso?",
+       "reason_en": "The booklet is at school, so the mother will justify the absence online right away.",
+       "evidence": "Allora la faccio adesso dal computer",
+       "audio": {
+        "title": "In famiglia",
+        "turns": [
+         {
+          "speaker": "Madre",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Tommaso, hai preso il libretto delle giustificazioni? Domani devi portare la giustificazione per l'assenza di venerdì."
+         },
+         {
+          "speaker": "Tommaso",
+          "voice": "it-IT-DiegoNeural",
+          "text": "L'ho lasciato a scuola, nell'armadietto. Ma la prof ha detto che si può giustificare anche sul registro elettronico."
+         },
+         {
+          "speaker": "Madre",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Ah, bene. Allora la faccio adesso dal computer, così non ce ne dimentichiamo."
+         }
+        ]
+       },
+       "options": {
+        "a": "Sul registro elettronico, dal computer.",
+        "b": "Con una telefonata alla professoressa.",
+        "c": "Con il libretto, domani mattina."
+       },
+       "key": "a",
+       "id": "CILS-B1C-M3-ASC1-04"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Per chi sono gratuiti i corsi?",
+       "reason_en": "The advert says the courses are free for unemployed people.",
+       "evidence": "gratuiti per i disoccupati",
+       "audio": {
+        "title": "Pubblicità radiofonica",
+        "turns": [
+         {
+          "speaker": "Speaker",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Vuoi imparare un mestiere? Il Centro di formazione professionale «Leonardo» apre le iscrizioni ai corsi serali di cucina, idraulica e assistenza agli anziani. I corsi sono gratuiti per i disoccupati e durano sei mesi, di cui tre di stage in azienda. Iscrizioni entro il 15 settembre, in segreteria o sul sito."
+         }
+        ]
+       },
+       "options": {
+        "a": "Per chi si iscrive presto.",
+        "b": "Per chi è senza lavoro.",
+        "c": "Per chi frequenta lo stage."
+       },
+       "key": "b",
+       "id": "CILS-B1C-M3-ASC1-05"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Quando Rashid andrà a prendere il pacco?",
+       "reason_en": "Lucia is out tonight, so they agree on 7:30 tomorrow morning.",
+       "evidence": "alle sette e mezza sono da te",
+       "audio": {
+        "title": "Tra vicini",
+        "turns": [
+         {
+          "speaker": "Lucia",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Rashid, ciao! Stamattina il corriere ha lasciato da me un pacco per te, perché non eri in casa."
+         },
+         {
+          "speaker": "Rashid",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Oh, grazie mille! Posso passare a prenderlo stasera verso le nove?"
+         },
+         {
+          "speaker": "Lucia",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Stasera esco con mia sorella. Facciamo domani mattina, prima che io vada al lavoro?"
+         },
+         {
+          "speaker": "Rashid",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Va benissimo: alle sette e mezza sono da te."
+         }
+        ]
+       },
+       "options": {
+        "a": "Stasera verso le nove.",
+        "b": "Domani sera, dopo il lavoro.",
+        "c": "Domani mattina presto."
+       },
+       "key": "c",
+       "id": "CILS-B1C-M3-ASC1-06"
+      }
+     ],
+     "instructions": "Ascolterai sei brevi testi. Ogni testo sarà ripetuto due volte. Per ogni testo scegli la risposta corretta (A, B o C)."
+    },
+    "parte2": {
+     "audio": {
+      "title": "Intervista radiofonica: gli orti urbani",
+      "turns": [
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Bentornati. Siamo in collegamento con Franco Rinaldi, presidente dell'associazione che gestisce gli orti urbani di via dei Pioppi. Franco, quando sono nati questi orti?"
+       },
+       {
+        "speaker": "Franco",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Cinque anni fa. Prima qui c'era un terreno abbandonato, pieno di rifiuti. Il Comune ce l'ha affidato e noi, con l'aiuto dei cittadini, l'abbiamo pulito in un mese."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Quanti orti ci sono?"
+       },
+       {
+        "speaker": "Franco",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Quaranta, ognuno di circa trenta metri quadrati. Li assegniamo ogni due anni, con un sorteggio pubblico."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Chi può partecipare?"
+       },
+       {
+        "speaker": "Franco",
+        "voice": "it-IT-DiegoNeural",
+        "text": "All'inizio erano soprattutto pensionati. Oggi ci sono giovani coppie, famiglie straniere, perfino una classe della scuola elementare, che ha un orto tutto suo."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Ci sono regole da rispettare?"
+       },
+       {
+        "speaker": "Franco",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Poche ma chiare. Non si usano prodotti chimici, si coltivano solo ortaggi e fiori, e la verdura non si può vendere: è per la famiglia o da regalare."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-ElsaNeural",
+        "text": "E l'acqua?"
+       },
+       {
+        "speaker": "Franco",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Abbiamo un pozzo e un sistema di irrigazione comune. Ognuno paga trenta euro all'anno per le spese, compresa l'acqua."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Che cosa è cambiato nel quartiere?"
+       },
+       {
+        "speaker": "Franco",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Tantissimo. Le persone si conoscono, si scambiano semi e ricette. Una signora peruviana mi ha insegnato a coltivare una pianta che io non avevo mai visto, e io le ho insegnato a fare la conserva di pomodoro."
+       },
+       {
+        "speaker": "Intervistatrice",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Ci sono orti liberi in questo momento?"
+       },
+       {
+        "speaker": "Franco",
+        "voice": "it-IT-DiegoNeural",
+        "text": "No, sono tutti assegnati. Però il prossimo sorteggio è a marzo e ci si può iscrivere già da ora, in sede, il sabato mattina."
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "true_false",
+       "statement": "Prima degli orti, il terreno era abbandonato.",
+       "key": true,
+       "reason_en": "Franco says it was abandoned land full of rubbish.",
+       "evidence": "c'era un terreno abbandonato",
+       "id": "CILS-B1C-M3-ASC2-01"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per pulire il terreno ci è voluto un anno.",
+       "key": false,
+       "reason_en": "They cleaned it in one month.",
+       "evidence": "l'abbiamo pulito in un mese",
+       "id": "CILS-B1C-M3-ASC2-02"
+      },
+      {
+       "type": "true_false",
+       "statement": "Gli orti vengono assegnati tramite sorteggio.",
+       "key": true,
+       "reason_en": "Plots are allocated by public draw.",
+       "evidence": "con un sorteggio pubblico",
+       "id": "CILS-B1C-M3-ASC2-03"
+      },
+      {
+       "type": "true_false",
+       "statement": "Oggi gli orti sono usati soltanto da pensionati.",
+       "key": false,
+       "reason_en": "Now there are young couples, foreign families and a school class too.",
+       "evidence": "Oggi ci sono giovani coppie, famiglie straniere",
+       "id": "CILS-B1C-M3-ASC2-04"
+      },
+      {
+       "type": "true_false",
+       "statement": "Anche una classe di bambini ha un orto.",
+       "key": true,
+       "reason_en": "A primary school class has its own plot.",
+       "evidence": "una classe della scuola elementare, che ha un orto tutto suo",
+       "id": "CILS-B1C-M3-ASC2-05"
+      },
+      {
+       "type": "true_false",
+       "statement": "Negli orti è permesso usare prodotti chimici.",
+       "key": false,
+       "reason_en": "Chemical products are not used.",
+       "evidence": "Non si usano prodotti chimici",
+       "id": "CILS-B1C-M3-ASC2-06"
+      },
+      {
+       "type": "true_false",
+       "statement": "La verdura raccolta si può vendere.",
+       "key": false,
+       "reason_en": "Vegetables cannot be sold.",
+       "evidence": "la verdura non si può vendere",
+       "id": "CILS-B1C-M3-ASC2-07"
+      },
+      {
+       "type": "true_false",
+       "statement": "La quota annuale comprende anche l'acqua.",
+       "key": true,
+       "reason_en": "The 30-euro fee includes water.",
+       "evidence": "compresa l'acqua",
+       "id": "CILS-B1C-M3-ASC2-08"
+      },
+      {
+       "type": "true_false",
+       "statement": "Ogni partecipante paga trenta euro al mese.",
+       "key": false,
+       "reason_en": "It is thirty euros a year.",
+       "evidence": "trenta euro all'anno",
+       "id": "CILS-B1C-M3-ASC2-09"
+      },
+      {
+       "type": "true_false",
+       "statement": "Gli orti hanno favorito i rapporti tra gli abitanti.",
+       "key": true,
+       "reason_en": "People now know each other and swap seeds and recipes.",
+       "evidence": "Le persone si conoscono",
+       "id": "CILS-B1C-M3-ASC2-10"
+      },
+      {
+       "type": "true_false",
+       "statement": "In questo momento ci sono alcuni orti liberi.",
+       "key": false,
+       "reason_en": "All plots are assigned.",
+       "evidence": "sono tutti assegnati",
+       "id": "CILS-B1C-M3-ASC2-11"
+      },
+      {
+       "type": "true_false",
+       "statement": "Ci si può già iscrivere al prossimo sorteggio.",
+       "key": true,
+       "reason_en": "Registration for the March draw is already open.",
+       "evidence": "ci si può iscrivere già da ora",
+       "id": "CILS-B1C-M3-ASC2-12"
+      }
+     ],
+     "instructions": "Ascolterai un'intervista. Il testo sarà ripetuto due volte. Indica se le affermazioni sono vere (V) o false (F)."
+    },
+    "timing_min": 30
+   },
+   "lettura": {
+    "parte1": {
+     "title": "Un tecnico in ambulanza",
+     "text": "Ogni martedì sera, quando molti suoi colleghi tornano a casa, Joseph Mensah indossa una divisa arancione e comincia il suo turno da volontario alla Pubblica Assistenza «La Fenice», nel centro di Pisa. Joseph è nato in Ghana, vive in Italia da dodici anni e di giorno lavora come tecnico in un'azienda di pannelli solari.\n«Ho cominciato quasi per caso», racconta. «Un collega era volontario e un giorno mi ha invitato a una serata di presentazione. Pensavo di andarci solo per curiosità, invece alla fine mi sono iscritto al corso.» Il corso di base dura circa tre mesi e comprende lezioni di primo soccorso, di guida in sicurezza e di comunicazione con i pazienti. Alla fine c'è un esame teorico e pratico: solo chi lo supera può salire in ambulanza.\nIl primo anno Joseph ha fatto soprattutto trasporti programmati: accompagnava in ospedale persone anziane o malate che dovevano fare visite e terapie. «All'inizio ero preoccupato per la lingua», ammette. «Avevo paura di non capire il dialetto degli anziani. Ma loro sono stati pazientissimi, e qualcuno mi ha anche corretto la pronuncia!»\nOggi Joseph fa parte della squadra delle emergenze, che interviene quando qualcuno chiama i soccorsi. Il turno dura dalle otto di sera all'una di notte, ma a volte finisce più tardi. «Il giorno dopo sono stanco, è vero, ma non ho mai pensato di smettere.»\nL'associazione conta circa duecento volontari, di quattordici nazionalità diverse. Oltre al soccorso, organizza la raccolta di generi alimentari per le famiglie in difficoltà e, in estate, l'assistenza durante le feste e i concerti all'aperto.\nChe cosa direbbe a chi è indeciso? «Che non bisogna essere eroi. Bastano qualche ora alla settimana e la voglia di imparare. In cambio si riceve molto: io, per esempio, qui ho trovato i miei migliori amici.»",
+     "items": [
+      {
+       "type": "true_false",
+       "statement": "Joseph fa il volontario una sera alla settimana.",
+       "key": true,
+       "reason_en": "He volunteers every Tuesday evening.",
+       "evidence": "Ogni martedì sera",
+       "id": "CILS-B1C-M3-LET1-01"
+      },
+      {
+       "type": "true_false",
+       "statement": "Durante il giorno Joseph lavora in un ospedale.",
+       "key": false,
+       "reason_en": "By day he is a technician at a solar-panel company.",
+       "evidence": "di giorno lavora come tecnico in un'azienda di pannelli solari",
+       "id": "CILS-B1C-M3-LET1-02"
+      },
+      {
+       "type": "true_false",
+       "statement": "Joseph ha conosciuto l'associazione grazie a un collega.",
+       "key": true,
+       "reason_en": "A colleague who volunteered invited him.",
+       "evidence": "Un collega era volontario",
+       "id": "CILS-B1C-M3-LET1-03"
+      },
+      {
+       "type": "true_false",
+       "statement": "Joseph è andato alla serata di presentazione già deciso a iscriversi.",
+       "key": false,
+       "reason_en": "He went only out of curiosity.",
+       "evidence": "Pensavo di andarci solo per curiosità",
+       "id": "CILS-B1C-M3-LET1-04"
+      },
+      {
+       "type": "true_false",
+       "statement": "Il corso di base comprende anche lezioni di guida.",
+       "key": true,
+       "reason_en": "Safe driving is part of the course.",
+       "evidence": "di guida in sicurezza",
+       "id": "CILS-B1C-M3-LET1-05"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per salire in ambulanza basta frequentare il corso.",
+       "key": false,
+       "reason_en": "One must pass the final exam.",
+       "evidence": "solo chi lo supera può salire in ambulanza",
+       "id": "CILS-B1C-M3-LET1-06"
+      },
+      {
+       "type": "true_false",
+       "statement": "Nel primo anno Joseph accompagnava soprattutto persone a visite e terapie.",
+       "key": true,
+       "reason_en": "He did mostly scheduled transport to appointments.",
+       "evidence": "accompagnava in ospedale persone anziane o malate",
+       "id": "CILS-B1C-M3-LET1-07"
+      },
+      {
+       "type": "true_false",
+       "statement": "All'inizio Joseph era tranquillo riguardo alla lingua.",
+       "key": false,
+       "reason_en": "He was worried about the language.",
+       "evidence": "All'inizio ero preoccupato per la lingua",
+       "id": "CILS-B1C-M3-LET1-08"
+      },
+      {
+       "type": "true_false",
+       "statement": "Gli anziani lo hanno aiutato anche con la pronuncia.",
+       "key": true,
+       "reason_en": "Some elderly people corrected his pronunciation.",
+       "evidence": "qualcuno mi ha anche corretto la pronuncia",
+       "id": "CILS-B1C-M3-LET1-09"
+      },
+      {
+       "type": "true_false",
+       "statement": "Il turno delle emergenze finisce sempre all'una di notte.",
+       "key": false,
+       "reason_en": "Sometimes it finishes later.",
+       "evidence": "a volte finisce più tardi",
+       "id": "CILS-B1C-M3-LET1-10"
+      },
+      {
+       "type": "true_false",
+       "statement": "Tutti i volontari dell'associazione sono italiani.",
+       "key": false,
+       "reason_en": "Volunteers come from fourteen nationalities.",
+       "evidence": "di quattordici nazionalità diverse",
+       "id": "CILS-B1C-M3-LET1-11"
+      },
+      {
+       "type": "true_false",
+       "statement": "Secondo Joseph, per fare il volontario non servono qualità eccezionali.",
+       "key": true,
+       "reason_en": "He says you do not need to be a hero.",
+       "evidence": "non bisogna essere eroi",
+       "id": "CILS-B1C-M3-LET1-12"
+      }
+     ],
+     "instructions": "Leggi il testo e indica se le affermazioni sono vere (V) o false (F)."
+    },
+    "parte2": {
+     "text": "Avviso ai condòmini\nSi comunica che (1) ______ prossima settimana inizieranno i lavori di rifacimento della facciata. Durante i lavori, (2) ______ dureranno circa due mesi, sarà vietato stendere i panni sui balconi che danno sulla strada. Si prega inoltre di non lasciare biciclette o altri oggetti nel cortile, perché gli operai (3) ______ bisogno di spazio per i materiali. Chi ha l'auto in garage potrà usarla normalmente, (4) ______ dalle 13 alle 14, quando arriveranno i camion. Per qualsiasi problema, (5) ______ prega di contattare l'amministratore al numero indicato in bacheca. Ringraziamo tutti per la collaborazione e ci scusiamo (6) ______ il disturbo.\nL'amministratore",
+     "items": [
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Settimana' is feminine singular: 'la prossima settimana'.",
+       "evidence": "prossima settimana inizieranno",
+       "gap": 1,
+       "options": {
+        "a": "le",
+        "b": "il",
+        "c": "la"
+       },
+       "key": "c",
+       "id": "CILS-B1C-M3-LET2-01"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Subject relative referring to 'i lavori': 'che'; 'quali' would need the article.",
+       "evidence": "dureranno circa due mesi",
+       "gap": 2,
+       "options": {
+        "a": "che",
+        "b": "quali",
+        "c": "cui"
+       },
+       "key": "a",
+       "id": "CILS-B1C-M3-LET2-02"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "A finite future verb is needed after causal 'perché' with subject 'gli operai'.",
+       "evidence": "bisogno di spazio per i materiali",
+       "gap": 3,
+       "options": {
+        "a": "avuto",
+        "b": "avranno",
+        "c": "avere"
+       },
+       "key": "b",
+       "id": "CILS-B1C-M3-LET2-03"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Tranne' (except) introduces the exception; 'durante dalle' and 'oltre dalle' are ungrammatical.",
+       "evidence": "quando arriveranno i camion",
+       "gap": 4,
+       "options": {
+        "a": "durante",
+        "b": "tranne",
+        "c": "oltre"
+       },
+       "key": "b",
+       "id": "CILS-B1C-M3-LET2-04"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Impersonal formula of notices: 'si prega di…'.",
+       "evidence": "prega di contattare l'amministratore",
+       "gap": 5,
+       "options": {
+        "a": "ne",
+        "b": "lo",
+        "c": "si"
+       },
+       "key": "c",
+       "id": "CILS-B1C-M3-LET2-05"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Scusarsi per' + the reason.",
+       "evidence": "ci scusiamo",
+       "gap": 6,
+       "options": {
+        "a": "per",
+        "b": "con",
+        "c": "a"
+       },
+       "key": "a",
+       "id": "CILS-B1C-M3-LET2-06"
+      }
+     ],
+     "instructions": "Leggi il testo e scegli, per ogni spazio, la parola corretta (A, B o C)."
+    },
+    "timing_min": 40
+   },
+   "scrittura": {
+    "task": "Un'amica italiana, Francesca, ti ha invitato al suo matrimonio, ma quel giorno non puoi esserci. Scrivile un messaggio: ringraziala per l'invito, spiega perché non puoi andare e proponi un altro modo per festeggiare insieme.",
+    "models": {
+     "just_pass": {
+      "text": "Cara Francesca,\ngrazie mille per l'invito al tuo matrimonio! Sono molto felice per te e per Marco. Purtroppo il 14 giugno non posso venire, perché quel giorno mio fratello arriva dal Pakistan e devo andare a prenderlo all'aeroporto di Milano. Mi dispiace tanto, davvero. Però vorrei festeggiare con voi quando tornate dal viaggio di nozze. Posso invitarvi a cena a casa mia e cucinare i piatti del mio Paese. Che ne dici? Ti auguro una giornata bellissima!\nUn abbraccio forte,\nAisha",
+      "criterion_notes": [
+       "Efficacia comunicativa: thanks, reason and alternative proposal are all clear.",
+       "Morfosintassi: correct; mainly present tense with one conditional ('vorrei').",
+       "Lessico: suitable but basic ('molto felice', 'tanto').",
+       "Ortografia e punteggiatura: correct; warm informal register."
+      ]
+     },
+     "strong": {
+      "text": "Carissima Francesca,\nho appena ricevuto la tua partecipazione e mi sono commossa: sono davvero felice per te e per Marco! Proprio per questo mi dispiace moltissimo doverti dire che il 14 giugno non potrò esserci. Quel giorno, infatti, arriva mio fratello dal Pakistan, dopo quasi tre anni che non ci vediamo, e sono l'unica che può andarlo a prendere a Malpensa. Spero che tu possa capirmi. Vorrei comunque festeggiarvi come meritate: che ne dite se, al ritorno dal viaggio di nozze, vi preparo una cena pakistana a casa mia? Prometto il biryani più buono della città!\nTi abbraccio forte,\nAisha",
+      "criterion_notes": [
+       "Efficacia comunicativa: emotionally appropriate, reason fully justified, concrete and friendly proposal.",
+       "Morfosintassi: 'mi dispiace doverti dire', future 'non potrò', subjunctive 'Spero che tu possa', 'che ne dite se…'.",
+       "Lessico: idiomatic and precise (partecipazione, mi sono commossa, festeggiarvi come meritate).",
+       "Ortografia e punteggiatura: well controlled; register consistently informal and warm."
+      ]
+     }
+    },
+    "timing_min": 40,
+    "word_range": [
+     80,
+     120
+    ],
+    "word_range_status": "AlmiItalian practice guidance — NOT an official figure (official B1 Cittadinanza writing word count UNCONFIRMED)"
+   },
+   "parlato": {
+    "task": "Descrivi la casa e il quartiere dove abiti: com'è la casa, che servizi ci sono vicino, che cosa ti piace del quartiere e che cosa cambieresti. Poi rispondi alle domande dell'esaminatore.",
+    "examiner_questions": [
+     "Conosci i tuoi vicini? Che rapporto hai con loro?",
+     "Preferisci vivere in centro o in periferia? Perché?",
+     "Se fossi il sindaco, che cosa faresti per il tuo quartiere?"
+    ],
+    "models": {
+     "just_pass": {
+      "text": "Abito in un appartamento in periferia, con mia moglie e i miei due figli. La casa ha due camere, una cucina e un piccolo balcone. Non è molto grande, ma è luminosa. Vicino a casa c'è una scuola elementare, un supermercato e una fermata dell'autobus. Mi piace il mio quartiere perché è tranquillo e ci sono molti alberi. Il sabato andiamo al parco con i bambini. Una cosa che non mi piace è che la sera ci sono pochi autobus. Se potessi cambiare qualcosa, metterei più autobus e una piscina comunale. Con i vicini ho un buon rapporto: ci salutiamo sempre.",
+      "criterion_notes": [
+       "Efficacia comunicativa: describes home, services, likes and dislikes, and answers simply.",
+       "Morfosintassi: mostly present; one correct hypothetical ('Se potessi… metterei').",
+       "Lessico: everyday housing vocabulary, some repetition ('ci sono').",
+       "Pronuncia e intonazione (indicative): understandable throughout."
+      ]
+     },
+     "strong": {
+      "text": "Vivo in un quartiere residenziale alla periferia est della città, in un palazzo degli anni Settanta. L'appartamento non è grandissimo, ma è ben organizzato: due camere, una cucina abitabile e un balcone che d'estate diventa la nostra seconda sala da pranzo. Quello che apprezzo di più della zona è che ha tutto a portata di mano: la scuola dei bambini è a cinque minuti a piedi, e nel raggio di poche centinaia di metri ci sono un mercato rionale, una farmacia e un ambulatorio. Inoltre, a differenza del centro, c'è molto verde e i bambini possono giocare all'aperto in sicurezza. Il punto debole, invece, sono i trasporti: dopo le nove di sera gli autobus passano ogni mezz'ora e chi non ha la macchina resta praticamente isolato. Se dipendesse da me, potenzierei proprio le linee serali e trasformerei un vecchio capannone abbandonato in un centro sportivo per i ragazzi, che oggi non hanno molti posti dove incontrarsi.",
+      "criterion_notes": [
+       "Efficacia comunicativa: structured description, balanced evaluation, concrete proposals.",
+       "Morfosintassi: 'a differenza di', 'invece', hypothetical 'Se dipendesse da me, potenzierei… trasformerei'.",
+       "Lessico: precise (cucina abitabile, mercato rionale, a portata di mano, potenziare, capannone).",
+       "Pronuncia e intonazione (indicative): fluent, natural contrastive intonation."
+      ]
+     }
+    },
+    "timing_min": 10,
+    "format_status": "AlmiItalian practice guidance — official B1 Cittadinanza oral task type UNCONFIRMED",
+    "practice_format": "Monologue of about 2–3 minutes on the topic, then 3 follow-up questions from the examiner."
+   }
+  },
+  {
+   "id": "CILS-B1C-M4",
+   "ascolto": {
+    "parte1": {
+     "items": [
+      {
+       "type": "mcq3",
+       "stem": "Che cosa deve portare il cliente in banca?",
+       "reason_en": "To collect the new card he must bring an identity document.",
+       "evidence": "portando un documento d'identità",
+       "audio": {
+        "title": "Messaggio dalla banca",
+        "turns": [
+         {
+          "speaker": "Banca",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Buongiorno, la contattiamo dalla filiale di via Mazzini. La sua nuova carta di debito è pronta. Può ritirarla allo sportello dal lunedì al venerdì, dalle 8:30 alle 13, portando un documento d'identità. Le ricordiamo che la vecchia carta scadrà alla fine del mese."
+         }
+        ]
+       },
+       "options": {
+        "a": "La vecchia carta di debito.",
+        "b": "Una copia del contratto.",
+        "c": "Un documento di riconoscimento."
+       },
+       "key": "c",
+       "id": "CILS-B1C-M4-ASC1-01"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Che cosa deve fare prima di tutto il paziente?",
+       "reason_en": "For the sports certificate he must first have an electrocardiogram.",
+       "evidence": "deve prima fare l'elettrocardiogramma",
+       "audio": {
+        "title": "Dal medico",
+        "turns": [
+         {
+          "speaker": "Paziente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Buongiorno, avrei bisogno del certificato medico per la palestra."
+         },
+         {
+          "speaker": "Segretaria",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Per il certificato sportivo deve prima fare l'elettrocardiogramma. Ha già il risultato?"
+         },
+         {
+          "speaker": "Paziente",
+          "voice": "it-IT-DiegoNeural",
+          "text": "No, non l'ho ancora fatto."
+         },
+         {
+          "speaker": "Segretaria",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Allora prenoti l'esame e, quando ha il risultato, fissiamo un appuntamento con la dottoressa."
+         }
+        ]
+       },
+       "options": {
+        "a": "Un appuntamento con la dottoressa.",
+        "b": "L'iscrizione in palestra.",
+        "c": "Un esame per controllare il cuore."
+       },
+       "key": "c",
+       "id": "CILS-B1C-M4-ASC1-02"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Che cosa cambia per i passeggeri del volo per Palermo?",
+       "reason_en": "Boarding will start ten minutes early.",
+       "evidence": "comincerà con dieci minuti di anticipo",
+       "audio": {
+        "title": "Annuncio in aeroporto",
+        "turns": [
+         {
+          "speaker": "Annuncio",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Attenzione, prego. I passeggeri del volo AZ 1532 per Palermo sono pregati di recarsi all'uscita B12. L'imbarco, previsto per le 14:15, comincerà con dieci minuti di anticipo. Si ricorda che ogni passeggero può portare a bordo un solo bagaglio a mano."
+         }
+        ]
+       },
+       "options": {
+        "a": "Il volo partirà con molto ritardo.",
+        "b": "L'imbarco comincia prima del previsto.",
+        "c": "Si possono portare due bagagli a mano."
+       },
+       "key": "b",
+       "id": "CILS-B1C-M4-ASC1-03"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Perché alla fine Marta e Ivan scelgono l'appartamento?",
+       "reason_en": "Being close to the children's school saves the cost of the bus pass, which convinces Ivan.",
+       "evidence": "è vicino alla scuola dei bambini",
+       "audio": {
+        "title": "In coppia",
+        "turns": [
+         {
+          "speaker": "Marta",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Allora, che ne pensi dell'appartamento di via Leopardi?"
+         },
+         {
+          "speaker": "Ivan",
+          "voice": "it-IT-DiegoNeural",
+          "text": "È luminoso e la cucina è grande, ma l'affitto è un po' alto per noi."
+         },
+         {
+          "speaker": "Marta",
+          "voice": "it-IT-ElsaNeural",
+          "text": "Però è vicino alla scuola dei bambini: risparmieremmo i soldi dell'abbonamento del pullman."
+         },
+         {
+          "speaker": "Ivan",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Hai ragione, non ci avevo pensato. Allora chiamiamo l'agenzia e diciamo di sì."
+         }
+        ]
+       },
+       "options": {
+        "a": "È vicino alla scuola dei figli.",
+        "b": "La cucina è stata appena rifatta.",
+        "c": "L'affitto è più basso del previsto."
+       },
+       "key": "a",
+       "id": "CILS-B1C-M4-ASC1-04"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Chi deve prenotare la visita?",
+       "reason_en": "Entry is free, but groups of more than ten people must book.",
+       "evidence": "per i gruppi di più di dieci persone è necessaria la prenotazione",
+       "audio": {
+        "title": "Informazioni dal Comune",
+        "turns": [
+         {
+          "speaker": "Speaker",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Torna anche quest'anno «Porte aperte», la giornata in cui il Comune accoglie i cittadini per visite guidate. Domenica 12 maggio, dalle dieci alle diciotto, sarà possibile visitare la sala del consiglio comunale e l'archivio storico. L'ingresso è libero, ma per i gruppi di più di dieci persone è necessaria la prenotazione."
+         }
+        ]
+       },
+       "options": {
+        "a": "I gruppi numerosi.",
+        "b": "Tutti i visitatori.",
+        "c": "Chi vuole vedere l'archivio."
+       },
+       "key": "a",
+       "id": "CILS-B1C-M4-ASC1-05"
+      },
+      {
+       "type": "mcq3",
+       "stem": "Perché Kofi rimanda l'esame?",
+       "reason_en": "He has a work training course during the April exam week.",
+       "evidence": "ad aprile ho un corso di aggiornamento per lavoro",
+       "audio": {
+        "title": "Tra amici",
+        "turns": [
+         {
+          "speaker": "Ana",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Kofi, quando hai l'esame di italiano?"
+         },
+         {
+          "speaker": "Kofi",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Avevo scelto la sessione di aprile, ma ho cambiato idea: mi iscrivo a quella di giugno."
+         },
+         {
+          "speaker": "Ana",
+          "voice": "it-IT-IsabellaNeural",
+          "text": "Come mai? Ti sentivi pronto!"
+         },
+         {
+          "speaker": "Kofi",
+          "voice": "it-IT-DiegoNeural",
+          "text": "Sì, ma ad aprile ho un corso di aggiornamento per lavoro, proprio nella settimana dell'esame. Preferisco non fare le due cose insieme."
+         }
+        ]
+       },
+       "options": {
+        "a": "Non si sente ancora abbastanza preparato.",
+        "b": "Ha un impegno di lavoro proprio quella settimana.",
+        "c": "Le iscrizioni per aprile sono già chiuse."
+       },
+       "key": "b",
+       "id": "CILS-B1C-M4-ASC1-06"
+      }
+     ],
+     "instructions": "Ascolterai sei brevi testi. Ogni testo sarà ripetuto due volte. Per ogni testo scegli la risposta corretta (A, B o C)."
+    },
+    "parte2": {
+     "audio": {
+      "title": "Intervista radiofonica: storie di lavoro",
+      "turns": [
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Buongiorno, oggi a «Storie di lavoro» c'è Grace Adeyemi, operatrice socio-sanitaria in una residenza per anziani. Grace, da quanto tempo fa questo lavoro?"
+       },
+       {
+        "speaker": "Grace",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Da sei anni. Prima, per quattro anni, ho lavorato come assistente familiare: vivevo in casa di una signora di novant'anni e la aiutavo in tutto."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Com'è stato quel periodo?"
+       },
+       {
+        "speaker": "Grace",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Bello e difficile. La signora era molto affettuosa, ma io lavoravo quasi giorno e notte e avevo liberi solo il giovedì pomeriggio e la domenica. Non avevo tempo per studiare né per vedere gli amici."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Poi che cosa è cambiato?"
+       },
+       {
+        "speaker": "Grace",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Quando la signora è mancata, sua figlia mi ha consigliato di fare il corso per operatrice socio-sanitaria. Mi ha anche prestato i soldi per l'iscrizione, che poi le ho restituito."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Com'era il corso?"
+       },
+       {
+        "speaker": "Grace",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Durava un anno, con mille ore tra lezioni e tirocinio. La parte più dura per me è stata l'anatomia, con tutti quei nomi difficili. Studiavo la sera, con il vocabolario sempre aperto."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "E adesso come si trova?"
+       },
+       {
+        "speaker": "Grace",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Molto meglio. Lavoro a turni, ma ho un contratto regolare e i giorni liberi sono fissi. Nella residenza siamo una squadra: infermieri, fisioterapisti, educatori. Non sono più sola a decidere tutto."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Che cosa le piace di più?"
+       },
+       {
+        "speaker": "Grace",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Il rapporto con gli ospiti. Molti non ricevono visite, quindi per loro siamo un po' come una famiglia. Il pomeriggio, quando c'è tempo, ascolto le loro storie: ho imparato più storia italiana da loro che dai libri."
+       },
+       {
+        "speaker": "Intervistatore",
+        "voice": "it-IT-DiegoNeural",
+        "text": "Progetti per il futuro?"
+       },
+       {
+        "speaker": "Grace",
+        "voice": "it-IT-ElsaNeural",
+        "text": "Vorrei diventare infermiera. L'anno prossimo provo il test di ammissione all'università."
+       }
+      ]
+     },
+     "items": [
+      {
+       "type": "true_false",
+       "statement": "Grace lavora in una residenza per anziani.",
+       "key": true,
+       "reason_en": "She is introduced as a care worker in a residence for the elderly.",
+       "evidence": "operatrice socio-sanitaria in una residenza per anziani",
+       "id": "CILS-B1C-M4-ASC2-01"
+      },
+      {
+       "type": "true_false",
+       "statement": "Grace fa questo lavoro da quattro anni.",
+       "key": false,
+       "reason_en": "She has done it for six years.",
+       "evidence": "Da sei anni.",
+       "id": "CILS-B1C-M4-ASC2-02"
+      },
+      {
+       "type": "true_false",
+       "statement": "Come assistente familiare, Grace abitava con la persona che assisteva.",
+       "key": true,
+       "reason_en": "She lived in the lady's home.",
+       "evidence": "vivevo in casa di una signora di novant'anni",
+       "id": "CILS-B1C-M4-ASC2-03"
+      },
+      {
+       "type": "true_false",
+       "statement": "In quel periodo Grace aveva molto tempo libero.",
+       "key": false,
+       "reason_en": "She had no time to study or see friends.",
+       "evidence": "Non avevo tempo per studiare né per vedere gli amici",
+       "id": "CILS-B1C-M4-ASC2-04"
+      },
+      {
+       "type": "true_false",
+       "statement": "È stata la figlia della signora a suggerirle il corso.",
+       "key": true,
+       "reason_en": "The daughter advised her to take the course.",
+       "evidence": "sua figlia mi ha consigliato di fare il corso",
+       "id": "CILS-B1C-M4-ASC2-05"
+      },
+      {
+       "type": "true_false",
+       "statement": "La figlia della signora le ha regalato i soldi per il corso.",
+       "key": false,
+       "reason_en": "The money was a loan that Grace paid back.",
+       "evidence": "che poi le ho restituito",
+       "id": "CILS-B1C-M4-ASC2-06"
+      },
+      {
+       "type": "true_false",
+       "statement": "Il corso comprendeva anche un tirocinio.",
+       "key": true,
+       "reason_en": "It combined lessons and a traineeship.",
+       "evidence": "mille ore tra lezioni e tirocinio",
+       "id": "CILS-B1C-M4-ASC2-07"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per Grace la materia più facile è stata l'anatomia.",
+       "key": false,
+       "reason_en": "Anatomy was the hardest part.",
+       "evidence": "La parte più dura per me è stata l'anatomia",
+       "id": "CILS-B1C-M4-ASC2-08"
+      },
+      {
+       "type": "true_false",
+       "statement": "Oggi Grace ha giorni liberi fissi.",
+       "key": true,
+       "reason_en": "Her days off are now fixed.",
+       "evidence": "i giorni liberi sono fissi",
+       "id": "CILS-B1C-M4-ASC2-09"
+      },
+      {
+       "type": "true_false",
+       "statement": "Nella residenza Grace lavora da sola.",
+       "key": false,
+       "reason_en": "She works in a team.",
+       "evidence": "Nella residenza siamo una squadra",
+       "id": "CILS-B1C-M4-ASC2-10"
+      },
+      {
+       "type": "true_false",
+       "statement": "Grace ha imparato molto sulla storia italiana dagli ospiti.",
+       "key": true,
+       "reason_en": "She learned more Italian history from them than from books.",
+       "evidence": "ho imparato più storia italiana da loro che dai libri",
+       "id": "CILS-B1C-M4-ASC2-11"
+      },
+      {
+       "type": "true_false",
+       "statement": "Grace si è già iscritta a infermieristica.",
+       "key": false,
+       "reason_en": "She will only take the admission test next year.",
+       "evidence": "L'anno prossimo provo il test di ammissione",
+       "id": "CILS-B1C-M4-ASC2-12"
+      }
+     ],
+     "instructions": "Ascolterai un'intervista. Il testo sarà ripetuto due volte. Indica se le affermazioni sono vere (V) o false (F)."
+    },
+    "timing_min": 30
+   },
+   "lettura": {
+    "parte1": {
+     "title": "La banca dove si deposita il tempo",
+     "text": "Nel quartiere San Lorenzo esiste una banca un po' speciale: non ci sono soldi, sportelli o interessi, ma solo ore. È la «Banca del tempo», nata tre anni fa da un'idea di Rosa Cattaneo, ex maestra elementare, e oggi frequentata da più di trecento persone.\nIl funzionamento è semplice. Ogni iscritto mette a disposizione le proprie capacità: c'è chi ripara biciclette, chi aiuta i ragazzi a fare i compiti, chi accompagna gli anziani a fare la spesa, chi insegna a cucinare o a usare il computer. Per ogni ora di servizio offerta si riceve un'ora di credito, che si può «spendere» chiedendo un servizio a un altro iscritto. Un'ora di lezione di inglese vale quanto un'ora di giardinaggio: tutte le attività hanno lo stesso valore.\nL'iscrizione costa cinque euro all'anno e serve a coprire l'assicurazione. Non è possibile pagare in denaro un servizio, né ricevere soldi per un lavoro svolto: chi lo fa viene escluso dall'associazione. Per evitare abusi, inoltre, nessuno può accumulare più di trenta ore di debito.\nTra gli iscritti più attivi c'è Mehmet, arrivato dalla Turchia quattro anni fa. Di professione fa l'elettricista e ha già offerto più di cento ore di lavoro. «All'inizio lo facevo per conoscere gente», spiega. «Poi ho capito che mi serviva anche per l'italiano: parlando con le signore del quartiere ho imparato più parole che in un anno di corso.» In cambio, una pensionata lo ha aiutato a compilare i moduli per il riconoscimento del suo diploma.\nLe richieste più frequenti riguardano piccole riparazioni domestiche e l'assistenza informatica, mentre è più difficile trovare persone disposte a fare da babysitter la sera. Per questo la Banca del tempo ha lanciato un appello rivolto soprattutto agli studenti universitari.\nGli incontri si tengono ogni primo lunedì del mese nella sala del centro civico. Chi vuole iscriversi può presentarsi direttamente lì, senza appuntamento.",
+     "items": [
+      {
+       "type": "true_false",
+       "statement": "Nella Banca del tempo si scambiano ore invece di soldi.",
+       "key": true,
+       "reason_en": "There is no money, only hours.",
+       "evidence": "non ci sono soldi, sportelli o interessi, ma solo ore",
+       "id": "CILS-B1C-M4-LET1-01"
+      },
+      {
+       "type": "true_false",
+       "statement": "L'idea della Banca del tempo è venuta a un'insegnante.",
+       "key": true,
+       "reason_en": "Its founder is a former primary-school teacher.",
+       "evidence": "Rosa Cattaneo, ex maestra elementare",
+       "id": "CILS-B1C-M4-LET1-02"
+      },
+      {
+       "type": "true_false",
+       "statement": "Un'ora di lezione di inglese vale più di un'ora di giardinaggio.",
+       "key": false,
+       "reason_en": "All activities have the same value.",
+       "evidence": "vale quanto un'ora di giardinaggio",
+       "id": "CILS-B1C-M4-LET1-03"
+      },
+      {
+       "type": "true_false",
+       "statement": "L'iscrizione è gratuita.",
+       "key": false,
+       "reason_en": "It costs five euros a year.",
+       "evidence": "L'iscrizione costa cinque euro all'anno",
+       "id": "CILS-B1C-M4-LET1-04"
+      },
+      {
+       "type": "true_false",
+       "statement": "Un servizio si può pagare in contanti, se tutti e due sono d'accordo.",
+       "key": false,
+       "reason_en": "Paying money for a service is never allowed.",
+       "evidence": "Non è possibile pagare in denaro un servizio",
+       "id": "CILS-B1C-M4-LET1-05"
+      },
+      {
+       "type": "true_false",
+       "statement": "Un iscritto non può avere più di trenta ore di debito.",
+       "key": true,
+       "reason_en": "Debt is capped at thirty hours.",
+       "evidence": "nessuno può accumulare più di trenta ore di debito",
+       "id": "CILS-B1C-M4-LET1-06"
+      },
+      {
+       "type": "true_false",
+       "statement": "Mehmet ha offerto più di cento ore di lavoro.",
+       "key": true,
+       "reason_en": "He has already given over a hundred hours.",
+       "evidence": "ha già offerto più di cento ore",
+       "id": "CILS-B1C-M4-LET1-07"
+      },
+      {
+       "type": "true_false",
+       "statement": "Mehmet si è iscritto soprattutto per guadagnare qualcosa.",
+       "key": false,
+       "reason_en": "At first he joined to meet people.",
+       "evidence": "All'inizio lo facevo per conoscere gente",
+       "id": "CILS-B1C-M4-LET1-08"
+      },
+      {
+       "type": "true_false",
+       "statement": "Secondo Mehmet, la Banca del tempo lo ha aiutato a migliorare l'italiano.",
+       "key": true,
+       "reason_en": "He learned more words than in a year of classes.",
+       "evidence": "ho imparato più parole che in un anno di corso",
+       "id": "CILS-B1C-M4-LET1-09"
+      },
+      {
+       "type": "true_false",
+       "statement": "È facile trovare chi fa da babysitter la sera.",
+       "key": false,
+       "reason_en": "Evening babysitters are harder to find.",
+       "evidence": "è più difficile trovare persone disposte a fare da babysitter la sera",
+       "id": "CILS-B1C-M4-LET1-10"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per fare da babysitter si cercano soprattutto pensionati.",
+       "key": false,
+       "reason_en": "The appeal targets university students.",
+       "evidence": "un appello rivolto soprattutto agli studenti universitari",
+       "id": "CILS-B1C-M4-LET1-11"
+      },
+      {
+       "type": "true_false",
+       "statement": "Per iscriversi non serve prendere appuntamento.",
+       "key": true,
+       "reason_en": "You can just turn up at the meeting.",
+       "evidence": "senza appuntamento",
+       "id": "CILS-B1C-M4-LET1-12"
+      }
+     ],
+     "instructions": "Leggi il testo e indica se le affermazioni sono vere (V) o false (F)."
+    },
+    "parte2": {
+     "text": "Il mio primo inverno in Italia non lo dimenticherò mai. Ero arrivato a Milano a novembre, (1) ______ una valigia piena di magliette e un solo maglione. Il primo giorno di neve sono uscito (2) ______ giacca, perché pensavo che bastasse un ombrello! Una signora alla fermata dell'autobus mi ha guardato e mi ha detto: «Ragazzo, così ti (3) ______!». Il giorno dopo mi ha portato un cappotto di suo figlio, che ormai non lo usava più. Da allora siamo diventati amici: ogni domenica pranzo da lei e lei mi corregge l'italiano. Se non l'(4) ______ incontrata, forse sarei tornato a casa dopo pochi mesi. Adesso abito qui da cinque anni e (5) ______ inverno non mi fa più paura. Anzi, quando vedo un ragazzo appena arrivato, (6) ______ racconto sempre la mia storia.",
+     "items": [
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Con' expresses what he arrived carrying.",
+       "evidence": "una valigia piena di magliette",
+       "gap": 1,
+       "options": {
+        "a": "per",
+        "b": "con",
+        "c": "da"
+       },
+       "key": "b",
+       "id": "CILS-B1C-M4-LET2-01"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "He went out without a jacket, thinking an umbrella was enough.",
+       "evidence": "perché pensavo che bastasse un ombrello",
+       "gap": 2,
+       "options": {
+        "a": "sotto",
+        "b": "dentro",
+        "c": "senza"
+       },
+       "key": "c",
+       "id": "CILS-B1C-M4-LET2-02"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "A finite present verb is needed: 'così ti ammali' (you'll get ill).",
+       "evidence": "Ragazzo, così ti",
+       "gap": 3,
+       "options": {
+        "a": "ammali",
+        "b": "ammalare",
+        "c": "ammalato"
+       },
+       "key": "a",
+       "id": "CILS-B1C-M4-LET2-03"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Past unreal condition: 'Se non l'avessi incontrata, … sarei tornato'.",
+       "evidence": "forse sarei tornato a casa",
+       "gap": 4,
+       "options": {
+        "a": "avrei",
+        "b": "abbia",
+        "c": "avessi"
+       },
+       "key": "c",
+       "id": "CILS-B1C-M4-LET2-04"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "'Inverno' starts with a vowel: definite article 'l''.",
+       "evidence": "inverno non mi fa più paura",
+       "gap": 5,
+       "options": {
+        "a": "il",
+        "b": "l'",
+        "c": "lo"
+       },
+       "key": "b",
+       "id": "CILS-B1C-M4-LET2-05"
+      },
+      {
+       "type": "mcq3",
+       "stem": null,
+       "reason_en": "Indirect object (to him): 'gli racconto'.",
+       "evidence": "racconto sempre la mia storia",
+       "gap": 6,
+       "options": {
+        "a": "gli",
+        "b": "lo",
+        "c": "la"
+       },
+       "key": "a",
+       "id": "CILS-B1C-M4-LET2-06"
+      }
+     ],
+     "instructions": "Leggi il testo e scegli, per ogni spazio, la parola corretta (A, B o C)."
+    },
+    "timing_min": 40
+   },
+   "scrittura": {
+    "task": "Il tuo Comune cerca volontari per la festa di quartiere di settembre. Scrivi una mail all'Ufficio Cultura: presentati, spiega perché vuoi partecipare, che cosa sai fare e in quali giorni sei disponibile.",
+    "models": {
+     "just_pass": {
+      "text": "Gentile Ufficio Cultura,\nmi chiamo Pedro Alves, ho trentadue anni e abito in via Manzoni da quattro anni. Ho letto l'annuncio sul sito del Comune e vorrei partecipare come volontario alla festa di quartiere. Mi piace stare con le persone e voglio conoscere meglio i miei vicini. So cucinare bene, perché lavoro in un ristorante, e posso aiutare anche a montare i tavoli. Sono libero il sabato e la domenica tutto il giorno. Aspetto una vostra risposta.\nCordiali saluti,\nPedro Alves",
+      "criterion_notes": [
+       "Efficacia comunicativa: self-introduction, motivation, skills and availability are all present.",
+       "Adeguatezza: formal opening and closing; 'vostra' used correctly for an office.",
+       "Morfosintassi: accurate, mostly simple sentences in the present.",
+       "Lessico: adequate and clear, limited range."
+      ]
+     },
+     "strong": {
+      "text": "Gentile Ufficio Cultura,\nsono Pedro Alves, abito in via Manzoni da quattro anni e ho letto con piacere il vostro annuncio sul sito del Comune. Vorrei offrire la mia disponibilità come volontario per la festa di quartiere: credo che iniziative come questa siano il modo migliore per far incontrare persone che vivono a pochi metri di distanza e che, spesso, non si conoscono affatto. Lavoro come cuoco in un ristorante, quindi potrei dare una mano allo stand gastronomico, ma sono disposto anche ad allestire gli spazi o ad accogliere il pubblico. Sono disponibile entrambi i giorni del fine settimana.\nCordiali saluti,\nPedro Alves",
+      "criterion_notes": [
+       "Efficacia comunicativa: motivation argued, skills linked to concrete roles, availability stated.",
+       "Adeguatezza: polished formal register ('offrire la mia disponibilità', 'sono disposto a').",
+       "Morfosintassi: subjunctive after 'credo che', conditional 'potrei', relative clauses.",
+       "Lessico: precise (stand gastronomico, allestire, accogliere il pubblico)."
+      ]
+     }
+    },
+    "timing_min": 40,
+    "word_range": [
+     80,
+     120
+    ],
+    "word_range_status": "AlmiItalian practice guidance — NOT an official figure (official B1 Cittadinanza writing word count UNCONFIRMED)"
+   },
+   "parlato": {
+    "task": "Racconta come stai imparando l'italiano: quando hai cominciato, che cosa fai per migliorare, quali difficoltà hai incontrato e quali consigli daresti a chi comincia. Poi rispondi alle domande dell'esaminatore.",
+    "examiner_questions": [
+     "Qual è stata la situazione più difficile, dal punto di vista della lingua, da quando vivi in Italia?",
+     "Guardi la televisione o leggi in italiano?",
+     "Perché per te è importante superare questo esame?"
+    ],
+    "models": {
+     "just_pass": {
+      "text": "Ho cominciato a studiare l'italiano tre anni fa, quando sono arrivato in Italia. All'inizio ho frequentato un corso gratuito la sera, due volte alla settimana. Adesso studio da solo con un'app e guardo i telegiornali. Parlo italiano tutti i giorni al lavoro, con i colleghi. La cosa più difficile per me è la grammatica, soprattutto i verbi al passato. Anche scrivere è difficile, perché non scrivo mai. Un giorno al medico non ho capito bene le istruzioni per le medicine e ho chiesto aiuto a un'amica. A chi comincia consiglio di parlare tanto, anche con errori, e di non avere paura.",
+      "criterion_notes": [
+       "Efficacia comunicativa: covers start, methods, difficulties and advice in a clear order.",
+       "Morfosintassi: alternates present and passato prossimo correctly; few connectors.",
+       "Lessico: sufficient; general words ('cosa', 'difficile' repeated).",
+       "Pronuncia e intonazione (indicative): comprehensible with some hesitation."
+      ]
+     },
+     "strong": {
+      "text": "Ho cominciato a studiare l'italiano sul serio tre anni fa, appena arrivato, frequentando un corso serale gratuito in una scuola per adulti. All'inizio è stato piuttosto frustrante: capivo l'insegnante, ma appena uscivo dalla classe la gente parlava così in fretta che mi sentivo perso. Col tempo ho capito che la classe non bastava, così ho cominciato a cercare occasioni per usare la lingua: guardo i telegiornali con i sottotitoli, ascolto podcast mentre vado al lavoro e, soprattutto, non ho più paura di chiedere ai colleghi di ripetere. La difficoltà più grande, per me, resta l'uso dei tempi del passato, cioè quando usare l'imperfetto e quando il passato prossimo. A chi comincia darei due consigli: primo, parlare il più possibile, anche sbagliando, perché gli errori sono il prezzo da pagare per migliorare; secondo, scegliere materiali che piacciono davvero, perché solo così si riesce a studiare con costanza.",
+      "criterion_notes": [
+       "Efficacia comunicativa: well-developed narrative with reflection and two clearly signposted pieces of advice.",
+       "Morfosintassi: gerund 'frequentando', imperfect vs passato prossimo, 'così… che', conditional 'darei'.",
+       "Lessico: varied and accurate (frustrante, con costanza, il prezzo da pagare).",
+       "Pronuncia e intonazione (indicative): fluent, with enumerating intonation on 'primo… secondo'."
+      ]
+     }
+    },
+    "timing_min": 10,
+    "format_status": "AlmiItalian practice guidance — official B1 Cittadinanza oral task type UNCONFIRMED",
+    "practice_format": "Monologue of about 2–3 minutes on the topic, then 3 follow-up questions from the examiner."
+   }
+  }
+ ]
+}

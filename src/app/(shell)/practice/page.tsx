@@ -6,6 +6,7 @@ import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { TRACKS, sectionCount } from "@/lib/practice";
 import { canonical } from "@/lib/site";
 import { LEVELS, levelOverview, SCORE_LABEL } from "@/lib/cils-v1/content";
+import { p26Counts } from "@/lib/pack2026/content";
 
 export const metadata: Metadata = {
   title: "Practice — AlmiItalian",
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
 
 export default async function Page() {
   const user = await getCurrentUser();
+  const p26 = p26Counts();
   // The founder gate that used to sit here (`if (user && !hasPaidAccess(user))
   // redirect("/account")`) is GONE: it sent every signed-in non-subscriber away from the
   // picker, which is what made the free tier described in lib/access.ts unreachable. The
@@ -39,7 +41,7 @@ export default async function Page() {
       <p className="mt-4 text-almi-text">
         CILS and CELI are scored differently, so we keep them apart — pick the exam you&apos;re actually sitting. Ascolto,
         Lettura and Analisi are auto-marked on each engine&apos;s own scale. Produzione scritta and orale give you the task
-        and that exam&apos;s official-style criteria to work against — they are not auto-marked.
+        and the criteria that exam publishes to work against — they are not auto-marked; optional AI feedback is an estimate.
       </p>
       {banner && <p className="mt-4 rounded-xl border border-almi-line bg-almi-bg-peach/40 px-4 py-2 text-sm text-almi-text">{banner}</p>}
       {user && level !== "PAID" && <div className="mt-3"><FreeTimeBanner user={user} /></div>}
@@ -68,6 +70,25 @@ export default async function Page() {
             </div>
           </div>
         ))}
+      </div>
+
+      {/* RR-490: full citizenship B1 mocks (src/lib/pack2026). Counts come from the same bundle the mocks are served from. */}
+      <div className="mt-10 rounded-2xl border-2 border-almi-coral bg-almi-paper p-5">
+        <h2 className="text-xl font-semibold text-almi-ink">Citizenship B1: full timed mocks</h2>
+        <p className="mt-2 text-sm text-almi-text">
+          Original mocks in each exam&apos;s own shape, every section timed, scored on that exam&apos;s own scale as an estimate, with a &ldquo;which part to work on&rdquo; screen.{" "}
+          <Link href="/citizenship-b1" className="text-almi-link underline">What the Ministry asks for</Link>
+        </p>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          <Link href="/practice/mocks/cils-b1-cittadinanza" className="rounded-xl border border-almi-line p-4 hover:border-almi-coral">
+            <span className="font-semibold text-almi-ink">CILS B1 Cittadinanza</span>
+            <span className="mt-1 block text-sm text-almi-text">{p26.cils.mocks} mocks · {p26.cils.items} auto-marked questions · {p26.cils.writing} writing + {p26.cils.speaking} speaking tasks</span>
+          </Link>
+          <Link href="/practice/mocks/celi-2-i-cittadinanza" className="rounded-xl border border-almi-line p-4 hover:border-almi-coral">
+            <span className="font-semibold text-almi-ink">CELI 2 i Cittadinanza</span>
+            <span className="mt-1 block text-sm text-almi-text">{p26.celi.mocks} mocks · {p26.celi.items} auto-marked questions · {p26.celi.writing} writing + {p26.celi.speaking} speaking tasks</span>
+          </Link>
+        </div>
       </div>
 
       {/* RR-427 / RR-460: CILS practice tests (listening, reading, structures), 5 per level (src/lib/cils-v1). A list of levels and counts only. */}

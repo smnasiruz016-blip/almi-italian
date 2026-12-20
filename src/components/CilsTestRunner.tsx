@@ -34,6 +34,8 @@ import {
 } from "@/lib/cils-v1/clock";
 import { RevealAfterSubmit } from "@/components/RevealAfterSubmit";
 import { AudioPlay } from "@/components/PracticeRunner";
+import { wordCount } from "@/lib/text/word-count";
+import { WritingFeedback } from "@/components/P26Tasks";
 
 const LETTERS = "abcdefghijklmnopqrstuvwxyz";
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
@@ -66,6 +68,9 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
       return nextAnswers;
     });
   const answered = Object.values(answers).filter((v) => v.trim()).length;
+  // RR-490: pack2026 sections can hold free writing answers (kind W) that are not keyed.
+  const itemCount = section.parts.reduce((n, p) => n + p.items.length, 0);
+  const endpoint = section.endpoint ?? "/api/it/cils-v1/submit";
 
   const submit = useCallback(async (given: Record<string, string>) => {
     if (sent.current) return;
@@ -73,7 +78,7 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
     setBusy(true);
     setError(null);
     try {
-      const r = await fetch("/api/it/cils-v1/submit", {
+      const r = await fetch(endpoint, {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ level: section.levelSlug, test: section.test, section: section.slug, answers: given }),
@@ -85,6 +90,10 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
       } else {
         setResult(j as SectionResult & { saved?: boolean });
         try { localStorage.removeItem(key); } catch { /* storage unavailable */ }
+        // RR-490: the mock overview reads this to build its "which part to retake" screen.
+        if (section.exam && (j as SectionResult).points) {
+          try { localStorage.setItem(`p26res:${section.levelSlug}:${section.test}:${section.slug}`, JSON.stringify({ ...(j as SectionResult).points, rightByPart: (j as { rightByPart?: unknown }).rightByPart ?? null, at: Date.now() })); } catch { /* storage unavailable */ }
+        }
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     } catch {
@@ -93,7 +102,7 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
     } finally {
       setBusy(false);
     }
-  }, [key, section.levelSlug, section.test, section.slug]);
+  }, [endpoint, key, section.exam, section.levelSlug, section.test, section.slug]);
 
   // Start a new clock for this section (first visit, or "Start this section again").
   const startFresh = useCallback(() => {
@@ -154,7 +163,7 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
           {done ? "Section closed" : phase === null ? "Loading the clock…" : `Time left ${fmt(left)}`}
         </span>
         <span className="text-almi-text-muted">
-          {section.minutes} min · {answered}/{section.total} answered
+          {section.minutes} min · {answered}/{itemCount} answered
         </span>
       </div>
 
@@ -168,7 +177,7 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
         <div className="rounded-2xl border-2 border-almi-coral bg-almi-paper p-5" role="alert">
           <p className="font-semibold text-almi-ink">{AWAY_COPY}.</p>
           <p className="mt-1 text-sm text-almi-text">
-            You answered {answered} of {section.total} questions before the time ran out. Nothing has been submitted.
+            You answered {answered} of {itemCount} questions before the time ran out. Nothing has been submitted.
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <button
@@ -194,11 +203,23 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
       {result && (
         <div className="rounded-2xl border-2 border-almi-coral bg-almi-paper p-5" role="status">
           <p className="text-xs font-semibold uppercase tracking-widest text-almi-coral-text">{result.label}</p>
-          <p className="mt-2 text-3xl font-bold text-almi-ink">
-            {result.score} / {result.total}
-          </p>
+          {result.total > 0 && (
+            <p className="mt-2 text-3xl font-bold text-almi-ink">
+              {result.score} / {result.total}
+            </p>
+          )}
+          {result.points && (
+            <p className="mt-1 text-lg font-semibold text-almi-ink">
+              {result.points.value} / {result.points.max} points <span className="text-sm font-normal text-almi-text">· {result.points.label}</span>
+            </p>
+          )}
+          {result.written && (
+            <p className="mt-2 text-sm text-almi-text">
+              Writing: {Object.values(result.written).map((w) => `${w.words} words (${w.range[0]}–${w.range[1]}${w.inRange ? ", inside the range" : ", outside the range"})`).join(" · ")}. Not auto-marked: open the models below each task.
+            </p>
+          )}
           <p className="mt-2 text-sm text-almi-text">{result.note}</p>
-          <p className="mt-1 text-sm text-almi-text">Practice score only: the official CILS result comes only from the Università per Stranieri di Siena.</p>
+          <p className="mt-1 text-sm text-almi-text">{section.officialNote ?? "Practice score only: the official CILS result comes only from the Università per Stranieri di Siena."}</p>
           {result.saved === false && (
             <p className="mt-1 text-sm text-almi-text-muted">This result could not be saved to your account; your marks are shown here.</p>
           )}
@@ -235,7 +256,7 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
           >
             {busy ? "Marking…" : "Submit section"}
           </button>
-          <span className="text-sm text-almi-text-muted">{section.total - answered} not answered yet</span>
+          <span className="text-sm text-almi-text-muted">{Math.max(0, itemCount - answered)} not answered yet</span>
         </div>
       )}
       {timeUp && error && !done && (
@@ -256,7 +277,7 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
     part: ServedPart; partIndex: number; isListening: boolean; done: boolean;
     answers: Record<string, string>; set: (id: string, v: string) => void; result: SectionResult | null;
   }) {
-    const used = useMemo(() => new Set(part.items.filter((i) => i.kind === "S").map((i) => answers[i.id]).filter(Boolean)), [part, answers]);
+    const used = useMemo(() => new Set(part.repeatLetters ? [] : part.items.filter((i) => i.kind === "S").map((i) => answers[i.id]).filter(Boolean)), [part, answers]);
     const transcripts = result?.transcripts?.[partIndex];
     return (
       <section className="rounded-2xl border border-almi-line bg-almi-paper p-5">
@@ -270,7 +291,7 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
               // The section bank's two-play player (no scrubbing, no caption track: the caption
               // would be the answer — see the note in PracticeRunner). The script is revealed
               // below after submission.
-              <div className="mt-2"><AudioPlay url={x.audio?.url} title={x.title} /></div>
+              <div className="mt-2"><AudioPlay url={x.audio?.url} title={x.title} plays={part.plays} /></div>
             ) : (
               <p className="mt-2 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{x.body}</p>
             )}
@@ -295,7 +316,7 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
         <ol className="mt-4 space-y-4">
           {part.items.map((it) => (
             <li key={it.id}>
-              <ItemView item={it} part={part} value={answers[it.id] ?? ""} onChange={(v) => set(it.id, v)} used={used} result={result} done={done} />
+              <ItemView item={it} part={part} value={answers[it.id] ?? ""} onChange={(v) => set(it.id, v)} used={used} result={result} done={done} plays={part.plays} />
             </li>
           ))}
         </ol>
@@ -303,13 +324,15 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
     );
   }
 
-  function ItemView({ item, part, value, onChange, used, result, done }: {
-    item: ServedItem; part: ServedPart; value: string; onChange: (v: string) => void; used: Set<string>; result: SectionResult | null; done: boolean;
+  function ItemView({ item, part, value, onChange, used, result, done, plays }: {
+    item: ServedItem; part: ServedPart; value: string; onChange: (v: string) => void; used: Set<string>; result: SectionResult | null; done: boolean; plays?: number;
   }) {
     const m = result?.items[item.id];
     const mark = m ? (m.correct ? "✓" : "✗") : null;
+    if (item.kind === "W") return <WritingItem item={item} value={value} onChange={onChange} done={done} result={result} />;
     return (
       <div>
+        {item.audioTitle !== undefined && <AudioPlay url={item.audio?.url} title={item.audioTitle} plays={plays} />}
         <p className="text-sm font-medium text-almi-ink">
           {mark && <span aria-label={m!.correct ? "correct" : "wrong"} className="mr-2">{mark}</span>}
           {item.stem}
@@ -381,6 +404,45 @@ export function CilsTestRunner({ section, next = null }: { section: ServedSectio
             {`${m.duplicate ? "This letter was used for more than one position, so it scores 0 here.\n" : ""}Answer: ${m.answer}${m.alsoAccepted?.length ? `\nAlso accepted: ${m.alsoAccepted.join(" · ")}` : ""}${m.given ? `\nYour answer: ${m.given}` : "\nNo answer given."}\n${m.why}`}
           </RevealAfterSubmit>
         )}
+        {m?.transcript && (
+          <RevealAfterSubmit submitted={done} label="Show the transcript">
+            {m.transcript}
+          </RevealAfterSubmit>
+        )}
+      </div>
+    );
+  }
+
+  // RR-490 · a free writing answer inside a timed section. The draft is part of `answers`, so it is
+  // saved with the deadline on every keystroke and survives a reload. Live counter: a word must
+  // contain a letter or a digit (@/lib/text/word-count, the product's one counter).
+  function WritingItem({ item, value, onChange, done, result }: {
+    item: ServedItem; value: string; onChange: (v: string) => void; done: boolean; result: SectionResult | null;
+  }) {
+    const wc = wordCount(value);
+    const [lo, hi] = item.words ?? [0, 0];
+    const w = result?.written?.[item.id];
+    return (
+      <div>
+        <p className="whitespace-pre-line text-sm font-medium text-almi-ink">{item.stem}</p>
+        <textarea
+          value={value}
+          disabled={done}
+          onChange={(e) => onChange(e.target.value)}
+          rows={hi > 40 ? 8 : 2}
+          maxLength={6000}
+          aria-label={`Your answer: ${item.stem.slice(0, 60)}`}
+          className="mt-2 w-full rounded-lg border border-almi-line bg-almi-paper px-3 py-2 text-sm text-almi-ink"
+        />
+        <p className={`mt-1 text-xs ${wc > 0 && (wc < lo || wc > hi) ? "font-semibold text-almi-coral-text" : "text-almi-text-muted"}`} aria-live="polite">
+          {wc} {wc === 1 ? "word" : "words"} · task range {lo}–{hi}
+        </p>
+        {w && (
+          <RevealAfterSubmit submitted={done} label="Model answers and notes">
+            {`Your text: ${w.words} words (${w.inRange ? "inside" : "outside"} ${w.range[0]}–${w.range[1]}).\n\n${w.models.map((x) => `${x.label}\n${x.text}`).join("\n\n")}${w.notes.length ? `\n\nNotes\n${w.notes.join("\n")}` : ""}\n\nThese are example answers, not a mark.`}
+          </RevealAfterSubmit>
+        )}
+        {done && value.trim() && <WritingFeedback taskId={item.id} text={value} />}
       </div>
     );
   }

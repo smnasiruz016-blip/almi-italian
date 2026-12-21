@@ -19,7 +19,7 @@ import { displayAnswer, duplicateLetters, jChoices, markOne } from "@/lib/cils-v
 import type { MarkedItem, SectionKey, SectionResult, ServedPart, ServedSection } from "@/lib/cils-v1/types";
 
 /** md5 of src/data/cils-v1/content-v1.json as delivered by the content pass (1 Dec 2026). */
-export const CONTENT_MD5 = "0e9ce597e377d34f49b6b9e6e96036f7";
+export const CONTENT_MD5 = "c10c1caf817ed42b7e3708387a5ef2a4"; // RR-495: 8 accept forms, 7 explanations, 1 distractor, 1 sentence (full re-solve of ana P2/P3)
 
 type RawSection = { title: string; section: string; words: number; teile: RawPart[] };
 type RawPackEntry = {

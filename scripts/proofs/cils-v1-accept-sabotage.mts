@@ -30,7 +30,7 @@ try {
   writeFileSync(broken, JSON.stringify(pack, null, 1));
   const r1 = gate(broken);
   const out1 = `${r1.stdout}${r1.stderr}`;
-  const redD = /D\. 1415 accept forms, pinned 1416/.test(out1);
+  const redD = /D\. 1423 accept forms, pinned 1424/.test(out1);
   const redA = /A\. md5 .* pinned/.test(out1);
   const scoresNow = markOne(item, "fra").correct;
   console.log(`1. one accept form removed ("fra"): gate exit ${r1.status}; accept-count RED ${redD}; md5 RED ${redA}; "fra" now scores ${scoresNow ? 1 : 0}`);

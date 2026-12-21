@@ -36,7 +36,7 @@ const FILE = fi >= 0 ? argv[fi + 1] : join(ROOT, "src", "data", "cils-v1", "cont
 const PROOF = fi >= 0; // checking a copy: A–D only (E–H read the served module, not the copy)
 
 /** Accept forms in the pack as delivered (832×1 + 210×2 + 30×3 + 16×4 + 2×5). */
-export const ACCEPT_FORMS = 1416;
+export const ACCEPT_FORMS = 1424; // RR-495: +8 (full re-solve of ana P2)
 
 /** SoT §3 as built in the pack: per section, one entry per part, "<count><type>". Types: Q3/Q4
  *  multiple choice by option count, J statement (SÌ/NO or V/F), S letter per position, C open. */

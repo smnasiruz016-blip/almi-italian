@@ -43,7 +43,7 @@ export default async function Page({ params }: { params: Promise<{ exam: string 
           <p>
             Each mock follows the parts Siena lists in its scoring criteria for this module: Ascolto (6 multiple choice + 12 true/false), Lettura e
             riflessione grammaticale (12 true/false + a 6-gap cloze), one writing task and one speaking task, each timed with Siena&apos;s minutes (30 · 40 · 40 · 10).
-            {" "}{counts.items} auto-marked questions in all, marked on Siena&apos;s published points (multiple choice 1, true/false 0.5: 12 per skill).
+            {" "}{counts.items}{" "}auto-marked questions in all, marked on Siena&apos;s published points (multiple choice 1, true/false 0.5: 12 per skill).
           </p>
           <p className="rounded-lg border border-almi-line bg-almi-bg-peach/30 p-3 text-xs">
             <strong>What is ours, not Siena&apos;s:</strong> Siena publishes no pass mark for B1 Cittadinanza, so the 7/12 line on the results screen is the{" "}
@@ -68,7 +68,7 @@ export default async function Page({ params }: { params: Promise<{ exam: string 
           <p>
             Each mock follows CVCL&apos;s description of CELI 2 i Cittadinanza: Fascicolo 1 (Prove A reading, 30 items, and Prove B writing, 3 tasks) in 2 hours;
             Fascicolo 2 (Prove C listening, 28 items, including 12 sound-discrimination items) in 20 minutes; a 5-part oral of 10–12 minutes.
-            {" "}{counts.items} auto-marked questions in all, marked on CVCL&apos;s published weights (A /40, C /40).
+            {" "}{counts.items}{" "}auto-marked questions in all, marked on CVCL&apos;s published weights (A /40, C /40).
           </p>
           <p className="rounded-lg border border-almi-line bg-almi-bg-peach/30 p-3 text-xs">
             <strong>What is ours, not Perugia&apos;s:</strong> Prove B and the oral are marked by examiners; here you get AI feedback, not points. CVCL&apos;s printed{" "}

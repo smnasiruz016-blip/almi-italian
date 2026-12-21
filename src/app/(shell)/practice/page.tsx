@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getCurrentUser } from "@/lib/auth";
 import { getAccessLevel } from "@/lib/access";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
+import { isTasteActive } from "@/lib/taste";
 import { TRACKS, sectionCount } from "@/lib/practice";
 import { canonical } from "@/lib/site";
 import { LEVELS, levelOverview, SCORE_LABEL } from "@/lib/cils-v1/content";
@@ -32,7 +33,10 @@ export default async function Page() {
     ? null
     : level === "PAID"
       ? "AlmiItalian Pro active — every section open."
-      : "Practice is part of Pro: try free for 48 hours, no card. Then $12/month. Cancel anytime. The study guides in /learn stay free.";
+      : // RR-495: "try free for 48 hours" only while this learner's free 48 hours are running; after them (or after any subscription) it is untrue
+        isTasteActive(user)
+        ? "Practice is part of Pro, and your free 48 hours are running: every section is open, no card. Then $12/month. Cancel anytime. The study guides in /learn stay free."
+        : "Practice is part of Pro: $12/month. Cancel anytime. The study guides in /learn stay free.";
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">

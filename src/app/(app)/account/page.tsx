@@ -3,6 +3,7 @@ import { requireUser } from "@/lib/auth";
 import { hasPaidAccess, isBillingEnabled, isOwner } from "@/lib/access";
 import { BillingButtons } from "@/components/BillingButtons";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
+import { isTasteActive } from "@/lib/taste";
 import { ReviewCard } from "@/components/reviews/ReviewCard";
 import { ProgressSection } from "@/components/ProgressSection";
 import { recentAttempts } from "@/lib/progress";
@@ -36,7 +37,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ w
       <h1 className="mt-3 text-3xl font-bold text-almi-ink">{user.name ?? user.email}</h1>
       <p className="mt-1 text-sm text-almi-text-muted">{user.email}</p>
 
-      {sp.welcome && !paid && (
+      {sp.welcome && !paid && isTasteActive(user) && (
         <div className="mt-6 rounded-2xl border border-almi-coral/30 bg-almi-coral/10 p-4">
           <p className="text-sm text-almi-ink">
             Welcome — your account is ready. Your free 48 hours have started, no card: every practice section is open.
@@ -48,9 +49,11 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ w
         <p className="text-almi-text">Plan: <strong className="text-almi-ink">{planLabel}</strong></p>
         {!paid && (
           <>
+            {/* RR-495: the 48-hours offer only while this learner's free 48 hours are running (never after them, never after a subscription) */}
             <p className="mt-2 text-sm text-almi-text-muted">
-              Practice is part of Pro. Try free for 48 hours, no card, with every section open and 1 AI-assessed Produzione
-              scritta and orale. Then $12/month. Cancel anytime. The study guides in /learn are free without an account.
+              {isTasteActive(user)
+                ? "Practice is part of Pro. Your free 48 hours are running, no card, with every section open and 1 AI-assessed Produzione scritta and orale. Then $12/month. Cancel anytime. The study guides in /learn are free without an account."
+                : "Practice is part of Pro: $12/month. Cancel anytime. The study guides in /learn are free without an account."}
             </p>
             {/* RR-397: hours left in the free 48 hours, or "Your free 48 hours are over" + "Unlock for $12/month" */}
             <div className="mt-3"><FreeTimeBanner user={user} /></div>

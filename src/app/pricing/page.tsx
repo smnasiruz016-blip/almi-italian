@@ -38,7 +38,8 @@ export default function Page() {
         Try free for 48 hours, no card
       </SignupLink>
       <p className="text-sm text-almi-text-muted">
-        No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from
+        {/* RR-495: the 48-hours sentence is for signed-out visitors only (this page is static) */}
+        <TrialText signedIn="">No card for the free 48 hours.</TrialText>{" "}When you unlock, $12 is charged at checkout and then monthly; cancel anytime from
         your account. Already signed up?{" "}
         <Link href="/account" className="font-medium text-almi-link underline">Unlock for $12/month</Link>
       </p>

@@ -12015,12 +12015,13 @@
           },
           {
            "kind": "C",
-           "why": "Periodo ipotetico della realtà: se vieni / se verrai.",
+           "why": "Periodo ipotetico: se vieni / se verrai (realtà), oppure se venissi (possibilità, con «potremmo»).",
            "text": 0,
            "stem": "(10)",
            "accept": [
             "vieni",
-            "verrai"
+            "verrai",
+            "venissi"
            ],
            "answer": "vieni"
           },
@@ -18212,7 +18213,7 @@
            "options": [
             "di",
             "da",
-            "per",
+            "con",
             "a"
            ],
            "answer": "a"
@@ -21607,11 +21608,12 @@
           },
           {
            "kind": "C",
-           "why": "Conseguenza irreale nel passato: avrei dovuto.",
+           "why": "Conseguenza irreale nel passato: avrei dovuto (o sarei dovuta, con «tornare»).",
            "text": 0,
            "stem": "(10)",
            "accept": [
-            "avrei dovuto"
+            "avrei dovuto",
+            "sarei dovuta"
            ],
            "answer": "avrei dovuto"
           },
@@ -27677,11 +27679,12 @@
           },
           {
            "kind": "C",
-           "why": "Condizionale passato nella principale.",
+           "why": "Condizionale passato nella principale: avrei dovuto (o sarei dovuta, con «tornare»).",
            "text": 0,
            "stem": "(11)",
            "accept": [
-            "avrei dovuto"
+            "avrei dovuto",
+            "sarei dovuta"
            ],
            "answer": "avrei dovuto"
           },
@@ -29377,7 +29380,7 @@
           {
            "id": "1",
            "title": "Il turismo di prossimità",
-           "body": "Negli ultimi anni si è diffusa una nuova forma di turismo, (1) ___ «turismo di prossimità»: viaggi brevi, a poca distanza da casa, spesso in luoghi poco conosciuti. Molti italiani hanno scoperto che non è necessario prendere un aereo (2) ___ vivere un'esperienza interessante; (3) ___, a volte le sorprese più belle si trovano a pochi chilometri.\nQuesto tipo di turismo presenta diversi vantaggi. (4) ___, riduce l'impatto ambientale dei viaggi, (5) ___ si usano mezzi meno inquinanti. In secondo luogo, sostiene l'economia di territori (6) ___ trascurati dai grandi flussi turistici. Piccoli borghi, agriturismi e musei locali hanno visto aumentare i visitatori, (7) ___ ha permesso a molte attività di sopravvivere.\nNon mancano, (8) ___, alcune criticità. Alcune località, (9) ___ ad accogliere un numero così elevato di visitatori, hanno vissuto problemi di traffico e di rifiuti. In alcuni casi, gli abitanti si sono lamentati (10) ___ presenza di turisti poco rispettosi.\nPer evitare che il turismo di prossimità (11) ___ in una nuova forma di turismo di massa, gli esperti suggeriscono di distribuire i flussi nel corso dell'anno e di (12) ___ sulla qualità più che sulla quantità. Fondamentale è anche il coinvolgimento delle comunità locali, (13) ___ nessun progetto turistico può funzionare davvero.\nIn fondo, il turismo di prossimità ci ricorda che viaggiare non significa (14) ___ andare lontano, ma saper guardare con occhi nuovi (15) ___ ci circonda."
+           "body": "Negli ultimi anni si è diffusa una nuova forma di turismo, (1) ___ «turismo di prossimità»: viaggi brevi, a poca distanza da casa, spesso in luoghi poco conosciuti. Molti italiani hanno scoperto che non è necessario prendere un aereo (2) ___ vivere un'esperienza interessante; (3) ___, a volte le sorprese più belle si trovano a pochi chilometri.\nQuesto tipo di turismo presenta diversi vantaggi. (4) ___, riduce l'impatto ambientale dei viaggi, (5) ___ si usano mezzi meno inquinanti. In secondo luogo, sostiene l'economia di territori (6) ___ trascurati dai grandi flussi turistici. Piccoli borghi, agriturismi e musei locali hanno visto aumentare i visitatori, (7) ___ ha permesso a molte attività di sopravvivere.\nNon mancano, (8) ___, alcune criticità. Alcune località, (9) ___ ad accogliere un numero così elevato di visitatori, hanno vissuto problemi di traffico e di rifiuti. In alcuni casi, gli abitanti si sono lamentati (10) ___ presenza di turisti poco rispettosi.\nPer evitare che il turismo di prossimità (11) ___ in una nuova forma di turismo di massa, gli esperti suggeriscono di distribuire i flussi nel corso dell'anno e di (12) ___ sulla qualità più che sulla quantità. Fondamentale è anche coinvolgere le comunità locali, (13) ___ nessun progetto turistico può funzionare davvero.\nIn fondo, il turismo di prossimità ci ricorda che viaggiare non significa (14) ___ andare lontano, ma saper guardare con occhi nuovi (15) ___ ci circonda."
           }
          ],
          "items": [
@@ -32208,11 +32211,12 @@
           },
           {
            "kind": "C",
-           "why": "Imperfetto: descrizione.",
+           "why": "Imperfetto: descrizione (accettato anche il presente «sono»: non lo sono neanche oggi).",
            "text": 0,
            "stem": "(2)",
            "accept": [
-            "erano"
+            "erano",
+            "sono"
            ],
            "answer": "erano"
           },
@@ -35389,22 +35393,25 @@
           },
           {
            "kind": "C",
-           "why": "Periodo ipotetico della realtà.",
+           "why": "Periodo ipotetico della realtà: se passi / passerai (tu) o se passa / passerà (Lei).",
            "text": 0,
            "stem": "(15)",
            "accept": [
             "passi",
-            "passerai"
+            "passerai",
+            "passa",
+            "passerà"
            ],
            "answer": "passi"
           },
           {
            "kind": "C",
-           "why": "Imperativo (tu).",
+           "why": "Imperativo: vieni (tu) o venga (Lei).",
            "text": 0,
            "stem": "(16)",
            "accept": [
-            "vieni"
+            "vieni",
+            "venga"
            ],
            "answer": "vieni"
           },
@@ -40383,11 +40390,12 @@
           },
           {
            "kind": "C",
-           "why": "«Credo che» + condizionale per un'ipotesi.",
+           "why": "«Credo che» + condizionale per un'ipotesi: piacerebbe (o sarebbe piaciuto).",
            "text": 0,
            "stem": "(16)",
            "accept": [
-            "piacerebbe"
+            "piacerebbe",
+            "sarebbe piaciuto"
            ],
            "answer": "piacerebbe"
           },

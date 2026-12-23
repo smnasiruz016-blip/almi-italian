@@ -43,7 +43,7 @@ export async function createCheckoutSession(user: { id: string; email: string; n
     payment_method_collection: "always",
     line_items: [{ price: priceId, quantity: 1 }],
     // RR-397: ...trialForNewCheckout() hands Stripe nothing about a trial, so $12 is charged at checkout, then monthly.
-    subscription_data: { ...trialForNewCheckout(), metadata: { userId: user.id } },
+    subscription_data: { ...trialForNewCheckout(), metadata: { userId: user.id, product: "almi-italian" } },
     metadata: { product: "almi-italian" }, // routing key for almi-billing-router (checkout.session.completed)
     success_url: `${baseUrl()}/account?checkout=success`,
     cancel_url: `${baseUrl()}/pricing?checkout=cancelled`,

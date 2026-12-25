@@ -88,7 +88,7 @@ const BANNED: { needle: string; why: string }[] = [
  *  nothing", not "the pages are clean" — the whole difference between a gate and a decoration. */
 const CONTROLS: string[] = [
   "Try free for 48 hours, no card",
-  "12/month",
+  "15/month",
   "Practice is part of AlmiItalian Pro",
   "Siena",
 ];

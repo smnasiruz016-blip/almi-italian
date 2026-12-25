@@ -28,15 +28,15 @@ export default async function Page() {
   const level = getAccessLevel(user);
 
   // RR-397: a signed-in learner who has not paid sees the free-48-hours banner (hours left, or "Your free 48 hours are over"
-  // with "Unlock for $12/month") under this line.
+  // with "Unlock for $15/month") under this line.
   const banner = !user
     ? null
     : level === "PAID"
       ? "AlmiItalian Pro active — every section open."
       : // RR-495: "try free for 48 hours" only while this learner's free 48 hours are running; after them (or after any subscription) it is untrue
         isTasteActive(user)
-        ? "Practice is part of Pro, and your free 48 hours are running: every section is open, no card. Then $12/month. Cancel anytime. The study guides in /learn stay free."
-        : "Practice is part of Pro: $12/month. Cancel anytime. The study guides in /learn stay free.";
+        ? "Practice is part of Pro, and your free 48 hours are running: every section is open, no card. Then $15/month. Cancel anytime. The study guides in /learn stay free."
+        : "Practice is part of Pro: $15/month. Cancel anytime. The study guides in /learn stay free.";
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">

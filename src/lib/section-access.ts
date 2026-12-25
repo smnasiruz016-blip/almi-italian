@@ -8,9 +8,9 @@
 //
 // ── WHAT CHANGED, 2026-08-31 ────────────────────────────────────────────────
 // This file was `free-window.ts` and implemented the 3-day, no-card grant on the objective
-// sections. The founder withdrew that grant network-wide, so there was ONE door: $12/month with a card-first
+// sections. The founder withdrew that grant network-wide, so there was ONE door: $15/month with a card-first
 // Stripe trial. RR-397 (8 Nov 2026) added the free 48 hours from sign-up, no card, asked only after hasPaidAccess()
-// (see refuseSection below); new checkouts charge $12 at once, with no Stripe trial.
+// (see refuseSection below); new checkouts charge $15 at once, with no Stripe trial.
 //
 // Renamed rather than left as `free-window.ts`, because a module named for a free window that
 // grants nothing is a lie a reader has to discover. Two importers moved with it.

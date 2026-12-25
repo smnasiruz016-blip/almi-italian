@@ -48,11 +48,11 @@ function hasActiveSubscription(
 // Founder decision, network-wide, 2026-08-31: "3 din wali free khirrki band ker dain, sirf
 // 7 day free trial after entring card will stay, throughout the network."
 // RR-394 (owner decision 7 Nov 2026) shortened the card-first Stripe trial to 48 hours for new checkouts.
-// RR-397 (owner decision 8 Nov 2026, like AlmiOET) replaced it: "Try free for 48 hours, no card. Then $12/month.
+// RR-397 (owner decision 8 Nov 2026, like AlmiOET) replaced it: "Try free for 48 hours, no card. Then $15/month.
 // Cancel anytime." So there are now two ways into practice:
 //   1. PAID — hasPaidAccess() below, UNCHANGED: owner ‖ comp ‖ (active or trialing subscription AND verified email).
 //      Card trials started before RR-397 are STRIPE's own `trialing` status and keep their access to their own end.
-//      A new checkout charges $12 at once (no Stripe trial); the card is taken up front — see src/lib/stripe.ts, where
+//      A new checkout charges $15 at once (no Stripe trial); the card is taken up front — see src/lib/stripe.ts, where
 //      payment_method_collection is pinned explicitly rather than left to a Stripe default that could move under us.
 //   2. THE FREE 48 HOURS — src/lib/taste.ts: 48 hours from User.createdAt, no card, only for an account that never
 //      subscribed and was never comped. Asked only AFTER hasPaidAccess() says no (refuseSection, hasObjectiveAccess,

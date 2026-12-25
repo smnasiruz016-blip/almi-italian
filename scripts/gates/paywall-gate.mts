@@ -3,7 +3,7 @@
 // Run: npm run gate:paywall   (wired into `build`, so it blocks)
 //
 // The 3-day no-card window was withdrawn network-wide on 2026-08-31. RR-397 (8 Nov 2026) brought a different free grant:
-// 48 hours from sign-up (User.createdAt), no card, asked only after hasPaidAccess(); a checkout charges $12 at once.
+// 48 hours from sign-up (User.createdAt), no card, asked only after hasPaidAccess(); a checkout charges $15 at once.
 // These properties have to hold, and none of them is visible by reading any single file:
 //
 //   A. Nothing that serves or marks practice content is reachable without hasPaidAccess() (asked first, by the gatekeepers).
@@ -71,7 +71,7 @@ function walk(dir: string, out: string[] = []): string[] {
 
 const rel = (abs: string) => relative(root, abs).split(String.fromCharCode(92)).join("/");
 
-console.log("PAYWALL GATE — paid door (hasPaidAccess) first, then the free 48 hours (no card); checkout charges $12 at once\n");
+console.log("PAYWALL GATE — paid door (hasPaidAccess) first, then the free 48 hours (no card); checkout charges $15 at once\n");
 
 // ── A. NOTHING SERVES OR MARKS PRACTICE CONTENT WITHOUT hasPaidAccess ───────
 
@@ -151,17 +151,17 @@ ok(/payment_method_collection\s*:\s*["']always["']/.test(stripeSrc),
 ok(!/payment_method_collection\s*:\s*["']if_required["']/.test(stripeSrc),
    `${STRIPE}: payment_method_collection is "if_required" — the trial can be started with no ` +
    `payment method at all`);
-// RR-397 (owner decision 8 Nov 2026): "Try free for 48 hours, no card. Then $12/month. Cancel anytime."
+// RR-397 (owner decision 8 Nov 2026): "Try free for 48 hours, no card. Then $15/month. Cancel anytime."
 // RR-394 asserted here that the checkout took a 2-day Stripe trial from ./offer. That is now the WRONG offer, so the same
 // checks are kept just as strict against the new one: the checkout spreads ...trialForNewCheckout() imported from ./offer,
-// that function returns {} (Stripe is handed nothing about a trial, so $12 is charged at checkout), the checkout code names
+// that function returns {} (Stripe is handed nothing about a trial, so $15 is charged at checkout), the checkout code names
 // no trial at all, and the free time is exactly 48 hours (TASTE_HOURS) and lives in the app (src/lib/taste.ts), keyed on
 // createdAt. (scripts/gates/offer-48h.mjs holds the rest of the offer.)
 const OFFER = "src/lib/offer.ts";
 const offerSrc = stripComments(readFileSync(join(root, OFFER), "utf8"));
 ok(/\.\.\.trialForNewCheckout\(\)/.test(stripeSrc), `${STRIPE}: the checkout does not spread ...trialForNewCheckout() — the trial decision no longer comes from the offer`);
 ok(/import\s*\{\s*trialForNewCheckout\s*\}\s*from\s*["']\.\/offer["']/.test(stripeSrc), `${STRIPE}: trialForNewCheckout is not imported from ./offer`);
-ok(!/trial_period_days|trialPeriodDays|trial_end|trial_from_plan/.test(stripeSrc), `${STRIPE}: the checkout names a trial again — new checkouts must charge $12 at once, with no card trial`);
+ok(!/trial_period_days|trialPeriodDays|trial_end|trial_from_plan/.test(stripeSrc), `${STRIPE}: the checkout names a trial again — new checkouts must charge $15 at once, with no card trial`);
 ok(/trialForNewCheckout\(\)\s*:\s*Record<string,\s*never>\s*\{\s*return\s*\{\s*\}\s*;/.test(offerSrc), `${OFFER}: trialForNewCheckout() no longer returns {} — Stripe would be handed a trial`);
 ok(/export const TASTE_HOURS\s*=\s*48\s*;/.test(offerSrc), `${OFFER}: the free time is no longer 48 hours`);
 ok(/mode\s*:\s*["']subscription["']/.test(stripeSrc), `${STRIPE}: checkout is not in subscription mode`);

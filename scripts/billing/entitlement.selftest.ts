@@ -93,7 +93,7 @@ function check(label: string, actual: unknown, expected: unknown): void {
   }
 }
 
-console.log("Entitlement matrix — paid door first, then the free 48 hours (no card); checkout $12 at once\n");
+console.log("Entitlement matrix — paid door first, then the free 48 hours (no card); checkout $15 at once\n");
 const pad = (s: string, n: number) => s.padEnd(n);
 console.log(pad("PERSONA", 36) + pad("SECTION", 14) + pad("SUBMIT", 20) + "LEVEL");
 console.log("-".repeat(84));

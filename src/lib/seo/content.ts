@@ -18,7 +18,7 @@ export const DECREE_CITATION =
 //   • The level is B1. That part is not in dispute anywhere in this repo.
 //
 //   • CILS B1 Cittadinanza is NOT the only accepted certificate. The accepted list
-//     also includes CELI 2 (B1), PLIDA B1, DILS-PG and IT (cert.it). This product
+//     also includes CELI 2 (B1), PLIDA B1 and IT (cert.it). This product
 //     ships practice for CILS and CELI only — a SCOPE decision — and the copy must
 //     not let that scope read as the accepted list. Say "among the certificates
 //     accepted", never "the exam" or "the two exams you can take".
@@ -37,7 +37,7 @@ export const DECREE_CITATION =
 // a citizenship page tells an applicant who already holds PLIDA or IT that they need
 // to sit another exam.
 export const CITIZENSHIP_ACCEPTED_HEDGE =
-  "CILS and CELI are two of the certificates accepted for the B1 citizenship requirement, not the whole list — PLIDA, DILS-PG and IT (cert.it) are accepted too. We ship practice for CILS and CELI, which is a choice about this product, not a statement about what counts.";
+  "CILS and CELI are two of the certificates accepted for the B1 citizenship requirement, not the whole list — PLIDA and IT (cert.it) are accepted too. We ship practice for CILS and CELI, which is a choice about this product, not a statement about what counts.";
 
 // Who the B1 requirement actually applies to. Kept here, not inline in a page,
 // because three surfaces make this claim and they drifted apart once already.
@@ -61,7 +61,10 @@ export const REQ_NOT_GUARANTEE =
 
 // Test-≠-citizenship line for the citizenship/descent pages.
 export const TEST_NOT_CITIZENSHIP =
-  "Passing a B1 exam is one document in a citizenship or residence file — it does not by itself grant status. The authorities decide; the deadlines and rules are theirs, and a court review of the 2025 reform is pending.";
+  "Passing a B1 exam is one document in a citizenship or residence file — it does not by itself grant status. The authorities decide; the deadlines and rules are theirs. The Constitutional Court rejected the Turin court's challenge to the 2025 reform of citizenship by descent (judgment 63/2026, 30 April 2026).";
+
+// Where the court line comes from: the Court's own press release, read on 2026-12-25.
+export const COURT_SOURCE = { label: "Corte costituzionale, press release of 30 April 2026", url: "https://www.cortecostituzionale.it/uploads/release/69f32d0fb5ace.pdf", checked: "25 December 2026" };
 
 // Language-of-instruction silence — the USTAT data carries no language field, so we never claim one.
 export const NO_LANGUAGE_CLAIM =

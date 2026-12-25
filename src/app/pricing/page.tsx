@@ -8,7 +8,7 @@ import { canonical } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Pricing — AlmiItalian",
   description:
-    "Simple, honest pricing: try free for 48 hours, no card. Then $12/month. Cancel anytime. CILS and CELI practice, each on its own real scale, and 100% original material.",
+    "Simple, honest pricing: try free for 48 hours, no card. Then $15/month. Cancel anytime. CILS and CELI practice, each on its own real scale, and 100% original material.",
   alternates: { canonical: canonical("/pricing") },
 };
 
@@ -27,8 +27,8 @@ export default function Page() {
       eyebrow="Pricing"
       title="Simple, honest pricing"
     >
-      {/* RR-490c: the lede asks /api/me (this page is static): signed in it reads "$12/month. Cancel anytime." */}
-      <p className="text-lg text-almi-text"><TrialText>{"Try free for 48 hours, no card. Then $12/month. Cancel anytime."}</TrialText></p>
+      {/* RR-490c: the lede asks /api/me (this page is static): signed in it reads "$15/month. Cancel anytime." */}
+      <p className="text-lg text-almi-text"><TrialText>{"Try free for 48 hours, no card. Then $15/month. Cancel anytime."}</TrialText></p>
       <ul className="space-y-2">
         {INCLUDED.map((li) => (
           <li key={li} className="flex gap-2"><span className="text-almi-teal-text">✓</span>{li}</li>
@@ -39,9 +39,9 @@ export default function Page() {
       </SignupLink>
       <p className="text-sm text-almi-text-muted">
         {/* RR-495: the 48-hours sentence is for signed-out visitors only (this page is static) */}
-        <TrialText signedIn="">No card for the free 48 hours.</TrialText>{" "}When you unlock, $12 is charged at checkout and then monthly; cancel anytime from
+        <TrialText signedIn="">No card for the free 48 hours.</TrialText>{" "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from
         your account. Already signed up?{" "}
-        <Link href="/account" className="font-medium text-almi-link underline">Unlock for $12/month</Link>
+        <Link href="/account" className="font-medium text-almi-link underline">Unlock for $15/month</Link>
       </p>
       <p className="text-sm text-almi-text-muted">
         Billing is handled securely at checkout. Prices shown in USD; your bank may convert to your local currency.

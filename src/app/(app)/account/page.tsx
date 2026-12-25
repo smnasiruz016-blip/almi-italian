@@ -52,10 +52,10 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ w
             {/* RR-495: the 48-hours offer only while this learner's free 48 hours are running (never after them, never after a subscription) */}
             <p className="mt-2 text-sm text-almi-text-muted">
               {isTasteActive(user)
-                ? "Practice is part of Pro. Your free 48 hours are running, no card, with every section open and 1 AI-assessed Produzione scritta and orale. Then $12/month. Cancel anytime. The study guides in /learn are free without an account."
-                : "Practice is part of Pro: $12/month. Cancel anytime. The study guides in /learn are free without an account."}
+                ? "Practice is part of Pro. Your free 48 hours are running, no card, with every section open and 1 AI-assessed Produzione scritta and orale. Then $15/month. Cancel anytime. The study guides in /learn are free without an account."
+                : "Practice is part of Pro: $15/month. Cancel anytime. The study guides in /learn are free without an account."}
             </p>
-            {/* RR-397: hours left in the free 48 hours, or "Your free 48 hours are over" + "Unlock for $12/month" */}
+            {/* RR-397: hours left in the free 48 hours, or "Your free 48 hours are over" + "Unlock for $15/month" */}
             <div className="mt-3"><FreeTimeBanner user={user} /></div>
           </>
         )}

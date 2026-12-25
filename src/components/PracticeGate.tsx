@@ -18,7 +18,7 @@ import { useState } from "react";
 // unavailable state — the fail-closed path — rather than starting a checkout that can't complete.
 // RR-397: this is shown only OUTSIDE the free 48 hours (no card) — after they end, or to an account that already had a
 // subscription. `title` is "Your free 48 hours are over" when they have just ended. The button starts a checkout that charges
-// $12 at once (no Stripe trial).
+// $15 at once (no Stripe trial).
 export function PracticeGate({ billingLive, title }: { billingLive: boolean; title?: string }) {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
@@ -44,7 +44,7 @@ export function PracticeGate({ billingLive, title }: { billingLive: boolean; tit
       <h2 className="text-lg font-semibold text-almi-ink">Practice is part of AlmiItalian Pro</h2>
       <p className="mt-2 text-sm text-almi-text">
         Every section — Ascolto, Lettura, Analisi, and criteria-based feedback on Produzione scritta and orale — for{" "}
-        <strong className="text-almi-ink">$12/month</strong>. When you unlock, $12 is charged at checkout and then monthly;
+        <strong className="text-almi-ink">$15/month</strong>. When you unlock, $15 is charged at checkout and then monthly;
         cancel anytime from your account.
       </p>
       <button
@@ -52,7 +52,7 @@ export function PracticeGate({ billingLive, title }: { billingLive: boolean; tit
         disabled={busy || !billingLive}
         className="mt-4 inline-flex rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-60"
       >
-        {busy ? "Starting…" : !billingLive ? "Checkout unavailable" : "Unlock for $12/month"}
+        {busy ? "Starting…" : !billingLive ? "Checkout unavailable" : "Unlock for $15/month"}
       </button>
       {!billingLive && (
         <p className="mt-2 text-xs text-almi-text-muted">Subscriptions are being switched on. Please check back shortly.</p>

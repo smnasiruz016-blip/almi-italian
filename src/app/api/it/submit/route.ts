@@ -63,7 +63,7 @@ function logRefusal(status: number, reason: string, userId?: string) {
 const REFUSAL_COPY: Record<RefusalReason, string> = {
   SIGN_IN: "Sign in to practise.",
   // RR-397: PAYWALL now means "not paid and outside the free 48 hours"; the route sends lockedCopy() for it (below).
-  PAYWALL: "Practice is part of AlmiItalian Pro. Unlock for $12/month. Cancel anytime.",
+  PAYWALL: "Practice is part of AlmiItalian Pro. Unlock for $15/month. Cancel anytime.",
   VERIFY_EMAIL: "Verify your email address to have your section marked.",
 };
 

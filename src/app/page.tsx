@@ -62,7 +62,7 @@ export default function HomePage() {
               </Link>
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              <TrialText>{"Try free for 48 hours, no card. Then $12/month. Cancel anytime · CILS & CELI, each on its own real scale · 100% original material, never copied"}</TrialText>
+              <TrialText>{"Try free for 48 hours, no card. Then $15/month. Cancel anytime · CILS & CELI, each on its own real scale · 100% original material, never copied"}</TrialText>
             </p>
           </div>
 
@@ -223,9 +223,9 @@ export default function HomePage() {
             {[
               {
                 q: "How much does it cost?",
-                a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. The free 48 hours include every practice section, 1 AI-assessed Produzione scritta and 1 Produzione orale.",
+                a: "Try free for 48 hours, no card. Then $15/month. Cancel anytime. The free 48 hours include every practice section, 1 AI-assessed Produzione scritta and 1 Produzione orale.",
                 // RR-495: a signed-in learner may have used the 48 hours or pay: the price only
-                aIn: "$12/month. Cancel anytime.",
+                aIn: "$15/month. Cancel anytime.",
               },
               {
                 q: "Which Italian exams do you cover?",

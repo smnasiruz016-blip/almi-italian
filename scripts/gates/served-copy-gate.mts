@@ -71,7 +71,7 @@ const BANNED: { needle: string; why: string }[] = [
   { needle: "3 days free", why: "the 3-day grant is withdrawn" },
   // RR-397 (8 Nov 2026): "no card" is TRUE again — the free 48 hours need no card — so the six "no card / senza carta" bans
   // that guarded the card-first trial were removed. In their place, every phrase that sells a CARD trial is banned, because
-  // new checkouts no longer get one (they charge $12 at once).
+  // new checkouts no longer get one (they charge $15 at once).
   { needle: "WINDOW_EXPIRED", why: "the refusal reason no longer exists" },
   { needle: "objective sections free", why: "only the free 48 hours open sections without paying, and all of them" },
   { needle: "7-day free trial", why: "RR-394/397: new checkouts get no card trial" },
@@ -80,8 +80,8 @@ const BANNED: { needle: string; why: string }[] = [
   { needle: "48-hour trial", why: "RR-397: the free 48 hours are not a card trial" },
   { needle: "card saved", why: "RR-397: no card is taken for the free 48 hours" },
   { needle: "card is saved", why: "RR-397: no card is taken for the free 48 hours" },
-  { needle: "not charged during", why: "RR-397: a checkout charges $12 at once" },
-  { needle: "Try free for 48 hours, then", why: "RR-397: the owner's words are \"Try free for 48 hours, no card. Then $12/month.\"" },
+  { needle: "not charged during", why: "RR-397: a checkout charges $15 at once" },
+  { needle: "Try free for 48 hours, then", why: "RR-397: the owner's words are \"Try free for 48 hours, no card. Then $15/month.\"" },
 ];
 
 /** Strings that MUST be in the output. Without these a zero above means "the scanner read

@@ -74,7 +74,7 @@ export default async function Page({ params }: { params: Promise<{ track: string
       <div className="mt-8 rounded-2xl border border-almi-line bg-almi-paper p-6">
         <h2 className="text-lg font-semibold text-almi-ink">Sign in to practise</h2>
         <p className="mt-2 text-sm text-almi-text">
-          Practice is part of AlmiItalian Pro. Try free for 48 hours, no card. Then $12/month, cancel anytime. Reading
+          Practice is part of AlmiItalian Pro. Try free for 48 hours, no card. Then $15/month, cancel anytime. Reading
           the free <Link href="/learn" className="underline">study guides</Link> needs no account at all.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
@@ -89,7 +89,7 @@ export default async function Page({ params }: { params: Promise<{ track: string
     // PAYWALL — the only refusal left that a subscription fixes. A subscriber who simply has
     // not verified yet is caught by VERIFY_EMAIL above, so this is never "subscribe" shown to
     // someone who already has.
-    // RR-397: after the free 48 hours this says so ("Your free 48 hours are over") with "Unlock for $12/month".
+    // RR-397: after the free 48 hours this says so ("Your free 48 hours are over") with "Unlock for $15/month".
     body = <PracticeGate billingLive={isBillingEnabled()} title={user && isTasteOver(user) ? TASTE_OVER_TITLE : undefined} />;
   } else if (items.length === 0) {
     body = (

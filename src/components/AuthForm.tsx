@@ -30,7 +30,7 @@ export function AuthForm({ mode }: { mode: "signup" | "login" }) {
     if (res.ok) {
       // Land in the app-shell/account world (sidebar + the free-48-hours banner).
       // RR-397: signup → account → practise free for 48 hours, no card → "Unlock for
-      // $12/month" → Stripe checkout (charged at once).
+      // $15/month" → Stripe checkout (charged at once).
       router.push(mode === "signup" ? "/account?welcome=true" : "/account");
       router.refresh();
     } else {

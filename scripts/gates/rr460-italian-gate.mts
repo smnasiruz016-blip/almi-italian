@@ -42,7 +42,7 @@ const FILES = {
   signedIn: "src/components/useSignedIn.ts",
 } as const;
 
-const NETWORK_OFFER = "Try free for 48 hours, no card. Then $12/month. Cancel anytime.";
+const NETWORK_OFFER = "Try free for 48 hours, no card. Then $15/month. Cancel anytime.";
 
 async function load(): Promise<Ctx> {
   const files: Record<string, string> = {};
@@ -264,7 +264,7 @@ const FAULTS: Record<string, { rule: string; apply: (c: Ctx) => void }> = {
   } },
   "full-claim": { rule: "P1", apply: (c) => { c.files.levelPage += "\n5 full practice tests\n"; } },
   "static-header": { rule: "H1", apply: (c) => sub(c, "authNav", '<Link href="/account"', '<Link href="/login"') },
-  "seven-day": { rule: "O1", apply: (c) => withMod(c, "offer", "OFFER_LINE", "Try free for 7 days. Then $12/month. Cancel anytime.") },
+  "seven-day": { rule: "O1", apply: (c) => withMod(c, "offer", "OFFER_LINE", "Try free for 7 days. Then $15/month. Cancel anytime.") },
 };
 
 function run(c: Ctx, quiet = false): Map<string, string[]> {

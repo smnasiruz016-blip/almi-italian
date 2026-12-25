@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { DESCENT } from "@/lib/seo/data";
-import { canonical, SHAMOOL_LINE, DECREE_CITATION, TEST_NOT_CITIZENSHIP } from "@/lib/seo/content";
+import { canonical, SHAMOOL_LINE, DECREE_CITATION, TEST_NOT_CITIZENSHIP, COURT_SOURCE } from "@/lib/seo/content";
 
 export const metadata: Metadata = {
   title: "Italian descent & the 2025 work-entry decree — the 7 countries",
@@ -35,6 +35,9 @@ export default function Page() {
       </ul>
 
       <p className="mt-6 rounded-xl bg-almi-bg-peach/40 p-4 text-sm text-almi-text">{TEST_NOT_CITIZENSHIP}</p>
+      <p className="mt-2 text-xs text-almi-text-muted">
+        Source: <a href={COURT_SOURCE.url} target="_blank" rel="noopener noreferrer" className="text-almi-coral-text underline">{COURT_SOURCE.label}</a>. Checked on {COURT_SOURCE.checked}.
+      </p>
       <p className="mt-8 rounded-xl bg-almi-bg-peach/40 p-4 text-sm text-almi-text">{SHAMOOL_LINE}</p>
       <p className="mt-3 text-xs text-almi-text-muted">{DECREE_CITATION}</p>
     </main>

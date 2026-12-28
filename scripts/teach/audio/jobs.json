@@ -1,0 +1,10071 @@
+{
+ "packVersion": "2026-12-28.1",
+ "jobs": [
+  {
+   "id": "i0001",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0002",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0003",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "C",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0004",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0005",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0006",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0007",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0008",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0009",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0010",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0011",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0012",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0013",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0014",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0015",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "O",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0016",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0017",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Q",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0018",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0019",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0020",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0021",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0022",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0023",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "W",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0024",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0025",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0026",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Z",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0027",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ciao",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0028",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "buongiorno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0029",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "buonasera",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0030",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "arrivederci",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0031",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "grazie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0032",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "prego",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0033",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "per favore",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0034",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "scusi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0035",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sì",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0036",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "no",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0037",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ascoltare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0038",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ripetere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0039",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "zero",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0040",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "uno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0041",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "due",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0042",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0043",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "quattro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0044",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cinque",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0045",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0046",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sette",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0047",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "otto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0048",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "nove",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0049",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "dieci",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0050",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ciao!"
+    }
+   ]
+  },
+  {
+   "id": "i0051",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Casa, gatto, chi."
+    }
+   ]
+  },
+  {
+   "id": "i0052",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Cena, gelato."
+    }
+   ]
+  },
+  {
+   "id": "i0053",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Bagno, famiglia."
+    }
+   ]
+  },
+  {
+   "id": "i0054",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Z, A, I, N, A, B."
+    }
+   ]
+  },
+  {
+   "id": "i0055",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Città, caffè, perché, lunedì, più."
+    }
+   ]
+  },
+  {
+   "id": "i0056",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sei? No, sette."
+    }
+   ]
+  },
+  {
+   "id": "i0057",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sete, sette."
+    }
+   ]
+  },
+  {
+   "id": "i0058",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Nono, nonno."
+    }
+   ]
+  },
+  {
+   "id": "i0059",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera!"
+    }
+   ]
+  },
+  {
+   "id": "i0060",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Buonasera!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0061",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab Qureshi?"
+    }
+   ]
+  },
+  {
+   "id": "i0062",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0063",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ascolti, per favore: uno, due, tre."
+    }
+   ]
+  },
+  {
+   "id": "i0064",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Uno, due, tre.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0065",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì! Grazie, Zainab."
+    }
+   ]
+  },
+  {
+   "id": "i0066",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Prego.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0067",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0068",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Buonasera! Zainab Qureshi.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0069",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi? Ripeta, per favore.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0070",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Z, A, I, N, A, B. Q, U, R, E, S, H, I.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0071",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0072",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Prego. Arrivederci!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0073",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Arrivederci!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0074",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "B, C, D."
+    }
+   ]
+  },
+  {
+   "id": "i0075",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "H, K, Q."
+    }
+   ]
+  },
+  {
+   "id": "i0076",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "J, W, X, Y."
+    }
+   ]
+  },
+  {
+   "id": "i0077",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Z, A, I, N, A, B."
+    }
+   ]
+  },
+  {
+   "id": "i0078",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "F, L, M, R, S."
+    }
+   ]
+  },
+  {
+   "id": "i0079",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "G, O, P, T, U, V."
+    }
+   ]
+  },
+  {
+   "id": "i0080",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sei? No, sette."
+    }
+   ]
+  },
+  {
+   "id": "i0081",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Otto, nove, dieci."
+    }
+   ]
+  },
+  {
+   "id": "i0082",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera!"
+    }
+   ]
+  },
+  {
+   "id": "i0083",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Z, A, I, N, A, B."
+    }
+   ]
+  },
+  {
+   "id": "i0084",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie! — Prego!"
+    }
+   ]
+  },
+  {
+   "id": "i0085",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, ripeta, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0086",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Ascolti, per favore: A, B, C."
+    }
+   ]
+  },
+  {
+   "id": "i0087",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "io",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0088",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0089",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lui",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0090",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0091",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "noi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0092",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "voi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0093",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "loro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0094",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "essere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0095",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "chiamarsi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0096",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "come",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0097",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "di",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0098",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "dove",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0099",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "e",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0100",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "non",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0101",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "signora",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0102",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "signore",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0103",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "piacere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0104",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "anche",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0105",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pakistano",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0106",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "italiano",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0107",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "marocchino",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0108",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "parlare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0109",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "urdu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0110",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "inglese",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0111",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "arabo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0112",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lingua",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0113",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Io sono Zainab. Lui è Imran."
+    }
+   ]
+  },
+  {
+   "id": "i0114",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sono pakistana."
+    }
+   ]
+  },
+  {
+   "id": "i0115",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Loro sono di Casablanca."
+    }
+   ]
+  },
+  {
+   "id": "i0116",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sei di Lahore? — Sì, sono di Lahore."
+    }
+   ]
+  },
+  {
+   "id": "i0117",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Siete italiani? — No, siamo pakistani."
+    }
+   ]
+  },
+  {
+   "id": "i0118",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef è marocchino."
+    }
+   ]
+  },
+  {
+   "id": "i0119",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Come si chiama? — Mi chiamo Imran Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "i0120",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Come ti chiami? — Mi chiamo Youssef."
+    }
+   ]
+  },
+  {
+   "id": "i0121",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, Lei è italiana? — Sì."
+    }
+   ]
+  },
+  {
+   "id": "i0122",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Signor Qureshi, Lei è pakistano?"
+    }
+   ]
+  },
+  {
+   "id": "i0123",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef, tu sei marocchino?"
+    }
+   ]
+  },
+  {
+   "id": "i0124",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef è marocchino. Zainab è pakistana."
+    }
+   ]
+  },
+  {
+   "id": "i0125",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Parlo urdu, inglese e italiano."
+    }
+   ]
+  },
+  {
+   "id": "i0126",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Non sono italiano."
+    }
+   ]
+  },
+  {
+   "id": "i0127",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Di dove sei? — Sono di Casablanca."
+    }
+   ]
+  },
+  {
+   "id": "i0128",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Lei parla arabo?"
+    }
+   ]
+  },
+  {
+   "id": "i0129",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Io sono Giulia Rossi."
+    }
+   ]
+  },
+  {
+   "id": "i0130",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Buonasera! Mi chiamo Zainab Qureshi.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0131",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Piacere, Zainab! Lei è pakistana?"
+    }
+   ]
+  },
+  {
+   "id": "i0132",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, sono pakistana, di Lahore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0133",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E Lei? Come si chiama?"
+    }
+   ]
+  },
+  {
+   "id": "i0134",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Mi chiamo Youssef Amrani. Piacere!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0135",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Piacere! Di dove sei?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0136",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sono di Casablanca, sono marocchino. Parlo arabo e italiano.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0137",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Io parlo urdu e inglese. E anche italiano!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0138",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie, Zainab. Grazie, Youssef."
+    }
+   ]
+  },
+  {
+   "id": "i0139",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno! Come si chiama?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0140",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buongiorno! Mi chiamo Imran Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "i0141",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Piacere, signor Qureshi. Di dov'è?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0142",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sono pakistano."
+    }
+   ]
+  },
+  {
+   "id": "i0143",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Lei parla italiano?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0144",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, parlo italiano. Parlo anche urdu e inglese."
+    }
+   ]
+  },
+  {
+   "id": "i0145",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie, signor Qureshi. Arrivederci!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0146",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Arrivederci!"
+    }
+   ]
+  },
+  {
+   "id": "i0147",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Mi chiamo Zainab. Sono pakistana, di Lahore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0148",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef è marocchino. Parla arabo."
+    }
+   ]
+  },
+  {
+   "id": "i0149",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sono pakistano. Non sono italiano."
+    }
+   ]
+  },
+  {
+   "id": "i0150",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Tu sei di Milano?"
+    }
+   ]
+  },
+  {
+   "id": "i0151",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Mi chiamo Zainab Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "i0152",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sono pakistana, di Lahore."
+    }
+   ]
+  },
+  {
+   "id": "i0153",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Parlo urdu e inglese."
+    }
+   ]
+  },
+  {
+   "id": "i0154",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, come si chiama?"
+    }
+   ]
+  },
+  {
+   "id": "i0155",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Io sono Giulia Rossi. Come si chiama?"
+    }
+   ]
+  },
+  {
+   "id": "i0156",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "avere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0157",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "famiglia",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0158",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "padre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0159",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "madre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0160",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "fratello",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0161",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sorella",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0162",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "figlio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0163",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "figlia",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0164",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "marito",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0165",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "moglie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0166",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "genitori",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0167",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "il",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0168",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0169",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "la",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0170",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "un",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0171",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "una",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0172",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0173",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "anno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0174",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "chi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0175",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "undici",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0176",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "dodici",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0177",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tredici",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0178",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "quattordici",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0179",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "quindici",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0180",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sedici",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0181",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "diciassette",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0182",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "diciotto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0183",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "diciannove",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0184",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "venti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0185",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Nora ha sei anni."
+    }
+   ]
+  },
+  {
+   "id": "i0186",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mio fratello ha diciannove anni."
+    }
+   ]
+  },
+  {
+   "id": "i0187",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Hai figli? — No, non ho figli."
+    }
+   ]
+  },
+  {
+   "id": "i0188",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il fratello, la sorella, l'anno."
+    }
+   ]
+  },
+  {
+   "id": "i0189",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "I fratelli, le sorelle, gli anni."
+    }
+   ]
+  },
+  {
+   "id": "i0190",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il padre di Zainab è di Lahore."
+    }
+   ]
+  },
+  {
+   "id": "i0191",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ho un fratello e una sorella."
+    }
+   ]
+  },
+  {
+   "id": "i0192",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef ha una figlia."
+    }
+   ]
+  },
+  {
+   "id": "i0193",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mia madre e mio padre sono di Lahore."
+    }
+   ]
+  },
+  {
+   "id": "i0194",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "I miei genitori sono di Lahore."
+    }
+   ]
+  },
+  {
+   "id": "i0195",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La mia famiglia è di Lahore."
+    }
+   ]
+  },
+  {
+   "id": "i0196",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab, chi sono?"
+    }
+   ]
+  },
+  {
+   "id": "i0197",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "È la mia famiglia: mia madre e mio padre.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0198",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E lui? Chi è?"
+    }
+   ]
+  },
+  {
+   "id": "i0199",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "È mio fratello. Ha diciannove anni.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0200",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Lei ha una sorella?"
+    }
+   ]
+  },
+  {
+   "id": "i0201",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, ho una sorella. Ha sedici anni.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0202",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E Lei ha figli?"
+    }
+   ]
+  },
+  {
+   "id": "i0203",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "No, non ho figli.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0204",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E Lei è di Lahore?"
+    }
+   ]
+  },
+  {
+   "id": "i0205",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, la mia famiglia è di Lahore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0206",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Youssef, hai figli?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0207",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, ho una figlia, Nora. Ha sei anni.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0208",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "E chi è Salma?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0209",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Salma è mia moglie. È marocchina, di Casablanca.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0210",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E tu? Hai figli?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0211",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "No, non ho figli. Ho un fratello e una sorella.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0212",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E i genitori? Sono di Lahore?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0213",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, i miei genitori sono di Lahore. E anche mio fratello e mia sorella.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0214",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Nora ha sei anni."
+    }
+   ]
+  },
+  {
+   "id": "i0215",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il fratello di Zainab ha diciannove anni."
+    }
+   ]
+  },
+  {
+   "id": "i0216",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Ho un fratello e una sorella.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0217",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Hanno undici anni."
+    }
+   ]
+  },
+  {
+   "id": "i0218",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ho un fratello e una sorella."
+    }
+   ]
+  },
+  {
+   "id": "i0219",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mio fratello ha diciannove anni."
+    }
+   ]
+  },
+  {
+   "id": "i0220",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La mia famiglia è di Lahore."
+    }
+   ]
+  },
+  {
+   "id": "i0221",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Chi è lui? — È mio padre."
+    }
+   ]
+  },
+  {
+   "id": "i0222",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Chi è lui? È il padre?"
+    }
+   ]
+  },
+  {
+   "id": "i0223",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lavorare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0224",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "studiare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0225",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "abitare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0226",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "fare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0227",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lavoro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0228",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "insegnante",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0229",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "studente",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0230",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "infermiere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0231",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "operaio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0232",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "autista",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0233",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cuoco",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0234",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "badante",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0235",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "magazzino",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0236",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "turno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0237",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "capo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0238",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "a",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0239",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "in",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0240",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "che",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0241",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cosa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0242",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "trenta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0243",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "quaranta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0244",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cinquanta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0245",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sessanta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0246",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cento",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0247",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Imran lavora in un magazzino."
+    }
+   ]
+  },
+  {
+   "id": "i0248",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Che lavoro fai? — Studio l'italiano."
+    }
+   ]
+  },
+  {
+   "id": "i0249",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Abitiamo a Milano."
+    }
+   ]
+  },
+  {
+   "id": "i0250",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sono infermiera. — Faccio l'infermiera."
+    }
+   ]
+  },
+  {
+   "id": "i0251",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef fa l'autista."
+    }
+   ]
+  },
+  {
+   "id": "i0252",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Imran è capo turno in un magazzino."
+    }
+   ]
+  },
+  {
+   "id": "i0253",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Abito a Milano, in Italia."
+    }
+   ]
+  },
+  {
+   "id": "i0254",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Lahore è in Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "i0255",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab ha ventisette anni."
+    }
+   ]
+  },
+  {
+   "id": "i0256",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Imran ha trentatré anni."
+    }
+   ]
+  },
+  {
+   "id": "i0257",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ventuno, ventotto, ventitré."
+    }
+   ]
+  },
+  {
+   "id": "i0258",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Youssef, che lavoro fai?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0259",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Faccio l'autista. E tu? Lavori?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0260",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "No, non lavoro. Studio l'italiano.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0261",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E in Pakistan?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0262",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sono infermiera. In Italia non lavoro.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0263",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E Imran? Che lavoro fa?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0264",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Imran lavora in un magazzino. È capo turno.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0265",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Dove abitate?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0266",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Abitiamo a Milano. E tu?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0267",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Anche io abito a Milano.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0268",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera. Lei abita a Milano?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0269",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, abito a Milano.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0270",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il marito lavora?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0271",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, lavora in un magazzino. Fa il capo turno.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0272",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Lei ha ventisette anni?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0273",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, ho ventisette anni. Mio marito ha trentatré anni.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0274",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie, signora Qureshi.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0275",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Grazie a Lei! Arrivederci.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0276",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sono capo turno in un magazzino."
+    }
+   ]
+  },
+  {
+   "id": "i0277",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Imran ha trentatré anni."
+    }
+   ]
+  },
+  {
+   "id": "i0278",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Faccio l'autista. Abito a Milano.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0279",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Cento, cinquanta, sessanta."
+    }
+   ]
+  },
+  {
+   "id": "i0280",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sono infermiera. In Italia non lavoro."
+    }
+   ]
+  },
+  {
+   "id": "i0281",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Abito a Milano."
+    }
+   ]
+  },
+  {
+   "id": "i0282",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mio marito lavora in un magazzino."
+    }
+   ]
+  },
+  {
+   "id": "i0283",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, che lavoro fa?"
+    }
+   ]
+  },
+  {
+   "id": "i0284",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Che lavoro fa?"
+    }
+   ]
+  },
+  {
+   "id": "i0285",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ora",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0286",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mezzo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0287",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "quarto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0288",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "meno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0289",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mezzogiorno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0290",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "giorno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0291",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mattina",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0292",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pomeriggio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0293",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sera",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0294",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "notte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0295",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "oggi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0296",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "alzarsi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0297",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "andare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0298",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "venire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0299",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mangiare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0300",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cominciare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0301",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "finire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0302",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "dormire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0303",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "colazione",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0304",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pranzo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0305",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cena",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0306",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "poi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0307",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "presto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0308",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tardi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0309",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Che ore sono? — Sono le otto."
+    }
+   ]
+  },
+  {
+   "id": "i0310",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "È l'una. È mezzogiorno."
+    }
+   ]
+  },
+  {
+   "id": "i0311",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sono le tre e mezza."
+    }
+   ]
+  },
+  {
+   "id": "i0312",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sono le otto meno un quarto."
+    }
+   ]
+  },
+  {
+   "id": "i0313",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vado al lavoro alle sei."
+    }
+   ]
+  },
+  {
+   "id": "i0314",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vieni al CPIA oggi? — Sì, vengo."
+    }
+   ]
+  },
+  {
+   "id": "i0315",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Imran finisce alle tre e poi dorme."
+    }
+   ]
+  },
+  {
+   "id": "i0316",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Imran si alza alle cinque."
+    }
+   ]
+  },
+  {
+   "id": "i0317",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi alzo alle sette."
+    }
+   ]
+  },
+  {
+   "id": "i0318",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Comincio alle sei e mezza."
+    }
+   ]
+  },
+  {
+   "id": "i0319",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mangio all'una."
+    }
+   ]
+  },
+  {
+   "id": "i0320",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vado al lavoro."
+    }
+   ]
+  },
+  {
+   "id": "i0321",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "La mattina mi alzo alle sette.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0322",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Io mi alzo alle cinque!"
+    }
+   ]
+  },
+  {
+   "id": "i0323",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Alle cinque? È presto!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0324",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì. Comincio alle sei e mezza."
+    }
+   ]
+  },
+  {
+   "id": "i0325",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Oggi finisci tardi?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0326",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "No, finisco alle tre. Poi mangio e dormo."
+    }
+   ]
+  },
+  {
+   "id": "i0327",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Io la mattina faccio colazione e poi studio.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0328",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E la sera?"
+    }
+   ]
+  },
+  {
+   "id": "i0329",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Oggi vado al CPIA alle sei e mezza.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0330",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E la cena?"
+    }
+   ]
+  },
+  {
+   "id": "i0331",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "La cena è alle nove.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0332",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Alle nove? È tardi!"
+    }
+   ]
+  },
+  {
+   "id": "i0333",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Che ore sono, Youssef?"
+    }
+   ]
+  },
+  {
+   "id": "i0334",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sono le sei e mezza.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0335",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì, cominciamo! Lei va al lavoro la mattina?"
+    }
+   ]
+  },
+  {
+   "id": "i0336",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, vado al lavoro alle otto meno un quarto.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0337",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E finisce tardi?"
+    }
+   ]
+  },
+  {
+   "id": "i0338",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "No, finisco alle quattro e un quarto. Poi vengo al CPIA.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0339",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E il pranzo?"
+    }
+   ]
+  },
+  {
+   "id": "i0340",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Mangio a mezzogiorno.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0341",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sono le otto e mezza."
+    }
+   ]
+  },
+  {
+   "id": "i0342",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sono le otto meno un quarto."
+    }
+   ]
+  },
+  {
+   "id": "i0343",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Comincia alle diciotto e trenta."
+    }
+   ]
+  },
+  {
+   "id": "i0344",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Mi alzo alle cinque e vado al lavoro."
+    }
+   ]
+  },
+  {
+   "id": "i0345",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Che ore sono? — Sono le otto."
+    }
+   ]
+  },
+  {
+   "id": "i0346",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La mattina mi alzo alle sette."
+    }
+   ]
+  },
+  {
+   "id": "i0347",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vado al lavoro alle otto."
+    }
+   ]
+  },
+  {
+   "id": "i0348",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La sera vengo al CPIA."
+    }
+   ]
+  },
+  {
+   "id": "i0349",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Che ore sono?"
+    }
+   ]
+  },
+  {
+   "id": "i0350",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lunedì",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0351",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "martedì",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0352",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mercoledì",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0353",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "giovedì",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0354",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "venerdì",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0355",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sabato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0356",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "domenica",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0357",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "gennaio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0358",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "febbraio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0359",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "marzo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0360",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "aprile",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0361",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "maggio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0362",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "giugno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0363",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "luglio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0364",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "agosto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0365",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "settembre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0366",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ottobre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0367",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "novembre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0368",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "dicembre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0369",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "settimana",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0370",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mese",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0371",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "compleanno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0372",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "primo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0373",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "caldo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0374",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "freddo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0375",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "piovere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0376",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sole",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0377",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "estate",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0378",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "inverno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0379",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Oggi è lunedì quattordici settembre."
+    }
+   ]
+  },
+  {
+   "id": "i0380",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il compleanno di Zainab è il ventitré marzo."
+    }
+   ]
+  },
+  {
+   "id": "i0381",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il primo maggio."
+    }
+   ]
+  },
+  {
+   "id": "i0382",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il lunedì e il mercoledì vado al CPIA."
+    }
+   ]
+  },
+  {
+   "id": "i0383",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La domenica Imran non lavora."
+    }
+   ]
+  },
+  {
+   "id": "i0384",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "A Milano d'inverno fa freddo."
+    }
+   ]
+  },
+  {
+   "id": "i0385",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Oggi piove. Domenica c'è il sole."
+    }
+   ]
+  },
+  {
+   "id": "i0386",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Oggi è mercoledì sette ottobre."
+    }
+   ]
+  },
+  {
+   "id": "i0387",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, il lunedì e il mercoledì vengo al CPIA.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0388",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab, Lei quando fa il compleanno?"
+    }
+   ]
+  },
+  {
+   "id": "i0389",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Il ventitré marzo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0390",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "A marzo! Io a luglio, il primo luglio."
+    }
+   ]
+  },
+  {
+   "id": "i0391",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "A luglio fa caldo a Milano?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0392",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì, d'estate fa caldo. E d'inverno fa freddo."
+    }
+   ]
+  },
+  {
+   "id": "i0393",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "E piove?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0394",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì, a novembre piove."
+    }
+   ]
+  },
+  {
+   "id": "i0395",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "A Lahore a giugno fa caldo!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0396",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Imran, sabato lavori?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0397",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, sabato lavoro. La domenica non lavoro."
+    }
+   ]
+  },
+  {
+   "id": "i0398",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "E domenica piove?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0399",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "No, domenica c'è il sole."
+    }
+   ]
+  },
+  {
+   "id": "i0400",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Fa freddo?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0401",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "No, non fa freddo."
+    }
+   ]
+  },
+  {
+   "id": "i0402",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Lunedì vado al CPIA. E tu?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0403",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Lunedì lavoro. Finisco alle tre."
+    }
+   ]
+  },
+  {
+   "id": "i0404",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Oggi è lunedì quattordici settembre."
+    }
+   ]
+  },
+  {
+   "id": "i0405",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Il mio compleanno è il ventitré marzo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0406",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Oggi piove e fa freddo."
+    }
+   ]
+  },
+  {
+   "id": "i0407",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Lunedì, martedì, mercoledì."
+    }
+   ]
+  },
+  {
+   "id": "i0408",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il mio compleanno è il ventitré marzo."
+    }
+   ]
+  },
+  {
+   "id": "i0409",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il lunedì e il mercoledì vado al CPIA."
+    }
+   ]
+  },
+  {
+   "id": "i0410",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "D'inverno fa freddo."
+    }
+   ]
+  },
+  {
+   "id": "i0411",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Oggi piove."
+    }
+   ]
+  },
+  {
+   "id": "i0412",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Che giorno è oggi?"
+    }
+   ]
+  },
+  {
+   "id": "i0413",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "città",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0414",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "via",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0415",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "piazza",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0416",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "stazione",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0417",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "farmacia",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0418",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "banca",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0419",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "posta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0420",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "supermercato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0421",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mercato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0422",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ospedale",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0423",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "parco",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0424",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "moschea",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0425",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ci",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0426",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "vicino",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0427",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lontano",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0428",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "davanti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0429",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "accanto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0430",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "destra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0431",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sinistra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0432",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "dritto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0433",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "girare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0434",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vicino al parco c'è una farmacia."
+    }
+   ]
+  },
+  {
+   "id": "i0435",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "In via Padova ci sono due supermercati."
+    }
+   ]
+  },
+  {
+   "id": "i0436",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, dov'è la stazione?"
+    }
+   ]
+  },
+  {
+   "id": "i0437",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La farmacia è accanto alla banca."
+    }
+   ]
+  },
+  {
+   "id": "i0438",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il mercato è lontano dalla stazione."
+    }
+   ]
+  },
+  {
+   "id": "i0439",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vado in farmacia e poi al supermercato."
+    }
+   ]
+  },
+  {
+   "id": "i0440",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, dov'è la stazione? — Vada dritto e giri a sinistra."
+    }
+   ]
+  },
+  {
+   "id": "i0441",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La banca? Giri a destra: è lì."
+    }
+   ]
+  },
+  {
+   "id": "i0442",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Scusi, signora, c'è una farmacia?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0443",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì, c'è una farmacia vicino alla stazione.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0444",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Dov'è la stazione? È lontana?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0445",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "No, non è lontana. Vada dritto e giri a destra.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0446",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Dritto e poi a destra?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0447",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì. La farmacia è accanto alla banca, davanti alla posta.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0448",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Accanto alla banca. Grazie, signora!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0449",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Prego. Arrivederci!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0450",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Zainab, in che via abiti?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0451",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Abito in via Padova.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0452",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Che cosa c'è in via Padova?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0453",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "C'è un mercato e ci sono due supermercati.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0454",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "C'è una moschea?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0455",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, c'è una moschea vicino al parco.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0456",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E la stazione? È lontana?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0457",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "No, non è lontana. E tu, dove abiti?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0458",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Io abito vicino all'ospedale. Accanto all'ospedale c'è una piazza.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0459",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Giri a sinistra."
+    }
+   ]
+  },
+  {
+   "id": "i0460",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "In piazza ci sono due farmacie."
+    }
+   ]
+  },
+  {
+   "id": "i0461",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Abito in via Padova, vicino al parco.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0462",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vada dritto e giri a destra."
+    }
+   ]
+  },
+  {
+   "id": "i0463",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, dov'è la stazione?"
+    }
+   ]
+  },
+  {
+   "id": "i0464",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vicino al parco c'è una farmacia."
+    }
+   ]
+  },
+  {
+   "id": "i0465",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "In via Padova ci sono due supermercati."
+    }
+   ]
+  },
+  {
+   "id": "i0466",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vada dritto e giri a sinistra."
+    }
+   ]
+  },
+  {
+   "id": "i0467",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno! Prego?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0468",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "prendere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0469",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "autobus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0470",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tram",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0471",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "metro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0472",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "treno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0473",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "macchina",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0474",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "bicicletta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0475",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "piede",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0476",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "biglietto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0477",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "abbonamento",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0478",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "fermata",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0479",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "binario",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0480",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "partire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0481",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "arrivare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0482",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "quando",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0483",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "minuto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0484",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "andata",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0485",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ritorno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0486",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "orario",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0487",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef va al lavoro in tram."
+    }
+   ]
+  },
+  {
+   "id": "i0488",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il sabato vado al mercato a piedi."
+    }
+   ]
+  },
+  {
+   "id": "i0489",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Prendo la metro alle sei."
+    }
+   ]
+  },
+  {
+   "id": "i0490",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "A che ora parte il treno? — Alle nove e quindici."
+    }
+   ]
+  },
+  {
+   "id": "i0491",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Da quale binario parte? — Dal binario quattro."
+    }
+   ]
+  },
+  {
+   "id": "i0492",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Quando arriva il tram?"
+    }
+   ]
+  },
+  {
+   "id": "i0493",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il treno parte da Milano e arriva a Como."
+    }
+   ]
+  },
+  {
+   "id": "i0494",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Un biglietto di andata e ritorno per Como, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0495",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buongiorno! Prego?",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0496",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Buongiorno. Un abbonamento per un mese, per favore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0497",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Prende la metro?",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0498",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì. Il lunedì e il mercoledì vado al CPIA in metro.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0499",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "L'abbonamento è per la metro, il tram e l'autobus.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0500",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "E dov'è la fermata del tram?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0501",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "È davanti alla stazione, a destra.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0502",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "È lontana?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0503",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "No, sono cinque minuti a piedi.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0504",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Cinque minuti. Grazie!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0505",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Prego. Arrivederci!",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0506",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buongiorno. Due biglietti di andata e ritorno per Como, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0507",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Per oggi?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0508",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, per oggi. Quando parte il treno?"
+    }
+   ]
+  },
+  {
+   "id": "i0509",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "C'è un treno alle nove e quindici.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0510",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Da quale binario?"
+    }
+   ]
+  },
+  {
+   "id": "i0511",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Dal binario quattro.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0512",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E a che ora arriva a Como?"
+    }
+   ]
+  },
+  {
+   "id": "i0513",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Arriva alle dieci e cinque.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0514",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E il ritorno? C'è un treno la sera?"
+    }
+   ]
+  },
+  {
+   "id": "i0515",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì, c'è un treno alle diciotto e trenta.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0516",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Grazie. Arrivederci!"
+    }
+   ]
+  },
+  {
+   "id": "i0517",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il treno per Como parte dal binario quattro."
+    }
+   ]
+  },
+  {
+   "id": "i0518",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il treno arriva alle nove e quindici."
+    }
+   ]
+  },
+  {
+   "id": "i0519",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Faccio l'autista del tram.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0520",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vado al lavoro a piedi."
+    }
+   ]
+  },
+  {
+   "id": "i0521",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Un biglietto di andata e ritorno per Como, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0522",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "A che ora parte il treno?"
+    }
+   ]
+  },
+  {
+   "id": "i0523",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vado al lavoro in autobus."
+    }
+   ]
+  },
+  {
+   "id": "i0524",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Dov'è la fermata del tram?"
+    }
+   ]
+  },
+  {
+   "id": "i0525",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buongiorno! Dove va?",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0526",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "volere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0527",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "costare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0528",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "quanto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0529",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pane",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0530",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "riso",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0531",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pasta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0532",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "carne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0533",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pollo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0534",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "agnello",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0535",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pesce",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0536",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "verdura",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0537",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "frutta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0538",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mela",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0539",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pomodoro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0540",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cipolla",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0541",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "latte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0542",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "acqua",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0543",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "uovo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0544",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "olio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0545",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "sale",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0546",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "halal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0547",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "chilo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0548",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "bottiglia",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0549",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "euro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0550",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "poco",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0551",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "soldi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0552",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vorrei un chilo di pomodori."
+    }
+   ]
+  },
+  {
+   "id": "i0553",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Quanto costa il pane? — Due euro."
+    }
+   ]
+  },
+  {
+   "id": "i0554",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Quanto costano le mele? — Due euro e cinquanta al chilo."
+    }
+   ]
+  },
+  {
+   "id": "i0555",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vorrei del pane e un po' di latte."
+    }
+   ]
+  },
+  {
+   "id": "i0556",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Una bottiglia di olio e un chilo di cipolle."
+    }
+   ]
+  },
+  {
+   "id": "i0557",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sei uova, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0558",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Un euro, due euro."
+    }
+   ]
+  },
+  {
+   "id": "i0559",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buongiorno, signora!",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0560",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Buongiorno. La carne è halal?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0561",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, è halal.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0562",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Vorrei un chilo di agnello, per favore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0563",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Un chilo di agnello. E poi?",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0564",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Quanto costa il pollo?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0565",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Il pollo costa otto euro al chilo, l'agnello venti euro.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0566",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Vorrei anche un chilo di pollo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0567",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sono ventotto euro.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0568",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Grazie. Arrivederci!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0569",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Zainab, quanto costano le mele?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0570",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Due euro e cinquanta al chilo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0571",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E i pomodori?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0572",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "I pomodori costano tre euro al chilo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0573",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Vorrei un chilo di mele per Nora.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0574",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Io vorrei sei uova e una bottiglia di olio.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0575",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Oggi ho pochi soldi!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0576",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Le cipolle costano poco: un euro al chilo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0577",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Vorrei anche un chilo di cipolle.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0578",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "E io vorrei del pane e un po' di riso.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0579",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il pane costa tre euro e venti."
+    }
+   ]
+  },
+  {
+   "id": "i0580",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vorrei un chilo di pomodori."
+    }
+   ]
+  },
+  {
+   "id": "i0581",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Mangio carne halal.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0582",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Una bottiglia di acqua costa un euro."
+    }
+   ]
+  },
+  {
+   "id": "i0583",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vorrei un chilo di pomodori, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0584",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Quanto costa?"
+    }
+   ]
+  },
+  {
+   "id": "i0585",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La carne è halal?"
+    }
+   ]
+  },
+  {
+   "id": "i0586",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vorrei del pane e un po' di latte."
+    }
+   ]
+  },
+  {
+   "id": "i0587",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buongiorno! Che cosa prende oggi?",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0588",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "caffè",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0589",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tè",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0590",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "zucchero",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0591",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "succo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0592",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cornetto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0593",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "panino",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0594",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pizza",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0595",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "dolce",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0596",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "bere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0597",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "potere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0598",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "conto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0599",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cameriere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0600",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "maiale",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0601",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "alcol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0602",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "senza",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0603",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "con",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0604",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "piatto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0605",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "bicchiere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0606",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "bar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0607",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "gelato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0608",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Non bevo alcol."
+    }
+   ]
+  },
+  {
+   "id": "i0609",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Posso avere il conto, per favore?"
+    }
+   ]
+  },
+  {
+   "id": "i0610",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vuoi un tè?"
+    }
+   ]
+  },
+  {
+   "id": "i0611",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Un panino senza maiale, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0612",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Un tè con latte e senza zucchero."
+    }
+   ]
+  },
+  {
+   "id": "i0613",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Per me un caffè e un cornetto."
+    }
+   ]
+  },
+  {
+   "id": "i0614",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Prendo una pizza e una bottiglia di acqua."
+    }
+   ]
+  },
+  {
+   "id": "i0615",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il conto, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0616",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab, Youssef, venite al bar?"
+    }
+   ]
+  },
+  {
+   "id": "i0617",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, grazie!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0618",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Diamoci del tu! Io sono Giulia."
+    }
+   ]
+  },
+  {
+   "id": "i0619",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Grazie, Giulia!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0620",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Che cosa prendete?"
+    }
+   ]
+  },
+  {
+   "id": "i0621",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Per me un tè senza zucchero.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0622",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Io prendo un caffè. E tu, Giulia, che cosa bevi?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0623",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Bevo un succo. Zainab, vuoi un cornetto?"
+    }
+   ]
+  },
+  {
+   "id": "i0624",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, grazie, un cornetto.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0625",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E per me un gelato!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0626",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Un gelato? Oggi fa freddo!"
+    }
+   ]
+  },
+  {
+   "id": "i0627",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buonasera! Che cosa prendete?",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0628",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Una pizza, per favore. C'è maiale?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0629",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "No, la pizza è con pomodoro e verdura.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0630",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, prendo la pizza.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0631",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Per me un panino senza maiale, per favore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0632",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E da bere?",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0633",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Una bottiglia di acqua e due bicchieri, per favore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0634",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Io non bevo alcol. C'è un succo di frutta?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0635",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, c'è.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0636",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Un succo, per favore. E poi un dolce!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0637",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Il conto, per favore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0638",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Prego. Sono venti euro.",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0639",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Per me un caffè e un cornetto."
+    }
+   ]
+  },
+  {
+   "id": "i0640",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Non bevo alcol.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0641",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Non mangio maiale.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0642",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Posso avere il conto, per favore?"
+    }
+   ]
+  },
+  {
+   "id": "i0643",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Per me un tè, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0644",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Posso avere il conto?"
+    }
+   ]
+  },
+  {
+   "id": "i0645",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Non bevo alcol."
+    }
+   ]
+  },
+  {
+   "id": "i0646",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "C'è maiale?"
+    }
+   ]
+  },
+  {
+   "id": "i0647",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buonasera! Che cosa prende?",
+     "pitch": "-10Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0648",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "camicia",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0649",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "giaccone",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0650",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "gonna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0651",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "maglietta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0652",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pantaloni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0653",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "scarpa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0654",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "vestito",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0655",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "velo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0656",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "taglia",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0657",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "bianco",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0658",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "nero",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0659",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "rosso",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0660",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "blu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0661",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "verde",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0662",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "caro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0663",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "troppo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0664",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "molto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0665",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0666",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "questo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0667",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "quello",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0668",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "negozio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0669",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "provare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0670",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Una camicia bianca e i pantaloni neri."
+    }
+   ]
+  },
+  {
+   "id": "i0671",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Le scarpe rosse sono troppo care."
+    }
+   ]
+  },
+  {
+   "id": "i0672",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il giaccone è caro, ma è molto caldo."
+    }
+   ]
+  },
+  {
+   "id": "i0673",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Posso provare questa gonna?"
+    }
+   ]
+  },
+  {
+   "id": "i0674",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Questo giaccone è nero; quello lì è verde."
+    }
+   ]
+  },
+  {
+   "id": "i0675",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno, signora!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0676",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Buongiorno. Vorrei un giaccone per l'inverno.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0677",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Che taglia?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0678",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "La quarantadue.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0679",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Questo giaccone nero è la quarantadue.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0680",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Posso provare quello verde?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0681",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Quello lì? Sì, prego.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0682",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Quanto costa?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0683",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Cento euro.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0684",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "È troppo caro. E il giaccone nero?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0685",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il nero costa sessanta euro. È molto caldo.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0686",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Prendo il giaccone nero, grazie.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0687",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Zainab, quanto costa questo giaccone?"
+    }
+   ]
+  },
+  {
+   "id": "i0688",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sessanta euro. È caro, ma è molto caldo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0689",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Il negozio è in via Padova?"
+    }
+   ]
+  },
+  {
+   "id": "i0690",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, accanto alla banca. Ci sono anche camicie e pantaloni.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0691",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Io vorrei una camicia bianca per il lavoro."
+    }
+   ]
+  },
+  {
+   "id": "i0692",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Ci sono anche scarpe nere, ma sono troppo care.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0693",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Troppo care? Quanto costano?"
+    }
+   ]
+  },
+  {
+   "id": "i0694",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Cento euro.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0695",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Cento euro! No, grazie."
+    }
+   ]
+  },
+  {
+   "id": "i0696",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Io vorrei un velo blu e una gonna verde.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0697",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Lunedì pomeriggio andiamo al negozio?"
+    }
+   ]
+  },
+  {
+   "id": "i0698",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, lunedì pomeriggio.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0699",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Questa gonna verde costa trenta euro."
+    }
+   ]
+  },
+  {
+   "id": "i0700",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "La mia taglia è la quarantadue.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0701",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Le scarpe rosse sono troppo care."
+    }
+   ]
+  },
+  {
+   "id": "i0702",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Vorrei una camicia bianca per il lavoro."
+    }
+   ]
+  },
+  {
+   "id": "i0703",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Posso provare questo giaccone?"
+    }
+   ]
+  },
+  {
+   "id": "i0704",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La mia taglia è la quarantadue."
+    }
+   ]
+  },
+  {
+   "id": "i0705",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "È troppo caro."
+    }
+   ]
+  },
+  {
+   "id": "i0706",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vorrei una camicia bianca."
+    }
+   ]
+  },
+  {
+   "id": "i0707",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno! Prego?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0708",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "casa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0709",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "appartamento",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0710",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "stanza",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0711",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "camera",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0712",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cucina",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0713",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "bagno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0714",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "letto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0715",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tavolo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0716",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sedia",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0717",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "finestra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0718",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "porta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0719",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "affitto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0720",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "padrone",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0721",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "piano",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0722",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "riscaldamento",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0723",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "grande",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0724",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "piccolo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0725",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "su",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0726",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sotto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0727",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cercare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0728",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "secondo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0729",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "terzo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0730",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il pane è sul tavolo."
+    }
+   ]
+  },
+  {
+   "id": "i0731",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Nella cucina c'è un tavolo grande."
+    }
+   ]
+  },
+  {
+   "id": "i0732",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Le scarpe sono sotto il letto."
+    }
+   ]
+  },
+  {
+   "id": "i0733",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Abitiamo al terzo piano."
+    }
+   ]
+  },
+  {
+   "id": "i0734",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il bagno è la seconda porta a destra."
+    }
+   ]
+  },
+  {
+   "id": "i0735",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buongiorno, signora Bianchi. Sono Imran Qureshi, del terzo piano."
+    }
+   ]
+  },
+  {
+   "id": "i0736",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno, signor Qureshi!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0737",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Signora, il riscaldamento non va."
+    }
+   ]
+  },
+  {
+   "id": "i0738",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Non va? Nella cucina?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0739",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Non va nella cucina e nella camera."
+    }
+   ]
+  },
+  {
+   "id": "i0740",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E nel bagno?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0741",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Nel bagno va. Ma in casa fa freddo!"
+    }
+   ]
+  },
+  {
+   "id": "i0742",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Lunedì mattina vengo io.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0743",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Grazie, signora. Lunedì mattina Zainab è a casa."
+    }
+   ]
+  },
+  {
+   "id": "i0744",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Arrivederci, signor Qureshi!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0745",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Arrivederci!"
+    }
+   ]
+  },
+  {
+   "id": "i0746",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Giulia, questa è la cucina.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0747",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "È grande!"
+    }
+   ]
+  },
+  {
+   "id": "i0748",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, la cucina è grande, ma il bagno è piccolo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0749",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Quante stanze ci sono?"
+    }
+   ]
+  },
+  {
+   "id": "i0750",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Ci sono due stanze, poi la cucina e il bagno.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0751",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Abitate al terzo piano?"
+    }
+   ]
+  },
+  {
+   "id": "i0752",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, al terzo piano. Questa è la camera, con il letto e una finestra grande.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0753",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E il tavolo?"
+    }
+   ]
+  },
+  {
+   "id": "i0754",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Il tavolo è nella cucina, con quattro sedie.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0755",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E la padrona di casa abita lì?"
+    }
+   ]
+  },
+  {
+   "id": "i0756",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, la signora Bianchi abita al secondo piano.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0757",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il bagno è la seconda porta a destra."
+    }
+   ]
+  },
+  {
+   "id": "i0758",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Abito al terzo piano.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0759",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Le scarpe sono sotto il letto."
+    }
+   ]
+  },
+  {
+   "id": "i0760",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Il riscaldamento non va."
+    }
+   ]
+  },
+  {
+   "id": "i0761",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Abito al terzo piano."
+    }
+   ]
+  },
+  {
+   "id": "i0762",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Nella cucina c'è un tavolo grande."
+    }
+   ]
+  },
+  {
+   "id": "i0763",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il riscaldamento non va."
+    }
+   ]
+  },
+  {
+   "id": "i0764",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Cerco un appartamento con due stanze."
+    }
+   ]
+  },
+  {
+   "id": "i0765",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno! Chi è?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0766",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "medico",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0767",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "appuntamento",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0768",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "malato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0769",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "testa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0770",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "pancia",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0771",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "gola",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0772",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "schiena",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0773",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "braccio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0774",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "gamba",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0775",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "mano",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0776",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "occhio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0777",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "febbre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0778",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "dolore",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0779",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "male",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0780",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "medicina",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0781",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ricetta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0782",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "fame",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0783",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sete",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0784",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "stanco",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0785",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "dovere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0786",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "perché",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0787",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi fa male la schiena."
+    }
+   ]
+  },
+  {
+   "id": "i0788",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi fanno male i piedi."
+    }
+   ]
+  },
+  {
+   "id": "i0789",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ho mal di gola."
+    }
+   ]
+  },
+  {
+   "id": "i0790",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ho la febbre e sono stanca."
+    }
+   ]
+  },
+  {
+   "id": "i0791",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Imran ha sete."
+    }
+   ]
+  },
+  {
+   "id": "i0792",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef è malato."
+    }
+   ]
+  },
+  {
+   "id": "i0793",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Devo andare dal medico."
+    }
+   ]
+  },
+  {
+   "id": "i0794",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Perché non vieni? — Perché sono malata."
+    }
+   ]
+  },
+  {
+   "id": "i0795",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab deve prendere la medicina."
+    }
+   ]
+  },
+  {
+   "id": "i0796",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Pronto? Buongiorno.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0797",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Buongiorno, dottoressa. Sono Zainab Qureshi. Vorrei un appuntamento.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0798",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Che cosa ha?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0799",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Ho la febbre e mi fa male la testa.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0800",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Da quando?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0801",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Da sabato. E sono molto stanca.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0802",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mangia?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0803",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Poco. Non ho fame, ma ho sete.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0804",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Deve venire oggi. Può venire alle cinque?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0805",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, alle cinque. Grazie, dottoressa.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0806",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Prego. Arrivederci, signora Qureshi.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0807",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno! Prego.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0808",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buongiorno. Mi fa male la gola."
+    }
+   ]
+  },
+  {
+   "id": "i0809",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ha la febbre?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0810",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "No, ma sono stanco e ho mal di testa."
+    }
+   ]
+  },
+  {
+   "id": "i0811",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ha una ricetta del medico?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0812",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "No, non ho la ricetta."
+    }
+   ]
+  },
+  {
+   "id": "i0813",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Questa medicina è senza ricetta. Prenda la medicina tre volte al giorno.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0814",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Tre volte al giorno. Quanto costa?"
+    }
+   ]
+  },
+  {
+   "id": "i0815",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sette euro e cinquanta.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0816",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Grazie. Arrivederci!"
+    }
+   ]
+  },
+  {
+   "id": "i0817",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Arrivederci!",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0818",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi fa male la schiena."
+    }
+   ]
+  },
+  {
+   "id": "i0819",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Ho la febbre e sono stanca.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0820",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Mi fa male la gola."
+    }
+   ]
+  },
+  {
+   "id": "i0821",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Prenda la medicina tre volte al giorno."
+    }
+   ]
+  },
+  {
+   "id": "i0822",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi fa male la testa."
+    }
+   ]
+  },
+  {
+   "id": "i0823",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vorrei un appuntamento, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0824",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ho la febbre."
+    }
+   ]
+  },
+  {
+   "id": "i0825",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Devo andare dal medico."
+    }
+   ]
+  },
+  {
+   "id": "i0826",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno! Che cosa ha?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0827",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "questura",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "i0828",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "prefettura",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0829",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "comune",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0830",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "permesso",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0831",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "soggiorno",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0832",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "modulo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0833",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sportello",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0834",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "domanda",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0835",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "nome",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0836",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cognome",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0837",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "data",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0838",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "nascita",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0839",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "nato",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0840",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "indirizzo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0841",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "numero",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0842",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "passaporto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0843",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "documento",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0844",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "codice fiscale",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0845",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "firmare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0846",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "compilare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0847",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "aperto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0848",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "chiuso",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0849",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Cognome: Qureshi. Nome: Zainab."
+    }
+   ]
+  },
+  {
+   "id": "i0850",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab è nata a Lahore."
+    }
+   ]
+  },
+  {
+   "id": "i0851",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef è nato a Casablanca."
+    }
+   ]
+  },
+  {
+   "id": "i0852",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vorrei fare la domanda per il permesso di soggiorno."
+    }
+   ]
+  },
+  {
+   "id": "i0853",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, dov'è lo sportello?"
+    }
+   ]
+  },
+  {
+   "id": "i0854",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Posso firmare il modulo?"
+    }
+   ]
+  },
+  {
+   "id": "i0855",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno. Prego, il passaporto.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0856",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Buongiorno. Ho il passaporto e il modulo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0857",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie. Cognome?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0858",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Qureshi: Q, U, R, E, S, H, I.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0859",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E il nome?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0860",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Zainab.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0861",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Data di nascita?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0862",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sono nata il ventitré marzo, a Lahore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0863",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Indirizzo?",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0864",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Via Padova, a Milano. Al terzo piano.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0865",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie. Firmi il modulo, per favore.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0866",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì. Grazie, arrivederci!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0867",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Buonasera, signora Rossi. Posso fare una domanda?"
+    }
+   ]
+  },
+  {
+   "id": "i0868",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera, signor Qureshi. Prego!"
+    }
+   ]
+  },
+  {
+   "id": "i0869",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Devo fare il test di italiano della Prefettura."
+    }
+   ]
+  },
+  {
+   "id": "i0870",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E deve fare la domanda?"
+    }
+   ]
+  },
+  {
+   "id": "i0871",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì. Può compilare la domanda con me?"
+    }
+   ]
+  },
+  {
+   "id": "i0872",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì. Ha il passaporto?"
+    }
+   ]
+  },
+  {
+   "id": "i0873",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, ho il passaporto, il permesso di soggiorno e il codice fiscale."
+    }
+   ]
+  },
+  {
+   "id": "i0874",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Nome, cognome, data di nascita… e l'indirizzo?"
+    }
+   ]
+  },
+  {
+   "id": "i0875",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Via Padova, Milano."
+    }
+   ]
+  },
+  {
+   "id": "i0876",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie. Ora la domanda è in Prefettura."
+    }
+   ]
+  },
+  {
+   "id": "i0877",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Grazie, signora Rossi!"
+    }
+   ]
+  },
+  {
+   "id": "i0878",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sono nata a Lahore.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0879",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Lo sportello è chiuso il sabato."
+    }
+   ]
+  },
+  {
+   "id": "i0880",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Devo fare la domanda in Prefettura."
+    }
+   ]
+  },
+  {
+   "id": "i0881",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Compili il modulo e firmi, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i0882",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il mio cognome è Qureshi: Q, U, R, E, S, H, I."
+    }
+   ]
+  },
+  {
+   "id": "i0883",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, dov'è lo sportello?"
+    }
+   ]
+  },
+  {
+   "id": "i0884",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ho il passaporto e il permesso di soggiorno."
+    }
+   ]
+  },
+  {
+   "id": "i0885",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Posso firmare il modulo?"
+    }
+   ]
+  },
+  {
+   "id": "i0886",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buongiorno! Cognome e nome, per favore.",
+     "pitch": "-8Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "i0887",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "giocare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0888",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "calcio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0889",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cricket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0890",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "sport",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0891",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "leggere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0892",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "libro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0893",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "musica",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0894",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cucinare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0895",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "guardare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0896",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0897",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "amico",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0898",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "insieme",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0899",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "domani",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0900",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "fine settimana",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0901",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "prossimo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0902",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "invitare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0903",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "festa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0904",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "volentieri",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0905",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "uscire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0906",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi piace il cricket."
+    }
+   ]
+  },
+  {
+   "id": "i0907",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi piacciono i libri."
+    }
+   ]
+  },
+  {
+   "id": "i0908",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ti piace cucinare?"
+    }
+   ]
+  },
+  {
+   "id": "i0909",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Domani gioco a cricket."
+    }
+   ]
+  },
+  {
+   "id": "i0910",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sabato facciamo una festa."
+    }
+   ]
+  },
+  {
+   "id": "i0911",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il prossimo fine settimana invito gli amici."
+    }
+   ]
+  },
+  {
+   "id": "i0912",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sabato facciamo una festa. Vieni? — Volentieri!"
+    }
+   ]
+  },
+  {
+   "id": "i0913",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ti va di uscire domani? — Mi dispiace, non posso."
+    }
+   ]
+  },
+  {
+   "id": "i0914",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La domenica Imran gioca a cricket."
+    }
+   ]
+  },
+  {
+   "id": "i0915",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Ciao Youssef! Domenica Imran gioca a cricket nel parco.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0916",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "A cricket? Io non gioco a cricket.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0917",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Vieni anche tu? Con Salma e Nora!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0918",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Volentieri! Mi piace guardare lo sport.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0919",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Ti piace il cricket?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0920",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Non molto. Mi piace il calcio!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0921",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Io cucino il pollo e il riso.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0922",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Mi piacciono il pollo e il riso! Salma fa un dolce.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0923",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "A che ora venite?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0924",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Alle undici?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0925",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, alle undici. A domenica!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0926",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Ciao, a domenica!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0927",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Giulia, sabato venti marzo faccio una festa per il mio compleanno.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0928",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Una festa! E il compleanno è sabato?"
+    }
+   ]
+  },
+  {
+   "id": "i0929",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "No, è martedì ventitré, ma la festa è sabato.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0930",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Vengo volentieri! A che ora?"
+    }
+   ]
+  },
+  {
+   "id": "i0931",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Alle otto di sera, a casa, in via Padova.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0932",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Chi viene?"
+    }
+   ]
+  },
+  {
+   "id": "i0933",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Imran, Youssef, Salma, Nora e i miei amici del CPIA.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0934",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Posso fare un dolce?"
+    }
+   ]
+  },
+  {
+   "id": "i0935",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Grazie, volentieri! Ti piace la musica pakistana?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0936",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sì, mi piace molto!"
+    }
+   ]
+  },
+  {
+   "id": "i0937",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "A sabato, Giulia!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0938",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "A sabato! Ciao!"
+    }
+   ]
+  },
+  {
+   "id": "i0939",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sabato faccio una festa.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0940",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "La domenica gioco a cricket nel parco."
+    }
+   ]
+  },
+  {
+   "id": "i0941",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Mi piace il calcio.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0942",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi piacciono i libri e la musica."
+    }
+   ]
+  },
+  {
+   "id": "i0943",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi piace il calcio."
+    }
+   ]
+  },
+  {
+   "id": "i0944",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi piacciono i libri."
+    }
+   ]
+  },
+  {
+   "id": "i0945",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sabato facciamo una festa. Vieni?"
+    }
+   ]
+  },
+  {
+   "id": "i0946",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi dispiace, non posso."
+    }
+   ]
+  },
+  {
+   "id": "i0947",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ciao! Che cosa fai il fine settimana?"
+    }
+   ]
+  },
+  {
+   "id": "i0948",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "ieri",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0949",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "scorso",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0950",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "fa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0951",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "messaggio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0952",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "cartolina",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0953",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "saluto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0954",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "abbraccio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0955",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "visitare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0956",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "viaggiare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0957",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "lago",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0958",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "montagna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0959",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "matrimonio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0960",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tornare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0961",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "vedere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0962",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "incontrare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0963",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "scrivere",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0964",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "bello",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0965",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "tutto",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0966",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "niente",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "i0967",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ieri ho visto Youssef."
+    }
+   ]
+  },
+  {
+   "id": "i0968",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab ha scritto una cartolina."
+    }
+   ]
+  },
+  {
+   "id": "i0969",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Abbiamo mangiato la pizza."
+    }
+   ]
+  },
+  {
+   "id": "i0970",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sabato siamo andati a Como."
+    }
+   ]
+  },
+  {
+   "id": "i0971",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Zainab è tornata a casa tardi."
+    }
+   ]
+  },
+  {
+   "id": "i0972",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Imran è arrivato alle nove."
+    }
+   ]
+  },
+  {
+   "id": "i0973",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Due giorni fa sono tornata a casa tardi."
+    }
+   ]
+  },
+  {
+   "id": "i0974",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La settimana scorsa ho visto Giulia."
+    }
+   ]
+  },
+  {
+   "id": "i0975",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sabato scorso abbiamo visitato il lago."
+    }
+   ]
+  },
+  {
+   "id": "i0976",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Oggi è lunedì diciassette maggio."
+    }
+   ]
+  },
+  {
+   "id": "i0977",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Che cosa avete fatto il fine settimana?"
+    }
+   ]
+  },
+  {
+   "id": "i0978",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sabato sera io e Imran siamo andati a Como in treno.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0979",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "A Como! Avete visto il lago?"
+    }
+   ]
+  },
+  {
+   "id": "i0980",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, domenica mattina. Il lago è molto bello, e anche le montagne!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0981",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Avete dormito a Como?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0982",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì. E domenica sera siamo tornati a Milano.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0983",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E tu, Youssef? Che cosa hai fatto?"
+    }
+   ]
+  },
+  {
+   "id": "i0984",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sabato ho lavorato. Ieri ho giocato a calcio nel parco con Nora.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0985",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Che bel fine settimana!"
+    }
+   ]
+  },
+  {
+   "id": "i0986",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Ciao Youssef! Ciao Salma! Siamo tornati da Como.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0987",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Ciao Zainab! È bello il lago?",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0988",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sì, molto bello! Ho scritto una cartolina a Nora.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0989",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Una cartolina per Nora? Grazie!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0990",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Nella cartolina c'è il lago con le montagne.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0991",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Anche Salma e io siamo andati a Como due anni fa.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0992",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "E avete visitato la città?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0993",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, ma non abbiamo visto niente: è piovuto tutto il giorno!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0994",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Mi dispiace! Andiamo insieme a Como in estate?",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0995",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Volentieri! Un abbraccio a Imran.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0996",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Un abbraccio a Salma e a Nora. A presto!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0997",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Sabato sera siamo andati a Como.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i0998",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Ieri ho giocato a calcio con Nora.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i0999",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Due giorni fa ho visto Marco."
+    }
+   ]
+  },
+  {
+   "id": "i1000",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La settimana scorsa ho scritto una cartolina."
+    }
+   ]
+  },
+  {
+   "id": "i1001",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ieri ho studiato l'italiano."
+    }
+   ]
+  },
+  {
+   "id": "i1002",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sabato siamo andati al parco."
+    }
+   ]
+  },
+  {
+   "id": "i1003",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ho scritto un messaggio a un amico."
+    }
+   ]
+  },
+  {
+   "id": "i1004",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "La settimana scorsa ho visto un amico."
+    }
+   ]
+  },
+  {
+   "id": "i1005",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Che cosa hai fatto il fine settimana?"
+    }
+   ]
+  },
+  {
+   "id": "i1006",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera a tutti! Oggi facciamo una festa."
+    }
+   ]
+  },
+  {
+   "id": "i1007",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Giulia, ho fatto un dolce per la festa!",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i1008",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie, Zainab! Che bello!"
+    }
+   ]
+  },
+  {
+   "id": "i1009",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "E Salma ha fatto la pizza senza maiale!",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i1010",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Youssef, ora parli italiano tutti i giorni!"
+    }
+   ]
+  },
+  {
+   "id": "i1011",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Sì, in tram parlo italiano con tutti.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i1012",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E tu, Zainab? Che cosa fai il prossimo anno?"
+    }
+   ]
+  },
+  {
+   "id": "i1013",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Cerco lavoro in un ospedale.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i1014",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "E Imran?"
+    }
+   ]
+  },
+  {
+   "id": "i1015",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Imran studia per il test di italiano della Prefettura.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i1016",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Anche io voglio studiare l'italiano il prossimo anno.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i1017",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Grazie a tutti! E ora mangiamo il dolce!"
+    }
+   ]
+  },
+  {
+   "id": "i1018",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Nora ha sei anni."
+    }
+   ]
+  },
+  {
+   "id": "i1019",
+   "lines": [
+    {
+     "voice": "it-IT-IsabellaNeural",
+     "text": "Il mio compleanno è il ventitré marzo.",
+     "pitch": "+20Hz"
+    }
+   ]
+  },
+  {
+   "id": "i1020",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Vado al lavoro in tram.",
+     "pitch": "+10Hz",
+     "rate": "+5%"
+    }
+   ]
+  },
+  {
+   "id": "i1021",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Le scarpe nere sono troppo care."
+    }
+   ]
+  },
+  {
+   "id": "i1022",
+   "lines": [
+    {
+     "voice": "it-IT-DiegoNeural",
+     "text": "Mi fanno male i piedi."
+    }
+   ]
+  },
+  {
+   "id": "i1023",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Mi chiamo Zainab. Sono pakistana e abito a Milano."
+    }
+   ]
+  },
+  {
+   "id": "i1024",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Ho ventotto anni e studio l'italiano."
+    }
+   ]
+  },
+  {
+   "id": "i1025",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "In cucina c'è un tavolo con quattro sedie."
+    }
+   ]
+  },
+  {
+   "id": "i1026",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Scusi, vorrei un appuntamento, per favore."
+    }
+   ]
+  },
+  {
+   "id": "i1027",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Sabato facciamo una festa. Vieni?"
+    }
+   ]
+  },
+  {
+   "id": "i1028",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Buonasera! Come ti chiami, e di dove sei?"
+    }
+   ]
+  },
+  {
+   "id": "i1029",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Il treno per Como parte alle nove e un quarto."
+    }
+   ]
+  },
+  {
+   "id": "i1030",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Quando abitavo a Roma, lavoravo in un ospedale."
+    }
+   ]
+  },
+  {
+   "id": "i1031",
+   "lines": [
+    {
+     "voice": "it-IT-ElsaNeural",
+     "text": "Con più tempo, studierei l'italiano ogni sera."
+    }
+   ]
+  }
+ ]
+}

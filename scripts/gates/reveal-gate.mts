@@ -49,6 +49,11 @@ const norm = (f: string) => f.split("\\").join("/");
 const code = (f: string) => readFileSync(f, "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/^\s*\/\/.*$/gm, "");
 
 const all = walk("src").map(norm);
+/** The shared teaching engine (src/teach) is a copy that is not changed here. Its `why` is not on the page to be hidden: it comes from the server with
+ *  the mark, after the answer was sent (ExerciseCard: m) or with the teacher's reply (Talk: f). That the page data holds no `why` is checked on the
+ *  real lessons in teach-gate.mts ("a key or the AI's instructions reach the browser"). One file and one expression each; anything else is refused. */
+const FROM_SERVER: Record<string, string> = { "src/teach/ui/ExerciseCard.tsx": "{m.why}", "src/teach/ui/Talk.tsx": "{f.why}" };
+for (const [f, e] of Object.entries(FROM_SERVER)) if (!all.includes(f) || !readFileSync(f, "utf8").includes(e)) fail(`stale exemption: ${f} ${e}`);
 if (all.length === 0) fail("no .tsx files found — this gate is looking in the wrong place");
 
 // ── A. THE CHOKEPOINT BEHAVES ───────────────────────────────────────────────
@@ -81,7 +86,7 @@ console.log("\nB. no component renders a protected field outside the chokepoint:
     for (const field of PROTECTED) {
       // A JSX render of the field: `{p.audioScript}`, `{it.guidanceNote}`, `{x.audioScript}`.
       const rendered = new RegExp(`\\{\\s*[A-Za-z_$][\\w$]*\\.${field}\\s*\\}`, "g");
-      const hits = src.match(rendered) ?? [];
+      const hits = (src.match(rendered) ?? []).filter((h) => h !== FROM_SERVER[f]);
       if (!hits.length) continue;
       // Allowed only when this file hands it to the chokepoint.
       if (!/<RevealAfterSubmit[\s>]/.test(src)) {

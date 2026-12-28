@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { COURSE_IN, COURSE_LINE, ONLY_A1 } from "@/lib/teach/inside";
 import { SignupLink } from "@/components/SignupLink";
 import { TrialText } from "@/components/TrialText";
 import { scoreCilsStandard, scoreCilsB1c, scoreCeli, CILS_B1C_FLOOR, CILS_B1C_SECTION_MAX, CILS_B1C_TOTAL_FLOOR } from "@/lib/scoring";
@@ -115,6 +116,19 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {COURSE_IN && (
+        <section className="border-t border-almi-bg-peach px-6 py-12" data-testid="course">
+          <div className="mx-auto max-w-3xl rounded-3xl border border-almi-bg-peach bg-almi-paper p-6 sm:p-8">
+            <h2 className="text-2xl font-semibold text-almi-ink">New to Italian? Start from the beginning.</h2>
+            <p className="mt-3 text-base text-almi-text">{COURSE_LINE}. A short placement test shows you where to start.</p>
+            <p className="mt-2 text-sm text-almi-text-muted">{ONLY_A1}</p>
+            <Link href="/course" className="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral/60 px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10">
+              Open the course
+            </Link>
+          </div>
+        </section>
+      )}
 
       {/* The three scoring philosophies — each from its own engine */}
       <section className="bg-almi-bg-peach/30 px-6 py-14">

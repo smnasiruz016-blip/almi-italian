@@ -20,3 +20,10 @@ scripts/audio/_tmp_cils_v1/
 
 # RR-490: render-audio.mts scratch folder (removed at the end of a run)
 scripts/pack2026/_tmp_audio/
+
+# Per-sentence audio pieces for the ear check (scripts/audio/render-edge.py). Regenerable; the clips in public/teach/audio are committed
+.audio-pieces/
+__pycache__/
+# working notes of a running ear check
+scripts/teach/audio/*.heard*.jsonl
+scripts/teach/audio/*.part*

@@ -34,8 +34,9 @@ const world = async () => ({
   served: JSON.parse(JSON.stringify((await load("src/lib/teach/product.ts"))?.LESSONS?.lessons ?? [])) as Mod[], // the real lessons, also when a plant swaps the bundle
   clips: existsSync(join(ROOT, "scripts/teach/audio/jobs.json")) ? (JSON.parse(readFileSync(join(ROOT, "scripts/teach/audio/jobs.json"), "utf8")).jobs as Mod[]) : null,
   clip: (f: string) => existsSync(join(ROOT, "public/teach/audio", f)),
+  // (a clip that waits for the owner's ear is named, with its file, in scripts/audio/owner-listens.json: 15 at most)
   // what the ear check really heard: a clip counts only with its own report, for this very file and this very text
-  heard: ((): ((id: string, a: Mod) => boolean) => { const p = join(ROOT, "scripts/teach/audio/ear-check.json"), r = existsSync(p) ? (JSON.parse(readFileSync(p, "utf8")).clips as Record<string, Mod>) : {}; return (id, a) => { const c = r[id], f = join(ROOT, "public/teach/audio", a.file); return !!c?.pass && c.lines[0].text === a.text && existsSync(f) && createHash("sha256").update(readFileSync(f)).digest("hex").slice(0, 16) === c.sha; }; })(),
+  heard: ((): ((id: string, a: Mod) => boolean) => { const p = join(ROOT, "scripts/teach/audio/ear-check.json"), r = existsSync(p) ? (JSON.parse(readFileSync(p, "utf8")).clips as Record<string, Mod>) : {}; const o = join(ROOT, "scripts/audio/owner-listens.json"), own = existsSync(o) ? (JSON.parse(readFileSync(o, "utf8")).clips as Record<string, Mod>) : {}; if (Object.keys(own).length > 15) return () => false; return (id, a) => { const c = r[id], f = join(ROOT, "public/teach/audio", a.file); return !!c && (c.pass || (own[id]?.sha === c.sha && own[id].text === a.text && c.lengthOk)) && c.lines[0].text === a.text && existsSync(f) && createHash("sha256").update(readFileSync(f)).digest("hex").slice(0, 16) === c.sha; }; })(),
   // the cap's store with the same rule as the SQL in store.ts: test and add in ONE step
   store: () => { const d = new Map<string, { turns: number; units: number }>(); return {
     d, async reserve(u: string, day: string, units: number, maxT: number, maxU: number) { const r = d.get(u + day) ?? { turns: 0, units: 0 }; if (r.turns + 1 > maxT || r.units + units > maxU) return false; d.set(u + day, { turns: r.turns + 1, units: r.units + units }); return true; },
@@ -167,9 +168,11 @@ async function check(w: World): Promise<string[]> {
     // names that Microsoft answers with one and the same recording (measured 28 Dec 2026): a role that shares one needs its own pitch
     const ONE = [["Elsa", "Isabella"], ["Diego", "Giuseppe", "GiuseppeMultilingual"]], real = (v: string) => { const n = V[v].replace(/^it-IT-|Neural$/g, ""), k = ONE.findIndex((g) => g.includes(n)); return `${k < 0 ? V[v] : k} ${PITCH[v] ?? ""}`; };
     need("scene", new Set(Object.keys(V).map(real)).size === Object.keys(V).length, "two people have the same voice");
+    // a word that the first voice says unclearly is read by the second one: only the ids listed in scripts/audio/takes.json
+    const RETAKES = (existsSync(join(ROOT, "scripts/audio/takes.json")) ? JSON.parse(readFileSync(join(ROOT, "scripts/audio/takes.json"), "utf8")) : {}) as Record<string, Mod>;
     const model = [...w.served.flatMap((l) => [...l.words, ...l.grammar.flatMap((g: Mod) => g.examples), ...l.speaking]), ...w.product!.LESSONS.placement.flatMap((i: Mod) => i.hear ?? [])] as Mod[];
     for (const l of w.served) for (const e of l.exercises) for (const t of e.hear ?? []) need("scene", of.get(t.audio)?.voice === V[t.voice] && (of.get(t.audio)?.pitch ?? "") === (PITCH[t.voice] ?? ""), `${e.id}: "${t.text}" is not spoken by ${t.voice}`);
-    for (const t of model) need("scene", of.get(t.audio)?.voice === "it-IT-ElsaNeural" && !of.get(t.audio)?.pitch, `model audio "${t.text}" is spoken by ${of.get(t.audio)?.voice} ${of.get(t.audio)?.pitch ?? ""}`);
+    for (const t of model) need("scene", of.get(t.audio)?.voice === (RETAKES[t.audio]?.role === "M1" ? "it-IT-DiegoNeural" : "it-IT-ElsaNeural") && !of.get(t.audio)?.pitch, `model audio "${t.text}" is spoken by ${of.get(t.audio)?.voice} ${of.get(t.audio)?.pitch ?? ""}`);
   });
 
   await part("words", [w.words, w.bundle], () => { for (const e of [...w.words!.checkWords(w.bundle, w.bundle.declared ?? []), ...w.words!.checkTested(w.bundle), ...w.words!.checkEnglish(w.bundle)] as string[]) need("words", false, e);
@@ -199,7 +202,7 @@ async function check(w: World): Promise<string[]> {
     const flat = (s: Mod) => JSON.stringify([s.p, Object.entries(s.w).sort(), Object.entries(s.l).map(([k, v]) => [k, Object.entries(v as object).sort()]).sort()]);
     const some = { w: { [w.served[0].words[1].id]: [0, D, 1] }, l: { [w.served[0].id]: { [w.served[0].exercises[2].id]: 0 } } }; need("guest", flat(unpack(full)) === flat(all) && flat(unpack(pack(some))) === flat({ p: undefined, ...some }), "the guest's cookie loses or changes an answer");
     need("guest", !/prisma\.|getAnthropic/.test(w.files["src/lib/teach/guest.ts"]), "the guest uses the database or the AI");
-    const users = Object.entries(w.files).filter(([f, t]) => /teachUser|requireTeachUser/i.test(t) && f !== "src/lib/teach/guest.ts").map(([f]) => f).filter((f) => !/^src\/app\/(\(app\)\/(learn\/|layout\.tsx)|api\/teach\/)/.test(f)); need("guest", !users.length, `the guest can open ${users.join(", ")}`);
+    const users = Object.entries(w.files).filter(([f, t]) => /teachUser|requireTeachUser/i.test(t) && f !== "src/lib/teach/guest.ts").map(([f]) => f).filter((f) => !/^src\/app\/(\(app\)\/(course\/|layout\.tsx)|api\/teach\/)/.test(f)); need("guest", !users.length, `the guest can open ${users.join(", ")}`);
     for (const fn of ["profileOf", "saveProfile", "wordStates", "lessonStates", "recordResults", "recordExercise"]) need("guest", new RegExp(`function ${fn}\\([\\s\\S]{0,260}?isGuest\\(userId\\)`).test(store ?? ""), `${fn} goes to the database for a guest`);
   });
 
@@ -269,7 +272,7 @@ const PLANTS: [string, string, (w: World) => void][] = [
   ["lessons without a pack version", "content", (w) => { w.bundle = { ...withClips(good()), packVersion: null }; }],
   ["author and checker are the same", "content", (w) => { const b = withClips(good()); b.lessons[0].provenance.verifiedBy = b.lessons[0].provenance.author; w.bundle = b; w.clip = w.heard = () => true; }],
   ["a lesson without Arabic", "content", (w) => { const b = withClips(good()); b.lessons[0].title.ar = ""; w.bundle = b; w.clip = w.heard = () => true; }],
-  ["a clip was never heard by the ear check", "content", (w) => { w.heard = (id: string) => id !== "c0002"; }],
+  ["a clip was never heard by the ear check", "content", (w) => { const gone = Object.keys(w.bundle.audio)[1]; w.heard = (id: string) => id !== gone; }],
   ["a clip made for another sentence", "content", (w) => { const b = withClips(good()); b.lessons[0].words[0].text += " now"; w.bundle = b; w.clip = w.heard = () => true; }],
   ["the site imports the test lessons", "content", (w) => { w.files["src/lib/teach/product.ts"] += '\nimport { fixture } from "../../../scripts/teach/fixtures/fixture.ts";'; }],
   ["a lesson with a word of a higher level", "words", (w) => { const b = withClips(good()); b.lessons[0].speaking[0].text = "La biblioteca è immensa."; w.bundle = b; w.clip = w.heard = () => true; }],

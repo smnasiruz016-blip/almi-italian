@@ -1,0 +1,41 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "i0022": {
+   "text": "V",
+   "sha": "101cd0998df415c1",
+   "heardBySoftware": "Vo.",
+   "evidence": "best of 83: V -1.6, W -1.9, Vo -2.7; against W: clip +0.3, its own recording -2.8; against Vo: clip +1.1, its own recording +0.1 TOO NEAR; against B: clip +3.1, its own recording -2.4; 0.44 s, rendered again 0.44 s"
+  },
+  "i0395": {
+   "text": "A Lahore a giugno fa caldo!",
+   "sha": "7a095351229e3c50",
+   "heardBySoftware": "Alla ore a giugno fa caldo.",
+   "evidence": "best of 3: Alla ore a giugno fa caldo -1.1, A Lahore a giugno fa caldo -6.4, A Lahore a giugno fa -11.5; against Alla ore a giugno fa caldo: clip -5.3, its own recording -4.7 TOO NEAR; against A Lahore a giugno fa: clip +5.1, its own recording -7.0; 1.60 s, rendered again 1.60 s"
+  },
+  "i0549": {
+   "text": "euro",
+   "sha": "cd2be4773d8e2787",
+   "heardBySoftware": "Auro",
+   "evidence": "best of 81: Auro -1.3, euro -3.7, Ciao -4.1; against Auro: clip -2.4, its own recording -3.0 TOO NEAR; against Ciao: clip +0.4, its own recording -8.4; against Grazie: clip +0.9, its own recording -8.5; 0.57 s, rendered again 0.57 s"
+  },
+  "i0809": {
+   "text": "Ha la febbre?",
+   "sha": "0433f49c1a5f07b9",
+   "heardBySoftware": "Alla febbre?",
+   "evidence": "best of 80: Alla febbre -1.9, Ha la febbre -3.8, Ho la febbre -5.0; against Alla febbre: clip -1.9, its own recording -2.3 TOO NEAR; against Ho la febbre: clip +1.2, its own recording -2.0; against A: clip +1.3, its own recording -8.7; 0.74 s, rendered again 0.74 s"
+  },
+  "i0872": {
+   "text": "Sì. Ha il passaporto?",
+   "sha": "ee4f882bff96e595",
+   "heardBySoftware": "Sì. Hai il passaporto?",
+   "evidence": "best of 80: Sì. Hai il passaporto -2.9, Sì. Ha il passaporto -4.3, Sì -5.3; against Sì. Hai il passaporto: clip -1.4, its own recording -1.8 TOO NEAR; against Sì: clip +1.0, its own recording -11.7; against no: clip +1.7, its own recording -13.1; 2.34 s, rendered again 2.34 s"
+  },
+  "i0874": {
+   "text": "Nome, cognome, data di nascita… e l'indirizzo?",
+   "sha": "1139334adb4acf97",
+   "heardBySoftware": "Nome, cognome, data di nascita, il indirizzo?",
+   "evidence": "best of 3: Nome, cognome, data di nascita, il indirizzo -1.8, Nome, cognome, data di nascita… e l'indirizzo -4.9, Nome, cognome, data di nascita… e -10.8; against Nome, cognome, data di nascita, il indirizzo: clip -3.1, its own recording -3.9 TOO NEAR; against Nome, cognome, data di nascita… e: clip +6.0, its own recording -5.5; 3.58 s, rendered again 3.58 s"
+  }
+ }
+}

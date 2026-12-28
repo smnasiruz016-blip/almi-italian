@@ -11,6 +11,7 @@
 #
 # Compare rule: scripts/audio/sounds.py. There is no "nearly right". What fails is judged by short-clips.py or rendered again, never waved through.
 import argparse
+import concurrent.futures
 import hashlib
 import json
 import pathlib
@@ -44,12 +45,15 @@ def hear(model, paths, prompt, mute, frames, size=12, beam=5):
     from faster_whisper.tokenizer import Tokenizer
     tk = Tokenizer(model.hf_tokenizer, True, task="transcribe", language=LANG)
     start = [tk.sot_prev, *tk.encode(" " + prompt.strip()), *tk.sot_sequence, tk.no_timestamps]
-    for i in range(0, len(paths), size):
+    def batch(i):
         part = paths[i:i + size]
         x = np.stack([pad_or_trim(model.feature_extractor(decode_audio(str(p)))[:, :frames], frames) for p in part]).astype(np.float32)
         enc = model.model.encode(ctranslate2.StorageView.from_array(np.ascontiguousarray(x)))
-        for r in model.model.generate(enc, [start] * len(part), beam_size=beam, max_length=len(start) + 80, suppress_blank=True, suppress_tokens=mute):
-            yield tk.decode([t for t in r.sequences_ids[0] if t < tk.eot]).strip()
+        return [tk.decode([t for t in r.sequences_ids[0] if t < tk.eot]).strip() for r in model.model.generate(enc, [start] * len(part), beam_size=beam, max_length=len(start) + 80, suppress_blank=True, suppress_tokens=mute)]
+    # two batches at the same time: 4 threads each do the same work as 8 for one (measured 28 Dec 2026)
+    with concurrent.futures.ThreadPoolExecutor(2) as two:
+        for texts in two.map(batch, range(0, len(paths), size)):
+            yield from texts
 
 
 def main():
@@ -131,7 +135,7 @@ def main():
         if not left:
             print(f"{name}: {len(everyone)} heard before, {sum(1 for t in everyone if best[t[:2]][1])} pass", flush=True)
             continue
-        model = WhisperModel(size, device="cpu", compute_type="int8", cpu_threads=a.threads)
+        model = WhisperModel(size, device="cpu", compute_type="int8", cpu_threads=max(1, a.threads // 2), num_workers=2)
         mute = [-1] + ([i for w, i in model.hf_tokenizer.get_vocab().items() if re.search(r"\d", w) and not w.startswith("<|")] if spelled else [])
         # The names help with a sentence. With one word they do harm (measured in the French course), so a short clip gets a neutral lead-in.
         names = NAMES

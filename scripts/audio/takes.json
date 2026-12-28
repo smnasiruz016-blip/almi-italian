@@ -1,0 +1,32 @@
+{
+ "i0049": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Diari 9.3, D 8.5, Grazie 10.6; X 7.1, Ciao 8.7"
+ },
+ "i0109": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Burdo 5.1, Prego 10.9, quarto 7.8; R 6.7, sport 8.0, U 5.4"
+ },
+ "i0175": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Unici 3.9, U 9.0, una 10.4; O 10.7, I 8.6, S 11.9"
+ },
+ "i0545": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "S 7.3, Ssanghe 9.3, pane 4.5; Ciao 7.2, estate 5.6"
+ },
+ "i0779": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Mange 7.0, M 9.3, ma 5.7; pane 4.8, sale 6.1, Ciao 10.2"
+ },
+ "i0827": {
+  "role": "M1",
+  "rate": "-35%",
+  "evidence": "Quest'ora 3.2, destra 6.6, presto 7.8; Q 6.5, a 8.9"
+ }
+}

@@ -46,6 +46,7 @@ def words(s, digits="number", letters=False):
         s = re.sub(r"\b[A-Z]{2,}\b", lambda m: " ".join(m[0]), s)
         s = re.sub(r"\bdoppia (?:vu|v)\b|\bvu doppia\b", "doppiavu", re.sub(r"\bi lunga\b", "ilunga", s.lower()))
     s = s.lower().replace("e'", "è")
+    s = re.sub(r"\b(dov|com|cos|quand)[eo]? è\b", r"\1'è", s)  # dove è is said dov'è
     for a, b in zip("áíóú", "àìòù"):
         s = s.replace(a, b)
     # a time in digits is read as it stands: 9:30 = nove e trenta. "e mezza" and "e un quarto" must be heard as words
@@ -72,10 +73,13 @@ def same(want, heard, voice=""):
     if a in (words(heard), words(heard, "digits")):
         return True
     # the same sounds with the border of an elision elsewhere: c'è → cè, l'amico → lamico, dov'è → dove è
-    if len(a) <= 4 and "'" in want.replace("’", "'"):
-        run = lambda w: "".join(w).replace("è", "e").replace("é", "e")
-        if run(a) == run(words(heard)):
-            return True
+    # and where the border between two words is written cannot be heard: capo turno → capoturno, È davanti → Ed avanti, giri a sinistra → giria sinistra
+    run = lambda w: "".join(w).replace("è", "e").replace("é", "e")
+    if run(a) == run(words(heard)):
+        return True
+    # the listener sometimes writes a short sentence twice; the clip's length is measured, so a clip that really says it twice fails there
+    if any(len(b) == k * len(a) and b == a * k for b in (words(heard), words(heard, "digits")) for k in (2, 3)):
+        return True
     spelled = re.search(r"\b[A-Z][-,.] ?[A-Z]\b", want)
     if words(want, letters=True) == words(heard, letters=True) and (spelled or len(want.strip(" .!?")) == 1):
         return True
@@ -90,5 +94,6 @@ RULES = [  # want, heard, is it the same sound?
     ("Mi chiamo Zainab.", "Mi chiamo Zaynab.", True), ("Dov'è la fermata?", "Dov'è la fermata", True), ("C'è un parco?", "C'è un parco?", True), ("ventitré", "23", True), ("ventuno euro", "21 €", True), ("ventotto", "28", True), ("Sono le nove e trenta.", "Sono le 9:30.", True), ("tre euro e cinquanta", "3,50 €", True), ("millenovecento", "1900", True), ("duemila", "2000", True),
     ("Z, A, I, N, A, B.", "ZAINAB", True), ("Z, A, I, N, A, B.", "Z-A-I-N-A-B", True), ("B", "Bi.", True), ("H", "Acca.", True), ("tè", "te", True), ("sì", "Si.", True), ("Ho fame.", "O fame.", True), ("Hanno due figli.", "Anno due figli.", True), ("l'amico", "Lamico.", True), ("città", "Città.", True), ("È grande!", "E grande.", True), ("tv", "TV", True),
     ("sete", "sette", False), ("nono", "nonno", False), ("Sono pakistana.", "Sono pakistano.", False), ("Sono le nove e mezza.", "Sono le 9:30.", False), ("la casa", "la cassa", False), ("il pane", "le pane", False), ("Ho fame.", "Ho fame, grazie.", False), ("sessanta", "settanta", False), ("sedici", "tredici", False), ("la penna", "la pena", False),
-    ("Dove abita?", "Dove abiti?", False), ("caldo", "cardo", False), ("il libro", "i libri", False), ("prima", "primo", False), ("Mi fa male la testa.", "Mi fa male", False), ("meta", "metà", False), ("carne", "cane", False), ("B", "D", False), ("un'amica", "un amico", False), ("Dov'è?", "Dove?", True),
+    ("Dove abita?", "Dove abiti?", False), ("caldo", "cardo", False), ("il libro", "i libri", False), ("prima", "primo", False), ("Mi fa male la testa.", "Mi fa male", False), ("meta", "metà", False), ("carne", "cane", False), ("B", "D", False), ("un'amica", "un amico", False), ("Dov'è?", "Dove?", True), ("Dov'è la fermata del tram?", "Dove è la fermata del tram?", True), ("Fa il capo turno.", "Fa il capoturno.", True), ("È davanti alla stazione.", "Ed avanti alla stazione.", True), ("Imran ha sete.", "Imrana sete.", True), ("Ho fame.", "Ho fame. Ho fame.", True),
+    ("la seconda porta a destra", "la seconda porta destra", False), ("gioca a cricket nel parco", "gioca cricket nel parco", False), ("Che cosa ha?", "Che cosa?", False), ("Ha il passaporto?", "Hai il passaporto?", False), ("Ho fame. Ho sete.", "Ho fame. Ho fame.", False), ("È lontana?", "E lontano?", False),
 ]

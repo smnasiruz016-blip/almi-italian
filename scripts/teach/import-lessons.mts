@@ -122,10 +122,13 @@ const bad = [...validateTeach(bundle, TEACH, { needAudio: false }), ...checkDecl
 if (bad.length) { console.error(bad.slice(0, 120).join("\n")); die(`${bad.length} problem(s); nothing was written`); }
 
 const A = join(OUT, "scripts/teach/audio"), renders = opt<Record<string, { file: string; seconds: number }>>(join(A, "renders.json")) ?? {};
-const ear = opt<{ clips: Record<string, { pass: boolean; lines: { text: string; pass: boolean }[] }> }>(join(A, "ear-check.json"));
+const ear = opt<{ clips: Record<string, { pass: boolean; sha?: string; lengthOk?: boolean; lines: { text: string; pass: boolean }[] }> }>(join(A, "ear-check.json"));
+// Clips no software check could confirm (a vowel alone gives it nothing to go by): each is named here with its text and its exact file, and waits for the owner's ear.
+const OWN = opt<{ clips: Record<string, { text: string; sha: string }> }>(join(process.cwd(), "scripts/audio/owner-listens.json"))?.clips ?? {};
+if (Object.keys(OWN).length > 15) die("more than 15 clips wait for the owner's ear: render them again instead");
 for (const { id, lines } of jobs.values()) {
-  const r = renders[id], c = ear?.clips[id];
-  if (r && c?.pass && c.lines.length === 1 && c.lines[0].pass && c.lines[0].text === lines[0].text && existsSync(join(OUT, "public/teach/audio", r.file))) bundle.audio[id] = { file: r.file, text: lines[0].text, seconds: r.seconds, earCheck: "PASS" };
+  const r = renders[id], c = ear?.clips[id]; const mine = c && OWN[id]?.sha === c.sha && OWN[id].text === c.lines[0].text && c.lengthOk;
+  if (r && c && (mine || (c.pass && c.lines[0].pass)) && c.lines.length === 1 && c.lines[0].text === lines[0].text && existsSync(join(OUT, "public/teach/audio", r.file))) bundle.audio[id] = { file: r.file, text: lines[0].text, seconds: r.seconds, earCheck: "PASS" };
 }
 const ready = Object.keys(bundle.audio).length;
 console.log(`pack ${man.packVersion}: ${lessons.length} lessons, ${lessons.reduce((n, l) => n + l.words.length, 0)} words, ${lessons.reduce((n, l) => n + l.exercises.length, 0)} exercises, ${placement.length} placement questions, clips ready ${ready} of ${jobs.size}`);

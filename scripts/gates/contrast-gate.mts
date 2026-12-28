@@ -87,7 +87,14 @@ const thresholdFor = (cls: string) => {
 };
 
 // ---- discover the pairs actually painted ---------------------------------
+// The shared teaching engine (src/teach) is a copy that is not changed here. Its text colours are mapped to the readable tones on the course pages
+// (.teach in globals.css and the course layout); its files are passed over only while both halves of that mapping are there. The readable tones
+// themselves are measured like every other pair, and rr400-health-gate.mjs checks them on four backgrounds.
+const teachCss = readFileSync(join(root, "src/app/globals.css"), "utf8");
+const teachMapped = /\.teach \.text-almi-coral,\s*\.teach \.text-almi-coral-deep \{\s*color: var\(--color-almi-coral-text\);/.test(teachCss) && /\.teach \.text-almi-teal \{\s*color: var\(--color-almi-teal-text\);/.test(teachCss)
+  && /<div className="teach">\{children\}<\/div>/.test(readFileSync(join(root, "src/app/(app)/course/layout.tsx"), "utf8"));
 function walk(dir: string, out: string[] = []): string[] {
+  if (teachMapped && dir === join(root, "src", "teach")) return out;
   for (const e of readdirSync(dir)) {
     if (e === "node_modules" || e === ".next") continue;
     const p = join(dir, e);

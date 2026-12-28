@@ -65,6 +65,14 @@ const config = [
       "jsx-a11y/no-static-element-interactions": "error",
     },
   },
+  {
+    // The shared teaching engine is one copy in every language site and is not changed here. Two rules, for these files only:
+    //   media-has-caption   the player in Speaking.tsx plays back the learner's OWN recording, made a moment before: no caption can exist
+    //   set-state-in-effect Placement.tsx asks the server for the first question when it opens
+    // Every accessibility rule above stays on for them.
+    files: ["src/teach/**"],
+    rules: { "jsx-a11y/media-has-caption": "off", "react-hooks/set-state-in-effect": "off" },
+  },
 ];
 
 export default config;

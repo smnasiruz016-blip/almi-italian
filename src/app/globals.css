@@ -113,3 +113,16 @@ html {
   color: var(--color-almi-ink);
   font-weight: 600;
 }
+
+/* ── The taught language (src/lib/teach/product.ts, TARGET_STYLE) ── an Italian word or sentence */
+.it {
+  overflow-wrap: anywhere;
+}
+/* the course pages: coral and teal are fills on this site; as text they use the readable tones */
+.teach .text-almi-coral,
+.teach .text-almi-coral-deep {
+  color: var(--color-almi-coral-text);
+}
+.teach .text-almi-teal {
+  color: var(--color-almi-teal-text);
+}

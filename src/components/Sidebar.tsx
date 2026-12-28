@@ -19,6 +19,7 @@ type Item = { key: string; href: string; icon: string; label: string; match: str
 function buildItems(isAdmin: boolean): Item[] {
   const items: Item[] = [
     { key: "home", href: "/", icon: "🏠", label: "Home", match: "/" },
+    { key: "teach", href: "/course", icon: "📖", label: "Learn Italian", match: "/course" },
     { key: "practice", href: "/practice", icon: "✏️", label: "Choose a Test", match: "/practice" },
     // "My Progress" (📊, href "/account") used to sit here. It was REMOVED, not repointed.
     //

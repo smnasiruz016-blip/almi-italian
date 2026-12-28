@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 import { Article } from "@/components/Article";
 import { SignupLink } from "@/components/SignupLink";
 import { TrialText } from "@/components/TrialText";
@@ -19,6 +20,7 @@ const INCLUDED = [
   "CELI two-part readout with A–E grade-band estimate (labelled estimate)",
   "100% original material — flat monthly price, cancel in one click",
   "Every section: Ascolto, Lettura, Analisi, Produzione scritta and orale",
+  ...(COURSE_IN ? [COURSE_LINE, TALK_LINE] : []),
 ];
 
 export default function Page() {
@@ -43,6 +45,7 @@ export default function Page() {
         your account. Already signed up?{" "}
         <Link href="/account" className="font-medium text-almi-link underline">Unlock for $15/month</Link>
       </p>
+      {COURSE_IN && <p className="text-sm text-almi-text-muted">{ONLY_A1}</p>}
       <p className="text-sm text-almi-text-muted">
         Billing is handled securely at checkout. Prices shown in USD; your bank may convert to your local currency.
       </p>

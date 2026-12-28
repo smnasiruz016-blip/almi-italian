@@ -7,6 +7,8 @@
 export const MODELS = {
   /** Produzione scritta + orale evaluation. Network parity with AlmiPTE. */
   SONNET: "claude-sonnet-4-6",
+  // The language teacher (src/lib/teach/ai.ts). Prices below read on Anthropic's pricing page on 23 Dec 2026.
+  TEACHER: "claude-sonnet-5-6",
 } as const;
 
 export type ModelId = (typeof MODELS)[keyof typeof MODELS];
@@ -36,4 +38,5 @@ export const PRICING_USD_PER_MTOK: Record<
     cacheRead: 0.3,
     cacheWrite5m: 3.75,
   },
+  "claude-sonnet-5-6": { input: 2.0, output: 10.0, cacheRead: 0.1, cacheWrite5m: 2.5 },
 };

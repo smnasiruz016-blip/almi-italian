@@ -12,6 +12,7 @@
 #   python scripts/audio/short-clips.py --red      every open clip is judged as its strongest rival, and cut to 60%: all must fail
 import argparse
 import asyncio
+import concurrent.futures
 import importlib.util
 import json
 import pathlib
@@ -87,7 +88,9 @@ class Ear:
     def __init__(self, name, threads):
         from faster_whisper import WhisperModel
         from faster_whisper.tokenizer import Tokenizer
-        self.m = WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=threads)
+        # ONE model, two texts at a time: 4 threads score a text as fast as 8 (measured), so this halves the time for the same work
+        self.m = WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=max(1, threads // 2), num_workers=2)
+        self.two = concurrent.futures.ThreadPoolExecutor(2)
         self.tk = Tokenizer(self.m.hf_tokenizer, True, task="transcribe", language=E.LANG)
         self.lead = speak(LEAD, {"voice": LEAD_VOICE})
 
@@ -96,11 +99,11 @@ class Ear:
         g = np.zeros(int(SR * 0.45), dtype=np.float32)
         y = np.concatenate([self.lead, g, x, g, x, g, x])
         enc = self.m.encode(pad_or_trim(self.m.feature_extractor(y)))
-        out = {}
-        for w in texts:
+
+        def one(w):
             r = self.m.model.align(enc, self.tk.sot_sequence, [self.tk.encode(f" {LEAD} {w}. {w}. {w}.")], int(len(y) / 160))[0]
-            out[w] = float(np.log(np.maximum(r.text_token_probs, 1e-9)).sum()) / 3
-        return out
+            return float(np.log(np.maximum(r.text_token_probs, 1e-9)).sum()) / 3
+        return dict(zip(texts, self.two.map(one, texts)))
 
 
 def main():

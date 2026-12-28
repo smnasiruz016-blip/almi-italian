@@ -74,6 +74,9 @@ const SAY: Record<string, string> = {};
 const READER: Record<string, string> = {};
 /** Said slower than the list asks, because it was not clear enough. */
 const PACE: Record<string, string> = {};
+/** Another take of the same text, because no listening check could confirm the first one (found and proved by the same checks): another approved
+ *  reader for a word of the word list, another speed, or other marks. The words stay the same (checked below). */
+const TAKES = opt<Record<string, { role?: string; rate?: string; say?: string }>>(join(process.cwd(), "scripts/audio/takes.json")) ?? {};
 const onlyWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json")).clips.map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {
@@ -83,6 +86,14 @@ const clip = (t: Target, where: string, role = "F1", word = false) => {
   if (jobs.has(c.id)) wrongClips.push(`${c.id} stands in the list twice`);
   const say = SAY[c.id]; if (say && onlyWords(say) !== onlyWords(t.text)) wrongClips.push(`${c.id}: is read as "${say}", but the lesson shows "${t.text}"`);
   t.audio = c.id; jobs.set(c.id, { id: c.id, lines: [{ voice: TEACH_VOICES[READER[c.id] ?? role], text: t.text, ...(say ? { say } : {}), ...(TEACH_PITCH[READER[c.id] ?? role] ? { pitch: TEACH_PITCH[READER[c.id] ?? role] } : {}), ...(PACE[c.id] ? { rate: PACE[c.id] } : word ? { rate: WORD_RATE } : TEACH_RATE[READER[c.id] ?? role] ? { rate: TEACH_RATE[READER[c.id] ?? role] } : {}) }] });
+  const take = TAKES[c.id], line = jobs.get(c.id)!.lines[0];
+  if (take) {
+    if (take.role && !word) wrongClips.push(`${c.id}: only a word may be read by somebody else`);
+    if (take.say && onlyWords(take.say) !== onlyWords(t.text)) wrongClips.push(`${c.id}: the take "${take.say}" has other words than "${t.text}"`);
+    if (take.role) { line.voice = TEACH_VOICES[take.role]; if (TEACH_PITCH[take.role]) line.pitch = TEACH_PITCH[take.role]; else delete line.pitch; }
+    if (take.rate) line.rate = take.rate;
+    if (take.say) line.say = take.say;
+  }
 };
 for (const l of lessons) {
   l.words.forEach((t) => clip(t, `${l.id}.words.${t.id}`, "F1", true)); l.grammar.forEach((g) => g.examples.forEach((t, i) => clip(t, `${l.id}.grammar.${g.id}.examples[${i}]`)));

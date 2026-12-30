@@ -1,6 +1,6 @@
 {
  "packVersion": "2026-12-28.1",
- "importedAt": "2026-12-28",
+ "importedAt": "2026-12-31",
  "examLevels": {},
  "placementPolicy": {
   "levels": [
@@ -27977,11 +27977,11 @@
      },
      "lines": [
       {
-       "text": "Buonasera! Oggi è lunedì diciassette maggio.",
+       "text": "Buonasera! Oggi è lunedì ventiquattro maggio.",
        "gloss": {
-        "en": "Good evening! Today is Monday 17 May.",
-        "ur-Latn": "Shaam bakhair! Aaj Peer, satrah May hai.",
-        "ar": "مساء الخير! اليوم الاثنين 17 مايو."
+        "en": "Good evening! Today is Monday 24 May.",
+        "ur-Latn": "Shaam bakhair! Aaj Peer, chaubees May hai.",
+        "ar": "مساء الخير! اليوم الاثنين 24 مايو."
        },
        "speaker": "Prof.ssa Rossi",
        "voice": "F1",
@@ -28495,12 +28495,12 @@
       "ar": "قراءة رسالة زينب: متى وصلا إلى كومو؟"
      },
      "why": {
-      "en": "The message is from Sunday 16 May; ieri sera = yesterday evening, so Saturday evening.",
-      "ur-Latn": "Message Itwaar 16 May ka hai; ieri sera = kal shaam, yaani Hafta ki shaam.",
-      "ar": "الرسالة من يوم الأحد 16 مايو؛ و«ieri sera» = مساء أمس، أي مساء السبت."
+      "en": "The message is from Sunday 23 May; ieri sera = yesterday evening, so Saturday evening.",
+      "ur-Latn": "Message Itwaar 23 May ka hai; ieri sera = kal shaam, yaani Hafta ki shaam.",
+      "ar": "الرسالة من يوم الأحد 23 مايو؛ و«ieri sera» = مساء أمس، أي مساء السبت."
      },
      "show": {
-      "text": "Domenica 16 maggio, 10:30. Ciao Salma! Siamo a Como: ieri sera siamo arrivati in treno. Oggi vediamo il lago. Un abbraccio, Zainab"
+      "text": "Domenica 23 maggio, 10:30. Ciao Salma! Siamo a Como: ieri sera siamo arrivati in treno. Oggi vediamo il lago. Un abbraccio, Zainab"
      },
      "type": "CHOICE",
      "options": [
@@ -31607,6 +31607,7 @@
   "a1-15-fine-settimana:vediamo",
   "a1-15-fine-settimana:vedo",
   "a1-15-fine-settimana:vedono",
+  "a1-15-fine-settimana:ventiquattro",
   "a1-15-fine-settimana:viaggia",
   "a1-15-fine-settimana:viaggiamo",
   "a1-15-fine-settimana:viaggiano",
@@ -37475,8 +37476,8 @@
   },
   "i0976": {
    "file": "i0976.mp3",
-   "text": "Buonasera! Oggi è lunedì diciassette maggio.",
-   "seconds": 3.81,
+   "text": "Buonasera! Oggi è lunedì ventiquattro maggio.",
+   "seconds": 3.85,
    "earCheck": "PASS"
   },
   "i0977": {

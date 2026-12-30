@@ -13692,13 +13692,13 @@
   },
   "i0976": {
    "pass": true,
-   "sha": "a75379f6a9bd5b92",
-   "seconds": 3.81,
+   "sha": "e2bdddf75c201798",
+   "seconds": 3.85,
    "lengthOk": true,
    "lines": [
     {
-     "text": "Buonasera! Oggi è lunedì diciassette maggio.",
-     "heard": "Buonasera! Oggi è lunedì 17 maggio.",
+     "text": "Buonasera! Oggi è lunedì ventiquattro maggio.",
+     "heard": "Buonasera. Oggi è lunedì 24 maggio.",
      "pass": true,
      "model": "small@6"
     }

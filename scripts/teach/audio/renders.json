@@ -16368,14 +16368,14 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Buonasera! Oggi è lunedì diciassette maggio."
+    "text": "Buonasera! Oggi è lunedì ventiquattro maggio."
    }
   ],
   "file": "i0976.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 3.81,
+  "seconds": 3.85,
   "pieces": [
    ".audio-pieces/i0976/00.wav"
   ]

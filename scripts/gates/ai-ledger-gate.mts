@@ -178,8 +178,8 @@ const { evaluate } = await import("../../src/lib/ai/evaluate");
     email: "gate@example.com",
     emailVerifiedAt: new Date("2026-01-01"),
     subscriptionStatus: "active",
-    subscriptionCurrentPeriodEnd: new Date("2027-01-01"),
-    compProUntil: new Date("2027-01-01"),
+    subscriptionCurrentPeriodEnd: new Date(Date.now() + 30 * 86_400_000), // always ahead: the fixed day 2027-01-01 came, and the paid user of this test was no longer paid
+    compProUntil: new Date(Date.now() + 30 * 86_400_000), // always ahead: the fixed day 2027-01-01 came, and the paid user of this test was no longer paid
   }),
 };
 let rows: { inputTokens: number; outputTokens: number; success: boolean }[] = [];

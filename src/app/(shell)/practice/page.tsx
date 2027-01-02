@@ -8,6 +8,7 @@ import { TRACKS, sectionCount } from "@/lib/practice";
 import { canonical } from "@/lib/site";
 import { LEVELS, levelOverview, SCORE_LABEL } from "@/lib/cils-v1/content";
 import { p26Counts } from "@/lib/pack2026/content";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: "Practice — AlmiItalian",
@@ -47,6 +48,9 @@ export default async function Page() {
         Lettura and Analisi are auto-marked on each engine&apos;s own scale. Produzione scritta and orale give you the task
         and the criteria that exam publishes to work against — they are not auto-marked; optional AI feedback is an estimate.
       </p>
+      <div className="mt-5">
+        <CourseLink />
+      </div>
       {banner && <p className="mt-4 rounded-xl border border-almi-line bg-almi-bg-peach/40 px-4 py-2 text-sm text-almi-text">{banner}</p>}
       {user && level !== "PAID" && <div className="mt-3"><FreeTimeBanner user={user} /></div>}
 

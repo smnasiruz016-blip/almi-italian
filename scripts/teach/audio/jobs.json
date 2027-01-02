@@ -97,7 +97,8 @@
     {
      "voice": "it-IT-ElsaNeural",
      "text": "J",
-     "rate": "-20%"
+     "rate": "-20%",
+     "say": "i lunga"
     }
    ]
   },
@@ -157,7 +158,8 @@
     {
      "voice": "it-IT-ElsaNeural",
      "text": "P",
-     "rate": "-20%"
+     "rate": "-20%",
+     "say": "pi."
     }
    ]
   },
@@ -745,7 +747,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "J, W, X, Y."
+     "text": "J, W, X, Y.",
+     "say": "I lunga, W, X, Y."
     }
    ]
   },
@@ -1149,7 +1152,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef è marocchino."
+     "text": "Youssef è marocchino.",
+     "say": "Iùssef è marocchino."
     }
    ]
   },
@@ -1167,7 +1171,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Come ti chiami? — Mi chiamo Youssef."
+     "text": "Come ti chiami? — Mi chiamo Youssef.",
+     "say": "Come ti chiami? — Mi chiamo Iùssef."
     }
    ]
   },
@@ -1194,7 +1199,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef, tu sei marocchino?"
+     "text": "Youssef, tu sei marocchino?",
+     "say": "Iùssef, tu sei marocchino?"
     }
    ]
   },
@@ -1203,7 +1209,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef è marocchino. Zainab è pakistana."
+     "text": "Youssef è marocchino. Zainab è pakistana.",
+     "say": "Iùssef è marocchino. Zainab è pakistana."
     }
    ]
   },
@@ -1297,7 +1304,8 @@
      "voice": "it-IT-DiegoNeural",
      "text": "Mi chiamo Youssef Amrani. Piacere!",
      "pitch": "+10Hz",
-     "rate": "+5%"
+     "rate": "+5%",
+     "say": "Mi chiamo Iùssef Amrani. Piacere!"
     }
    ]
   },
@@ -1337,7 +1345,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Grazie, Zainab. Grazie, Youssef."
+     "text": "Grazie, Zainab. Grazie, Youssef.",
+     "say": "Grazie, Zainab. Grazie, Iùssef."
     }
    ]
   },
@@ -1436,7 +1445,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef è marocchino. Parla arabo."
+     "text": "Youssef è marocchino. Parla arabo.",
+     "say": "Iùssef è marocchino. Parla arabo."
     }
    ]
   },
@@ -1861,7 +1871,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef ha una figlia."
+     "text": "Youssef ha una figlia.",
+     "say": "Iùssef ha una figlia."
     }
    ]
   },
@@ -1993,7 +2004,8 @@
     {
      "voice": "it-IT-IsabellaNeural",
      "text": "Youssef, hai figli?",
-     "pitch": "+20Hz"
+     "pitch": "+20Hz",
+     "say": "Iùssèf, hai figli?"
     }
    ]
   },
@@ -2434,7 +2446,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef fa l'autista."
+     "text": "Youssef fa l'autista.",
+     "say": "Iùssef fa l'autista."
     }
    ]
   },
@@ -2498,7 +2511,8 @@
     {
      "voice": "it-IT-IsabellaNeural",
      "text": "Youssef, che lavoro fai?",
-     "pitch": "+20Hz"
+     "pitch": "+20Hz",
+     "say": "Iùssef, che lavoro fai?"
     }
    ]
   },
@@ -3231,7 +3245,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Buonasera! Che ore sono, Youssef?"
+     "text": "Buonasera! Che ore sono, Youssef?",
+     "say": "Buonasera! Che ore sono, Iùssef?"
     }
    ]
   },
@@ -4733,7 +4748,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef va al lavoro in tram."
+     "text": "Youssef va al lavoro in tram.",
+     "say": "Iùssef va al lavoro in tram."
     }
    ]
   },
@@ -6004,7 +6020,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Zainab, Youssef, venite al bar?"
+     "text": "Zainab, Youssef, venite al bar?",
+     "say": "Zainab, Iùssef, venite al bar?"
     }
    ]
   },
@@ -7734,7 +7751,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef è malato."
+     "text": "Youssef è malato.",
+     "say": "Iùssef è malato."
     }
    ]
   },
@@ -8319,7 +8337,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef è nato a Casablanca."
+     "text": "Youssef è nato a Casablanca.",
+     "say": "Iùssef è nato a Casablanca."
     }
    ]
   },
@@ -8936,7 +8955,8 @@
     {
      "voice": "it-IT-IsabellaNeural",
      "text": "Ciao Youssef! Domenica Imran gioca a cricket nel parco.",
-     "pitch": "+20Hz"
+     "pitch": "+20Hz",
+     "say": "Ciao Iùssef! Domenica Imran gioca a cricket nel parco."
     }
    ]
   },
@@ -9119,7 +9139,8 @@
     {
      "voice": "it-IT-IsabellaNeural",
      "text": "Imran, Youssef, Salma, Nora e i miei amici del CPIA.",
-     "pitch": "+20Hz"
+     "pitch": "+20Hz",
+     "say": "Imran, Iùssef, Salma, Nora e i miei amici del CPIA."
     }
    ]
   },
@@ -9449,7 +9470,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Ieri ho visto Youssef."
+     "text": "Ieri ho visto Youssef.",
+     "say": "Ieri ho visto Iùssef."
     }
    ]
   },
@@ -9598,7 +9620,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "E tu, Youssef? Che cosa hai fatto?"
+     "text": "E tu, Youssef? Che cosa hai fatto?",
+     "say": "E tu, Iùssef? Che cosa hai fatto?"
     }
    ]
   },
@@ -9628,7 +9651,8 @@
     {
      "voice": "it-IT-IsabellaNeural",
      "text": "Ciao Youssef! Ciao Salma! Siamo tornati da Como.",
-     "pitch": "+20Hz"
+     "pitch": "+20Hz",
+     "say": "Ciao Iùssef! Ciao Salma! Siamo tornati da Como."
     }
    ]
   },
@@ -9865,7 +9889,8 @@
    "lines": [
     {
      "voice": "it-IT-ElsaNeural",
-     "text": "Youssef, ora parli italiano tutti i giorni!"
+     "text": "Youssef, ora parli italiano tutti i giorni!",
+     "say": "Iùssef, ora parli italiano tutti i giorni!"
     }
    ]
   },

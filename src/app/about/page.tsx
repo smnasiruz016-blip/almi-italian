@@ -17,7 +17,7 @@ export default function Page() {
       lede="One rule across every AlmiWorld product: we tell you the truth. For Italian, that starts with keeping CILS and CELI strictly apart — two different exams, two different scoring systems — and helping you prepare for the one you actually need."
     >
       <p>
-        AlmiItalian prepares you for the two ministry-recognised certifiers: <strong>CILS</strong> (Università per Stranieri di
+        AlmiItalian prepares you for two of the certificates the Ministry recognises: <strong>CILS</strong> (Università per Stranieri di
         Siena) and <strong>CELI</strong> (Università per Stranieri di Perugia). They are not interchangeable, and their scoring is
         genuinely different — so we run them on separate engines that never share a scale. CILS standard uses per-section floors
         with capitalization (you bank the sections you pass and retake the rest). CILS B1 Cittadinanza — the citizenship module and

@@ -46,7 +46,7 @@ One wording difference is worth knowing about, because it changes what you expec
 
 Six items at one point each, and twelve items at half a point each, both come to six. But the shapes are different. In prova 1, one wrong answer costs a full point out of the section's twelve. In prova 2, a wrong answer costs half a point, so the damage from a single misheard detail is smaller, but there are twice as many chances to take it.
 
-Guessing rules are not published anywhere we could verify, so we will not tell you that a wrong answer is penalised or that it is free. What we can say is that leaving an item blank guarantees zero for it.
+Siena's criteria document for the B1 citizenship exam gives zero for a wrong answer and zero for a blank one, with no points taken away (read on 2 January 2027). So never leave an item blank.
 
 ## Using the second play properly
 
@@ -76,5 +76,5 @@ Not in a way you should rely on. There is no capitalizzazione at this level, and
 **Is the recording the same in Italy and abroad?**
 The exam is centrally set and centrally marked by the Centro CILS in Siena, so the paper is the university's, not the centre's.
 
-FACTS I WANTED: whether wrong answers are penalised or neutral; whether note-taking during the audio is permitted; the official pass mark and per-section minimum for B1 C; how many speakers or accents feature in the recordings.
+FACTS I WANTED: whether note-taking during the audio is permitted; the official pass mark and per-section minimum for B1 C; how many speakers or accents feature in the recordings.
 UNSURE OF: the reason the syllabus says "information identification" where the criteria document says "vero/falso" - both are official, and no page reconciles them.

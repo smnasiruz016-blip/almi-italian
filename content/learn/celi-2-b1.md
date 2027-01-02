@@ -77,9 +77,9 @@ The criteria and scores document sets out item-level values and section maxima.
 
 | Unit | Maximum | How points are awarded |
 |---|---|---|
-| Part A — reading | 40 | 2 points per correct answer across A.1 to A.5 |
+| Part A — reading | 40 | 2 points per correct answer in A.1, 1 point in A.2 to A.5 |
 | Part B — writing | 40 | B.1: 0 to 5 · B.2: 0 to 15 · B.3: 0 to 20 |
-| Part C — listening | 40 | 2 points per correct answer across C.1 to C.3 |
+| Part C — listening | 40 | 2 points per correct answer in C.1 and C.2, 1 point in C.3; the sum is then converted to 40 |
 | **Written part (A+B+C)** | **120** | |
 | Oral | 40 | 0 to 20 on the competence scales, doubled |
 | **Exam total** | **160** | |

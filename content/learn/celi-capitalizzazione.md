@@ -63,7 +63,7 @@ So capitalizzazione operates on two aggregate units, not on four skills. If you 
 
 The regulation says *per un anno* and stops there. It does not say whether the year runs from the exam date, from the date results are published, or from the session. We could not find any official clarification, and we are not going to invent one. If you are near the edge of the window, ask your centre and ask CVCL in writing before you assume you are inside it.
 
-There is a competing gloss worth knowing about. A MAECI page — the Italian Cultural Institute in Amsterdam — describes the partial result as remaining valid for one year, framed as two exam sittings. That "two sessions" framing does not appear in the Regolamento, and the published CELI calendar shows more than two sittings a year at B1. We report both and follow the Regolamento's own wording: one year, stated as a period of time, not as a count of sessions.
+There is a competing gloss worth knowing about. A MAECI page — the Italian Cultural Institute in Amsterdam — describes the partial result as remaining valid for one year, framed as two exam sittings. CVCL's own CELI 2 marking document (read on 2 January 2027) also says one year, two exam sessions. The Regolamento itself gives only the year, and the published CELI calendar shows more than two sittings a year at B1. Ask your centre which sessions count for you.
 
 ## The certificate does not expire; the banked half does
 

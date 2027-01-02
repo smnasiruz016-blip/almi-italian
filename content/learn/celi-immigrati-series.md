@@ -48,7 +48,7 @@ The citizenship module has its own structure, and it differs from the generic CE
 
 | Part | CELI 2 i (B1) Cittadinanza | Notes |
 |---|---|---|
-| Prova A — Comprensione della Lettura | 4 tasks across 5 texts | Three-option multiple choice, information identification, multiple-choice completion |
+| Prova A — Comprensione della Lettura | 4 tasks; the first one uses 5 texts | Three-option multiple choice, information identification, multiple-choice completion |
 | Prova B — Produzione ed Interazione scritta | 3 tasks | A formal e-mail of 40 to 50 words; an informal message of 80 to 90 words |
 | Prova C — Comprensione dell'Ascolto | 4 tasks, 20 minutes | Binary choice, one task of 12 items and one of 8 |
 | Prova orale | 5 components, 10 to 12 minutes | Self-presentation, image description, intercultural mediation, civic topics, dialogue |

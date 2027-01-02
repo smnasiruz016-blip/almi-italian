@@ -78,7 +78,7 @@ Be careful about how far you take that reasoning, though. Siena's criteria docum
 
 At Perugia, listening is not a free-standing passable unit. CVCL's regulation defines the *parte scritta* as containing reading comprehension, written production and listening comprehension together — and it is that whole written part that has to reach its minimum, alongside a separately-passed oral.
 
-For CELI 2 (B1), the listening paper runs twenty minutes: three tasks, 33 items, two points per correct answer, up to 40 points, which then sit inside a written-part total of 120. For the CELI 2 i (B1) Cittadinanza module the listening is four tasks, also twenty minutes, including binary-choice tasks of twelve and eight items.
+For CELI 2 (B1), the listening paper runs twenty minutes: three tasks, 33 items, two points per correct answer in the first two tasks and one in the third, converted to a maximum of 40 points, which then sit inside a written-part total of 120. For the CELI 2 i (B1) Cittadinanza module the listening is four tasks, also twenty minutes, including binary-choice tasks of twelve and eight items.
 
 The practical consequence is a genuine structural difference, and it is the only one we will state: at CELI, a weaker listening is aggregated with reading and writing before any threshold is applied, whereas at CILS the ascolto is scored as its own *abilità* out of {{CILS_B1C_SECTION_MAX}} — with the important caveat that Siena has not published what, if anything, that score has to reach on its own. What nobody official has published is any comparison of the two exams' difficulty, in either direction.
 

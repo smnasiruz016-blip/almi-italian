@@ -77,6 +77,12 @@ const PACE: Record<string, string> = {};
 /** Another take of the same text, because no listening check could confirm the first one (found and proved by the same checks): another approved
  *  reader for a word of the word list, another speed, or other marks. The words stay the same (checked below). */
 const TAKES = opt<Record<string, { role?: string; rate?: string; say?: string }>>(join(process.cwd(), "scripts/audio/takes.json")) ?? {};
+/** Only the voice gets these spellings; the learner sees the real text. By voice ("" = every voice of the course).
+ *  The Italian voices stress the end of Youssef; the name is YOU-ssef. The voice also said the English name of the letter J, while the lesson teaches 'i lunga'. Measured 2 Jan 2027. */
+const VOICE_NAMES: Record<string, Record<string, string>> = { "": { Youssef: "Iùssef" } };
+/** One clip, one reading: letters by the name the lesson teaches. */
+const VOICE_CLIPS: Record<string, string> = { i0010: "i lunga", i0076: "I lunga, W, X, Y.", i0016: "pi.", i0206: "Iùssèf, hai figli?" };
+const forVoice = (s: string, voice: string) => Object.entries({ ...VOICE_NAMES[""], ...VOICE_NAMES[voice] }).reduce((t, [name, say]) => t.replace(new RegExp(`(?<!\\p{L})${name}(?!\\p{L})`, "gu"), say), s);
 const onlyWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json")).clips.map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {
@@ -94,6 +100,7 @@ const clip = (t: Target, where: string, role = "F1", word = false) => {
     if (take.rate) line.rate = take.rate;
     if (take.say) line.say = take.say;
   }
+  const spoken = jobs.get(c.id)!.lines[0], said = VOICE_CLIPS[c.id] ?? forVoice(spoken.say ?? spoken.text, spoken.voice); if (said !== spoken.text) spoken.say = said;
 };
 for (const l of lessons) {
   l.words.forEach((t) => clip(t, `${l.id}.words.${t.id}`, "F1", true)); l.grammar.forEach((g) => g.examples.forEach((t, i) => clip(t, `${l.id}.grammar.${g.id}.examples[${i}]`)));

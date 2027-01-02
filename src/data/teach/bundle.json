@@ -1,6 +1,6 @@
 {
  "packVersion": "2026-12-28.1",
- "importedAt": "2026-12-31",
+ "importedAt": "2027-01-02",
  "examLevels": {},
  "placementPolicy": {
   "levels": [
@@ -31681,7 +31681,7 @@
   "i0010": {
    "file": "i0010.mp3",
    "text": "J",
-   "seconds": 0.72,
+   "seconds": 0.94,
    "earCheck": "PASS"
   },
   "i0011": {
@@ -31717,7 +31717,7 @@
   "i0016": {
    "file": "i0016.mp3",
    "text": "P",
-   "seconds": 0.47,
+   "seconds": 0.41,
    "earCheck": "PASS"
   },
   "i0017": {
@@ -32077,7 +32077,7 @@
   "i0076": {
    "file": "i0076.mp3",
    "text": "J, W, X, Y.",
-   "seconds": 2.96,
+   "seconds": 3.1,
    "earCheck": "PASS"
   },
   "i0077": {
@@ -32329,7 +32329,7 @@
   "i0118": {
    "file": "i0118.mp3",
    "text": "Youssef è marocchino.",
-   "seconds": 1.44,
+   "seconds": 1.42,
    "earCheck": "PASS"
   },
   "i0119": {
@@ -32341,7 +32341,7 @@
   "i0120": {
    "file": "i0120.mp3",
    "text": "Come ti chiami? — Mi chiamo Youssef.",
-   "seconds": 3.02,
+   "seconds": 3.01,
    "earCheck": "PASS"
   },
   "i0121": {
@@ -32359,13 +32359,13 @@
   "i0123": {
    "file": "i0123.mp3",
    "text": "Youssef, tu sei marocchino?",
-   "seconds": 1.92,
+   "seconds": 1.9,
    "earCheck": "PASS"
   },
   "i0124": {
    "file": "i0124.mp3",
    "text": "Youssef è marocchino. Zainab è pakistana.",
-   "seconds": 3.66,
+   "seconds": 3.65,
    "earCheck": "PASS"
   },
   "i0125": {
@@ -32425,7 +32425,7 @@
   "i0134": {
    "file": "i0134.mp3",
    "text": "Mi chiamo Youssef Amrani. Piacere!",
-   "seconds": 3.09,
+   "seconds": 3.1,
    "earCheck": "PASS"
   },
   "i0135": {
@@ -32449,7 +32449,7 @@
   "i0138": {
    "file": "i0138.mp3",
    "text": "Grazie, Zainab. Grazie, Youssef.",
-   "seconds": 3.99,
+   "seconds": 3.98,
    "earCheck": "PASS"
   },
   "i0139": {
@@ -32509,7 +32509,7 @@
   "i0148": {
    "file": "i0148.mp3",
    "text": "Youssef è marocchino. Parla arabo.",
-   "seconds": 3.18,
+   "seconds": 3.17,
    "earCheck": "PASS"
   },
   "i0149": {
@@ -33127,7 +33127,7 @@
   "i0251": {
    "file": "i0251.mp3",
    "text": "Youssef fa l'autista.",
-   "seconds": 1.46,
+   "seconds": 1.43,
    "earCheck": "PASS"
   },
   "i0252": {
@@ -33169,7 +33169,7 @@
   "i0258": {
    "file": "i0258.mp3",
    "text": "Youssef, che lavoro fai?",
-   "seconds": 1.76,
+   "seconds": 1.74,
    "earCheck": "PASS"
   },
   "i0259": {
@@ -33619,7 +33619,7 @@
   "i0333": {
    "file": "i0333.mp3",
    "text": "Buonasera! Che ore sono, Youssef?",
-   "seconds": 3.4,
+   "seconds": 3.36,
    "earCheck": "PASS"
   },
   "i0334": {
@@ -34543,7 +34543,7 @@
   "i0487": {
    "file": "i0487.mp3",
    "text": "Youssef va al lavoro in tram.",
-   "seconds": 1.83,
+   "seconds": 1.81,
    "earCheck": "PASS"
   },
   "i0488": {
@@ -35317,7 +35317,7 @@
   "i0616": {
    "file": "i0616.mp3",
    "text": "Zainab, Youssef, venite al bar?",
-   "seconds": 2.42,
+   "seconds": 2.43,
    "earCheck": "PASS"
   },
   "i0617": {
@@ -36727,7 +36727,7 @@
   "i0851": {
    "file": "i0851.mp3",
    "text": "Youssef è nato a Casablanca.",
-   "seconds": 1.91,
+   "seconds": 1.89,
    "earCheck": "PASS"
   },
   "i0852": {
@@ -37111,7 +37111,7 @@
   "i0915": {
    "file": "i0915.mp3",
    "text": "Ciao Youssef! Domenica Imran gioca a cricket nel parco.",
-   "seconds": 4.23,
+   "seconds": 4.22,
    "earCheck": "PASS"
   },
   "i0916": {
@@ -37219,7 +37219,7 @@
   "i0933": {
    "file": "i0933.mp3",
    "text": "Imran, Youssef, Salma, Nora e i miei amici del CPIA.",
-   "seconds": 4.28,
+   "seconds": 4.27,
    "earCheck": "PASS"
   },
   "i0934": {
@@ -37423,7 +37423,7 @@
   "i0967": {
    "file": "i0967.mp3",
    "text": "Ieri ho visto Youssef.",
-   "seconds": 1.51,
+   "seconds": 1.5,
    "earCheck": "PASS"
   },
   "i0968": {
@@ -37519,7 +37519,7 @@
   "i0983": {
    "file": "i0983.mp3",
    "text": "E tu, Youssef? Che cosa hai fatto?",
-   "seconds": 3.16,
+   "seconds": 3.14,
    "earCheck": "PASS"
   },
   "i0984": {
@@ -37537,7 +37537,7 @@
   "i0986": {
    "file": "i0986.mp3",
    "text": "Ciao Youssef! Ciao Salma! Siamo tornati da Como.",
-   "seconds": 4.88,
+   "seconds": 4.87,
    "earCheck": "PASS"
   },
   "i0987": {
@@ -37681,7 +37681,7 @@
   "i1010": {
    "file": "i1010.mp3",
    "text": "Youssef, ora parli italiano tutti i giorni!",
-   "seconds": 2.86,
+   "seconds": 2.85,
    "earCheck": "PASS"
   },
   "i1011": {

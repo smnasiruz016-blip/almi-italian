@@ -6,6 +6,7 @@ import { TrialText } from "@/components/TrialText";
 import { scoreCilsStandard, scoreCilsB1c, scoreCeli, CILS_B1C_FLOOR, CILS_B1C_SECTION_MAX, CILS_B1C_TOTAL_FLOOR } from "@/lib/scoring";
 import { SECTION_STATUS_LABEL_EN } from "@/lib/scoring/section-status";
 import { canonical } from "@/lib/site";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: { absolute: "CILS & CELI Practice Test — for the Right Exam | AlmiItalian" },
@@ -38,6 +39,9 @@ const B1C_BELOW = B1C.sections.find((s) => s.score < s.floor);
 export default function HomePage() {
   return (
     <main>
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* Hero — two columns: message left, sample readiness report right (stacks on mobile) */}
       <section className="px-6 pt-16 pb-14">
         <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-2">
@@ -141,7 +145,7 @@ export default function HomePage() {
             <div className="rounded-2xl border border-almi-line bg-almi-paper p-6">
               <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral-text">CILS standard · {CILS_STD.examLabel}</p>
               <h3 className="mt-1 font-semibold text-almi-ink">Floors + banking</h3>
-              <p className="mt-2 text-sm text-almi-text">≥11/20 in every section. Capitalization: you bank the sections you pass and retake only the rest.</p>
+              <p className="mt-2 text-sm text-almi-text">B1 to C2: ≥11/20 in every section. Capitalization: you bank the sections you pass and retake only the rest.</p>
               <ul className="mt-3 space-y-1 text-sm">
                 {CILS_STD.sections.map((s) => (
                   <li key={s.section} className="flex justify-between">

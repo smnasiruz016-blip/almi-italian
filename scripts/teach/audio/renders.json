@@ -174,14 +174,15 @@
    {
     "voice": "it-IT-ElsaNeural",
     "text": "J",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "i lunga"
    }
   ],
   "file": "i0010.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 0.72,
+  "seconds": 0.94,
   "pieces": [
    ".audio-pieces/i0010/00.wav"
   ]
@@ -259,14 +260,15 @@
    {
     "voice": "it-IT-ElsaNeural",
     "text": "P",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "pi."
    }
   ],
   "file": "i0016.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 0.47,
+  "seconds": 0.41,
   "pieces": [
    ".audio-pieces/i0016/00.wav"
   ]
@@ -1283,14 +1285,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "J, W, X, Y."
+    "text": "J, W, X, Y.",
+    "say": "I lunga, W, X, Y."
    }
   ],
   "file": "i0076.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 2.96,
+  "seconds": 3.1,
   "pieces": [
    ".audio-pieces/i0076/00.wav"
   ]
@@ -1949,14 +1952,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef è marocchino."
+    "text": "Youssef è marocchino.",
+    "say": "Iùssef è marocchino."
    }
   ],
   "file": "i0118.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 1.44,
+  "seconds": 1.42,
   "pieces": [
    ".audio-pieces/i0118/00.wav"
   ]
@@ -1997,14 +2001,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Come ti chiami? — Mi chiamo Youssef."
+    "text": "Come ti chiami? — Mi chiamo Youssef.",
+    "say": "Come ti chiami? — Mi chiamo Iùssef."
    }
   ],
   "file": "i0120.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 3.02,
+  "seconds": 3.01,
   "pieces": [
    ".audio-pieces/i0120/00.wav"
   ]
@@ -2045,14 +2050,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef è marocchino. Zainab è pakistana."
+    "text": "Youssef è marocchino. Zainab è pakistana.",
+    "say": "Iùssef è marocchino. Zainab è pakistana."
    }
   ],
   "file": "i0124.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 3.66,
+  "seconds": 3.65,
   "pieces": [
    ".audio-pieces/i0124/00.wav"
   ]
@@ -2142,14 +2148,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef, tu sei marocchino?"
+    "text": "Youssef, tu sei marocchino?",
+    "say": "Iùssef, tu sei marocchino?"
    }
   ],
   "file": "i0123.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 1.92,
+  "seconds": 1.9,
   "pieces": [
    ".audio-pieces/i0123/00.wav"
   ]
@@ -2209,14 +2216,15 @@
     "voice": "it-IT-DiegoNeural",
     "text": "Mi chiamo Youssef Amrani. Piacere!",
     "pitch": "+10Hz",
-    "rate": "+5%"
+    "rate": "+5%",
+    "say": "Mi chiamo Iùssef Amrani. Piacere!"
    }
   ],
   "file": "i0134.mp3",
   "voices": [
    "it-IT-DiegoNeural"
   ],
-  "seconds": 3.09,
+  "seconds": 3.1,
   "pieces": [
    ".audio-pieces/i0134/00.wav"
   ]
@@ -2293,14 +2301,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Grazie, Zainab. Grazie, Youssef."
+    "text": "Grazie, Zainab. Grazie, Youssef.",
+    "say": "Grazie, Zainab. Grazie, Iùssef."
    }
   ],
   "file": "i0138.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 3.99,
+  "seconds": 3.98,
   "pieces": [
    ".audio-pieces/i0138/00.wav"
   ]
@@ -2445,14 +2454,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef è marocchino. Parla arabo."
+    "text": "Youssef è marocchino. Parla arabo.",
+    "say": "Iùssef è marocchino. Parla arabo."
    }
   ],
   "file": "i0148.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 3.18,
+  "seconds": 3.17,
   "pieces": [
    ".audio-pieces/i0148/00.wav"
   ]
@@ -3195,7 +3205,8 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef ha una figlia."
+    "text": "Youssef ha una figlia.",
+    "say": "Iùssef ha una figlia."
    }
   ],
   "file": "i0192.mp3",
@@ -3408,7 +3419,8 @@
    {
     "voice": "it-IT-IsabellaNeural",
     "text": "Youssef, hai figli?",
-    "pitch": "+20Hz"
+    "pitch": "+20Hz",
+    "say": "Iùssèf, hai figli?"
    }
   ],
   "file": "i0206.mp3",
@@ -4197,14 +4209,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef fa l'autista."
+    "text": "Youssef fa l'autista.",
+    "say": "Iùssef fa l'autista."
    }
   ],
   "file": "i0251.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 1.46,
+  "seconds": 1.43,
   "pieces": [
    ".audio-pieces/i0251/00.wav"
   ]
@@ -4329,14 +4342,15 @@
    {
     "voice": "it-IT-IsabellaNeural",
     "text": "Youssef, che lavoro fai?",
-    "pitch": "+20Hz"
+    "pitch": "+20Hz",
+    "say": "Iùssef, che lavoro fai?"
    }
   ],
   "file": "i0258.mp3",
   "voices": [
    "it-IT-IsabellaNeural"
   ],
-  "seconds": 1.76,
+  "seconds": 1.74,
   "pieces": [
    ".audio-pieces/i0258/00.wav"
   ]
@@ -5636,14 +5650,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Buonasera! Che ore sono, Youssef?"
+    "text": "Buonasera! Che ore sono, Youssef?",
+    "say": "Buonasera! Che ore sono, Iùssef?"
    }
   ],
   "file": "i0333.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 3.4,
+  "seconds": 3.36,
   "pieces": [
    ".audio-pieces/i0333/00.wav"
   ]
@@ -8132,14 +8147,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef va al lavoro in tram."
+    "text": "Youssef va al lavoro in tram.",
+    "say": "Iùssef va al lavoro in tram."
    }
   ],
   "file": "i0487.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 1.83,
+  "seconds": 1.81,
   "pieces": [
    ".audio-pieces/i0487/00.wav"
   ]
@@ -10324,14 +10340,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Zainab, Youssef, venite al bar?"
+    "text": "Zainab, Youssef, venite al bar?",
+    "say": "Zainab, Iùssef, venite al bar?"
    }
   ],
   "file": "i0616.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 2.42,
+  "seconds": 2.43,
   "pieces": [
    ".audio-pieces/i0616/00.wav"
   ]
@@ -13266,7 +13283,8 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef è malato."
+    "text": "Youssef è malato.",
+    "say": "Iùssef è malato."
    }
   ],
   "file": "i0792.mp3",
@@ -14298,14 +14316,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef è nato a Casablanca."
+    "text": "Youssef è nato a Casablanca.",
+    "say": "Iùssef è nato a Casablanca."
    }
   ],
   "file": "i0851.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 1.91,
+  "seconds": 1.89,
   "pieces": [
    ".audio-pieces/i0851/00.wav"
   ]
@@ -15331,14 +15350,15 @@
    {
     "voice": "it-IT-IsabellaNeural",
     "text": "Ciao Youssef! Domenica Imran gioca a cricket nel parco.",
-    "pitch": "+20Hz"
+    "pitch": "+20Hz",
+    "say": "Ciao Iùssef! Domenica Imran gioca a cricket nel parco."
    }
   ],
   "file": "i0915.mp3",
   "voices": [
    "it-IT-IsabellaNeural"
   ],
-  "seconds": 4.23,
+  "seconds": 4.22,
   "pieces": [
    ".audio-pieces/i0915/00.wav"
   ]
@@ -15656,14 +15676,15 @@
    {
     "voice": "it-IT-IsabellaNeural",
     "text": "Imran, Youssef, Salma, Nora e i miei amici del CPIA.",
-    "pitch": "+20Hz"
+    "pitch": "+20Hz",
+    "say": "Imran, Iùssef, Salma, Nora e i miei amici del CPIA."
    }
   ],
   "file": "i0933.mp3",
   "voices": [
    "it-IT-IsabellaNeural"
   ],
-  "seconds": 4.28,
+  "seconds": 4.27,
   "pieces": [
    ".audio-pieces/i0933/00.wav"
   ]
@@ -16208,14 +16229,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Ieri ho visto Youssef."
+    "text": "Ieri ho visto Youssef.",
+    "say": "Ieri ho visto Iùssef."
    }
   ],
   "file": "i0967.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 1.51,
+  "seconds": 1.5,
   "pieces": [
    ".audio-pieces/i0967/00.wav"
   ]
@@ -16452,14 +16474,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "E tu, Youssef? Che cosa hai fatto?"
+    "text": "E tu, Youssef? Che cosa hai fatto?",
+    "say": "E tu, Iùssef? Che cosa hai fatto?"
    }
   ],
   "file": "i0983.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 3.16,
+  "seconds": 3.14,
   "pieces": [
    ".audio-pieces/i0983/00.wav"
   ]
@@ -16555,14 +16578,15 @@
    {
     "voice": "it-IT-IsabellaNeural",
     "text": "Ciao Youssef! Ciao Salma! Siamo tornati da Como.",
-    "pitch": "+20Hz"
+    "pitch": "+20Hz",
+    "say": "Ciao Iùssef! Ciao Salma! Siamo tornati da Como."
    }
   ],
   "file": "i0986.mp3",
   "voices": [
    "it-IT-IsabellaNeural"
   ],
-  "seconds": 4.88,
+  "seconds": 4.87,
   "pieces": [
    ".audio-pieces/i0986/00.wav"
   ]
@@ -16925,14 +16949,15 @@
   "asked": [
    {
     "voice": "it-IT-ElsaNeural",
-    "text": "Youssef, ora parli italiano tutti i giorni!"
+    "text": "Youssef, ora parli italiano tutti i giorni!",
+    "say": "Iùssef, ora parli italiano tutti i giorni!"
    }
   ],
   "file": "i1010.mp3",
   "voices": [
    "it-IT-ElsaNeural"
   ],
-  "seconds": 2.86,
+  "seconds": 2.85,
   "pieces": [
    ".audio-pieces/i1010/00.wav"
   ]

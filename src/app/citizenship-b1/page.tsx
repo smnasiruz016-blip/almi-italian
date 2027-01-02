@@ -16,7 +16,7 @@ const MINISTRY_SOURCE =
 export const metadata: Metadata = {
   title: "The B1 Italian requirement for citizenship — from the Ministry's own page",
   description:
-    "The B1 Italian language requirement for citizenship applications, only as the Ministry of the Interior states it: who it applies to, which four bodies certify it, and the other ways to meet it.",
+    "The B1 Italian language requirement for citizenship applications, only as the Ministry of the Interior states it: who it applies to, which five bodies certify it, and the other ways to meet it.",
   alternates: { canonical: canonical("/citizenship-b1") },
 };
 
@@ -42,16 +42,23 @@ export default function Page() {
           <strong>From when:</strong> applications submitted from 4 December 2018.
         </li>
         <li>
-          <strong>Who certifies it:</strong> the Università per Stranieri di Perugia, the Università per Stranieri di Siena, the Università Roma Tre and
-          the Società Dante Alighieri (national and international network).
+          <strong>Who certifies it:</strong>{" "}the Università per Stranieri di Perugia, the Università per Stranieri di Siena, the Università Roma Tre, the
+          Società Dante Alighieri (national and international network) and the Università per Stranieri &ldquo;Dante Alighieri&rdquo; of Reggio Calabria.
         </li>
         <li>
           <strong>Other ways to meet it:</strong> a qualification from an Italian school, or a recognised foreign one; a signed integration agreement
-          (art. 4-bis, Legislative Decree 286/1998); or an EU long-term residence permit (art. 9, Legislative Decree 286/1998).
+          (art. 4-bis, Legislative Decree 286/1998); or an EU long-term residence permit (art. 9, Legislative Decree 286/1998). The vademecum says
+          the qualification must have been earned in Italian.
+        </li>
+        <li>
+          <strong>Who does not need it:</strong>{" "}people with serious limits in learning a language because of age, illness or disability, after the
+          Constitutional Court&apos;s ruling no. 25 of 2025. Ask the office that will receive your application which papers it wants.
         </li>
       </ul>
       <p>
-        Source: Ministero dell&apos;Interno, Prefettura — <a href={MINISTRY_SOURCE}>&ldquo;Istanze on line — cittadinanza — requisito conoscenza lingua italiana&rdquo; (PDF)</a>.
+        Source: Ministero dell&apos;Interno, Prefettura — <a href={MINISTRY_SOURCE}>&ldquo;Istanze on line — cittadinanza — requisito conoscenza lingua italiana&rdquo; (PDF)</a>, read on 18 December 2026, and the Ministry&apos;s{" "}
+        <a href="https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-06/vademecum_23_aprile_2025.pdf">vademecum of 23 April 2025 (PDF)</a> and{" "}
+        <a href="https://libertaciviliimmigrazione.dlci.interno.gov.it/cittadinanza-invia-la-tua-domanda">its page on how to apply</a>, both read on 2 January 2027.
       </p>
 
       <h2>What the Ministry&apos;s document does not say</h2>
@@ -63,11 +70,11 @@ export default function Page() {
           about applications. Ask the office that will receive your application.
         </li>
         <li>
-          <strong>Which exact exam names count.</strong> The document names the four bodies, not individual exams. Exam centres describe CILS B1
+          <strong>Which exact exam names count.</strong> The documents name the bodies, not individual exams. Exam centres describe CILS B1
           Cittadinanza and CELI 2 i Cittadinanza as citizenship-only certificates; that description comes from centres, not from the Ministry.
         </li>
         <li>
-          <strong>Any change in 2025–2026.</strong>{" "}We found none on the Ministry&apos;s pages we read. Not finding a change is not proof that there is none.
+          <strong>Any later change.</strong>{" "}Besides ruling 25/2025 above we found none on the Ministry&apos;s pages we read. Not finding a change is not proof that there is none.
         </li>
       </ul>
 

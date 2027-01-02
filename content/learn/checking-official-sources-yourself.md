@@ -70,7 +70,7 @@ The method, when you hit one: note the **date** on each page, note which body pu
 Our own research ran into every one of these, and you will too:
 
 - **interno.gov.it** (the main domain) and several **prefettura.interno.gov.it** pages returned HTTP 403.
-- **Normattiva** would not serve any article beyond art. 1 of Legge 91/1992 — which is why we do not publish the residence-year thresholds in arts. 5 and 9.
+- **Normattiva** did not serve any article beyond art. 1 of Legge 91/1992 when we wrote this page (on 2 January 2027 art. 9.1 did open) — which is why we do not publish the residence-year thresholds in arts. 5 and 9.
 - **Gazzetta Ufficiale article-level URLs** returned 403, which is why we cannot tell you which article of DM 4.6.2010 fixes A2 as the test threshold.
 - MAECI's comparative table of certifications and levels sits on a host we could not reach at all.
 - One Ministry circolare PDF (DAIT n. 59/2025, 17 June 2025) exists at a confirmed URL and returned 403 to us.

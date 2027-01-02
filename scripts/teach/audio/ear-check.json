@@ -130,15 +130,15 @@
   },
   "i0010": {
    "pass": true,
-   "sha": "b8defdd053132a99",
-   "seconds": 0.72,
+   "sha": "61f989538cff6aa8",
+   "seconds": 0.94,
    "lengthOk": true,
    "lines": [
     {
      "text": "J",
-     "heard": "J",
+     "heard": "Ilunga.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -214,8 +214,8 @@
   },
   "i0016": {
    "pass": true,
-   "sha": "d0c227399edad247",
-   "seconds": 0.47,
+   "sha": "2cb906a31edf547f",
+   "seconds": 0.41,
    "lengthOk": true,
    "lines": [
     {
@@ -1059,15 +1059,15 @@
   },
   "i0076": {
    "pass": true,
-   "sha": "c4b392f6103b230d",
-   "seconds": 2.96,
+   "sha": "c5d796a1d66300b9",
+   "seconds": 3.1,
    "lengthOk": true,
    "lines": [
     {
      "text": "J, W, X, Y.",
-     "heard": "J, W, X, Y",
+     "heard": "Ilunga, W, X, Y.",
      "pass": true,
-     "model": "medium@6"
+     "model": "medium"
     }
    ]
   },
@@ -1651,13 +1651,13 @@
   },
   "i0118": {
    "pass": true,
-   "sha": "1bc3e97ef9c0e2bc",
-   "seconds": 1.44,
+   "sha": "4db57165befcb918",
+   "seconds": 1.42,
    "lengthOk": true,
    "lines": [
     {
      "text": "Youssef è marocchino.",
-     "heard": "Iusef è marocchino.",
+     "heard": "Yussef è marocchino.",
      "pass": true,
      "model": "medium@6"
     }
@@ -1679,8 +1679,8 @@
   },
   "i0120": {
    "pass": true,
-   "sha": "9593f410b5e7e595",
-   "seconds": 3.02,
+   "sha": "83a965eb288871c5",
+   "seconds": 3.01,
    "lengthOk": true,
    "lines": [
     {
@@ -1721,13 +1721,13 @@
   },
   "i0123": {
    "pass": true,
-   "sha": "d0a764c39d3be559",
-   "seconds": 1.92,
+   "sha": "39385ec69f0264a9",
+   "seconds": 1.9,
    "lengthOk": true,
    "lines": [
     {
      "text": "Youssef, tu sei marocchino?",
-     "heard": "Youssef, tu sei marocchino?",
+     "heard": "Youssef, tu sei Marocchino?",
      "pass": true,
      "model": "medium@6"
     }
@@ -1735,8 +1735,8 @@
   },
   "i0124": {
    "pass": true,
-   "sha": "09e2e69b70fcb8fb",
-   "seconds": 3.66,
+   "sha": "bb0908bfe39d11de",
+   "seconds": 3.65,
    "lengthOk": true,
    "lines": [
     {
@@ -1875,8 +1875,8 @@
   },
   "i0134": {
    "pass": true,
-   "sha": "fbd4a8e5228e75d4",
-   "seconds": 3.09,
+   "sha": "70a60b2271b16d5c",
+   "seconds": 3.1,
    "lengthOk": true,
    "lines": [
     {
@@ -1931,8 +1931,8 @@
   },
   "i0138": {
    "pass": true,
-   "sha": "9004e1c8d4a11445",
-   "seconds": 3.99,
+   "sha": "b6dd3d150e9ecff9",
+   "seconds": 3.98,
    "lengthOk": true,
    "lines": [
     {
@@ -2071,8 +2071,8 @@
   },
   "i0148": {
    "pass": true,
-   "sha": "7173ec9b879f864a",
-   "seconds": 3.18,
+   "sha": "b3a07538317e2718",
+   "seconds": 3.17,
    "lengthOk": true,
    "lines": [
     {
@@ -2691,13 +2691,13 @@
   },
   "i0192": {
    "pass": true,
-   "sha": "1ae78d1ad4dea06c",
+   "sha": "4efa9f3f033d8103",
    "seconds": 1.37,
    "lengthOk": true,
    "lines": [
     {
      "text": "Youssef ha una figlia.",
-     "heard": "Youssef ha una figlia.",
+     "heard": "Yousse fa una figlia.",
      "pass": true,
      "model": "small@6"
     }
@@ -2889,7 +2889,7 @@
   },
   "i0206": {
    "pass": true,
-   "sha": "347df45d30f61796",
+   "sha": "223e1d4b8bfdcda8",
    "seconds": 1.41,
    "lengthOk": true,
    "lines": [
@@ -3521,15 +3521,17 @@
   },
   "i0251": {
    "pass": true,
-   "sha": "f7e2f8b52e3a0bfe",
-   "seconds": 1.46,
+   "sha": "cd5aaac5a61fef7d",
+   "seconds": 1.43,
    "lengthOk": true,
    "lines": [
     {
      "text": "Youssef fa l'autista.",
-     "heard": "Yousef Falautista.",
+     "heard": "Josef Falautista",
      "pass": true,
-     "model": "small@6"
+     "model": "large-v3",
+     "evidence": "best of 80: Youssef fa l'autista -2.3, Josef Falautista -4.2, musica -5.4; against Josef Falautista: clip +1.9, its own recording -0.1; against musica: clip +3.1, its own recording -16.2; against autista: clip +3.1, its own recording -11.0; 1.29 s, rendered again 1.29 s",
+     "by": "chosen against its rivals"
     }
    ]
   },
@@ -3619,13 +3621,13 @@
   },
   "i0258": {
    "pass": true,
-   "sha": "951fa78b57da5380",
-   "seconds": 1.76,
+   "sha": "796a397de4d20b3f",
+   "seconds": 1.74,
    "lengthOk": true,
    "lines": [
     {
      "text": "Youssef, che lavoro fai?",
-     "heard": "Youssef, Che lavoro fai?",
+     "heard": "Youssef, che lavoro fai?",
      "pass": true,
      "model": "small@6"
     }
@@ -4675,13 +4677,13 @@
   },
   "i0333": {
    "pass": true,
-   "sha": "e141072f6c454701",
-   "seconds": 3.4,
+   "sha": "c6fa9285b8e2d3fb",
+   "seconds": 3.36,
    "lengthOk": true,
    "lines": [
     {
      "text": "Buonasera! Che ore sono, Youssef?",
-     "heard": "Buonasera. Che ore sono, Youssef?",
+     "heard": "Buonasera! Che ore sono, Youssef?",
      "pass": true,
      "model": "small@6"
     }
@@ -5551,8 +5553,7 @@
      "text": "A Lahore a giugno fa caldo!",
      "heard": "Alla ore a giugno fa caldo.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 3: Alla ore a giugno fa caldo -1.1, A Lahore a giugno fa caldo -6.4, A Lahore a giugno fa -11.5; against Alla ore a giugno fa caldo: clip -5.3, its own recording -4.7 TOO NEAR; against A Lahore a giugno fa: clip +5.1, its own recording -7.0; 1.60 s, rendered again 1.60 s"
+     "model": "large-v3"
     }
    ]
   },
@@ -6832,8 +6833,8 @@
   },
   "i0487": {
    "pass": true,
-   "sha": "26ff9da2f4cf86fb",
-   "seconds": 1.83,
+   "sha": "9676a9c7a2af84ee",
+   "seconds": 1.81,
    "lengthOk": true,
    "lines": [
     {
@@ -8643,8 +8644,8 @@
   },
   "i0616": {
    "pass": true,
-   "sha": "0a30b228d250763c",
-   "seconds": 2.42,
+   "sha": "852b2d7bdb2a170e",
+   "seconds": 2.43,
    "lengthOk": true,
    "lines": [
     {
@@ -11111,15 +11112,15 @@
   },
   "i0792": {
    "pass": true,
-   "sha": "22e18568989e63b8",
+   "sha": "079dd3ceaaa44f8a",
    "seconds": 1.26,
    "lengthOk": true,
    "lines": [
     {
      "text": "Youssef è malato.",
-     "heard": "Youssef è malato.",
+     "heard": "Iussef è malato.",
      "pass": true,
-     "model": "medium@6"
+     "model": "medium"
     }
    ]
   },
@@ -11940,8 +11941,8 @@
   },
   "i0851": {
    "pass": true,
-   "sha": "38ca035076063c56",
-   "seconds": 1.91,
+   "sha": "adf42fad12186045",
+   "seconds": 1.89,
    "lengthOk": true,
    "lines": [
     {
@@ -12271,8 +12272,7 @@
      "text": "Nome, cognome, data di nascita… e l'indirizzo?",
      "heard": "Nome, cognome, data di nascita, il indirizzo?",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 3: Nome, cognome, data di nascita, il indirizzo -1.8, Nome, cognome, data di nascita… e l'indirizzo -4.9, Nome, cognome, data di nascita… e -10.8; against Nome, cognome, data di nascita, il indirizzo: clip -3.1, its own recording -3.9 TOO NEAR; against Nome, cognome, data di nascita… e: clip +6.0, its own recording -5.5; 3.58 s, rendered again 3.58 s"
+     "model": "large-v3"
     }
    ]
   },
@@ -12838,13 +12838,13 @@
   },
   "i0915": {
    "pass": true,
-   "sha": "c8d6ea87f771e65a",
-   "seconds": 4.23,
+   "sha": "04e067e22e6a9b42",
+   "seconds": 4.22,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ciao Youssef! Domenica Imran gioca a cricket nel parco.",
-     "heard": "Ciao Youssef. Domenica Imran gioca a Cricket nel parco.",
+     "heard": "Ciao Youssef. Domenica Imran gioca a cricket nel parco.",
      "pass": true,
      "model": "medium"
     }
@@ -13090,8 +13090,8 @@
   },
   "i0933": {
    "pass": true,
-   "sha": "2cfbb128170f2625",
-   "seconds": 4.28,
+   "sha": "63f3a6b260e22d44",
+   "seconds": 4.27,
    "lengthOk": true,
    "lines": [
     {
@@ -13566,8 +13566,8 @@
   },
   "i0967": {
    "pass": true,
-   "sha": "99362a6742250a92",
-   "seconds": 1.51,
+   "sha": "25efcd19ed940ca3",
+   "seconds": 1.5,
    "lengthOk": true,
    "lines": [
     {
@@ -13790,15 +13790,15 @@
   },
   "i0983": {
    "pass": true,
-   "sha": "28528d7ec167b70b",
-   "seconds": 3.16,
+   "sha": "d7ad2130d64dbf06",
+   "seconds": 3.14,
    "lengthOk": true,
    "lines": [
     {
      "text": "E tu, Youssef? Che cosa hai fatto?",
-     "heard": "E tu Youssef? Che cosa hai fatto?",
+     "heard": "E tu, Youssef? Che cosa hai fatto?",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -13832,8 +13832,8 @@
   },
   "i0986": {
    "pass": true,
-   "sha": "e36bf2f43433e381",
-   "seconds": 4.88,
+   "sha": "f079f9b02d925837",
+   "seconds": 4.87,
    "lengthOk": true,
    "lines": [
     {
@@ -14168,8 +14168,8 @@
   },
   "i1010": {
    "pass": true,
-   "sha": "e103e45814d65c05",
-   "seconds": 2.86,
+   "sha": "f4e6c0d67fbcd951",
+   "seconds": 2.85,
    "lengthOk": true,
    "lines": [
     {

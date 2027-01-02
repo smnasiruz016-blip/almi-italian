@@ -42,6 +42,9 @@ const CSP = [
   "style-src 'self' 'unsafe-inline'",
   "script-src 'self' 'unsafe-inline'",
   "connect-src 'self'",
+  // The learner hears their own recording back from a blob: address (course and Produzione orale). Without this line
+  // default-src applies and the browser refuses to play it (measured on the live site, 2 January 2027).
+  "media-src 'self' blob:",
   "manifest-src 'self'",
   "upgrade-insecure-requests",
 ].join("; ");

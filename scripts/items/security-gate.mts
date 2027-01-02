@@ -138,6 +138,9 @@ console.log("\nC10 — Permissions-Policy:");
 {
   const cfg = readFileSync("next.config.ts", "utf8");
   const m = cfg.match(/"Permissions-Policy",\s*value:\s*"([^"]+)"/);
+  // The learner plays their own recording from a blob: address. default-src does not cover blob:, so media-src must.
+  if (/"media-src [^"]*\bblob:/.test(cfg)) ok("media-src allows blob: — the learner can hear their own recording");
+  else fail("media-src does not allow blob: — the learner records but cannot hear the recording");
   if (!m) {
     fail("could not find the Permissions-Policy header in next.config.ts — has it moved?");
   } else {

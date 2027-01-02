@@ -56,9 +56,9 @@ export default function Page() {
         </li>
       </ul>
       <p>
-        Source: Ministero dell&apos;Interno, Prefettura — <a href={MINISTRY_SOURCE}>&ldquo;Istanze on line — cittadinanza — requisito conoscenza lingua italiana&rdquo; (PDF)</a>, and the Ministry&apos;s{" "}
+        Source: Ministero dell&apos;Interno, Prefettura — <a href={MINISTRY_SOURCE}>&ldquo;Istanze on line — cittadinanza — requisito conoscenza lingua italiana&rdquo; (PDF)</a>, read on 18 December 2026, and the Ministry&apos;s{" "}
         <a href="https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-06/vademecum_23_aprile_2025.pdf">vademecum of 23 April 2025 (PDF)</a> and{" "}
-        <a href="https://libertaciviliimmigrazione.dlci.interno.gov.it/cittadinanza-invia-la-tua-domanda">its page on how to apply</a>, read on 2 January 2027.
+        <a href="https://libertaciviliimmigrazione.dlci.interno.gov.it/cittadinanza-invia-la-tua-domanda">its page on how to apply</a>, both read on 2 January 2027.
       </p>
 
       <h2>What the Ministry&apos;s document does not say</h2>
